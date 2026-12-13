@@ -27,7 +27,7 @@ La primera vez, la base se siembra con los 480 eventos simulados. Para volver a 
 | `GET /api/catalogo` | Público. Datos del plan: oferta, competencias, roles y relaciones |
 | `GET /api/estudiantes` | Público. Lista para la pantalla de entrada: `id`, `alias` y `semestre` (sin notas) |
 | `GET /api/pasaporte` | **Estudiante.** Su propio registro (el id sale del token) y, por competencia, su nivel y el promedio de su semestre (`null` si el grupo tiene menos de 5) |
-| `GET /api/tablero` | **Administrador.** Solo agregados: cifras, interés por rol, demanda frente a cobertura, ofertas con más interés, mapa de calor y hallazgos del plan |
+| `GET /api/tablero` | **Administrador.** Solo agregados: cifras, interés por rol, demanda frente a cobertura, ofertas con más interés, mapa de calor y, por competencia, las materias que la enseñan |
 | `POST /api/eventos` | **Estudiante.** Registra `{ tipo, objeto }` desde la Ruta con el id y el semestre de la sesión. `tipo` es `explora_rol` o `selecciona_oferta` y `objeto` debe existir en el catálogo; si no, 400. Cuerpo de más de 1 KB: 413 |
 | `GET /api/encuesta` | **Estudiante.** Su encuesta `{ materias, roles, competencias }` o `null` |
 | `PUT /api/encuesta` | **Estudiante.** Guarda o reemplaza su encuesta. Valida: materias solo de **sus** aprobadas, de 1 a 3 roles del catálogo (el primero es el favorito), competencias del catálogo, sin repetidos; si no, 400. El favorito pasa a ser su rol objetivo en el pasaporte, y el tablero cuenta cuántos eligieron cada rol |
@@ -60,17 +60,18 @@ Cada dato lleva un campo `fuente` (`oficial`, `propuesto`, `onet`, `validado`, `
 ```
 servidor.mjs     API (node:http) y eventos en SQLite (node:sqlite)
 calculos.mjs     nivel del pasaporte, promedio del grupo y agregados del tablero
-datos/           JSON del catálogo y simulados
+datos/           JSON del catálogo y simulados; fuentes/ con el extracto de O*NET
 herramientas/    scripts de O*NET y simulación
-Docs and md/     contexto, decisiones, tablas de validación, extracto de O*NET y el PDF del reto
 ```
 
 ## Documentación
 
-- [`Docs and md/arquitectura.md`](Docs%20and%20md/arquitectura.md): diagrama, recorrido de un clic y qué es público o privado.
-- [`Docs and md/sustentacion.md`](Docs%20and%20md/sustentacion.md): decisiones, retos, límites y preguntas probables.
-- [`Docs and md/contexto-reto-tecnico.md`](Docs%20and%20md/contexto-reto-tecnico.md): decisiones, fórmulas y límites.
-- [`Docs and md/validacion-materias.md`](Docs%20and%20md/validacion-materias.md) y [`Docs and md/validacion-roles.md`](Docs%20and%20md/validacion-roles.md): revisión manual de los pesos.
+La documentación completa está en la carpeta de entrega (Google Drive): el reto, el contexto y las decisiones, la arquitectura, el despliegue, las tablas de validación, los diagramas y la sustentación.
+
+- **Carpeta de entrega (Drive):** _enlace pendiente_
+- **Aplicación publicada:** https://35-222-148-12.sslip.io
+- **Tablero Kanban (Trello):** https://trello.com/b/tYWI9bCv
+- **Interfaz:** https://github.com/S4V4CH/ruta-academica-front
 
 ## Límites conocidos
 
@@ -78,4 +79,4 @@ Docs and md/     contexto, decisiones, tablas de validación, extracto de O*NET 
 - Cursos complementarios y certificaciones son de ejemplo (falta el catálogo oficial).
 - Los pesos materia → competencia son heurísticos, revisados por un estudiante y no por el comité curricular.
 - No se modelan prerrequisitos (no estaban disponibles).
-- Sin autenticación. Despliegue (AWS) pendiente.
+- Cuentas de demostración sin contraseña (en producción sería el inicio de sesión institucional).

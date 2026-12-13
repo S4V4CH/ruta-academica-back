@@ -11,7 +11,7 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 const VERSION = 'O*NET 31.0'
 const [carpeta, opcion] = process.argv.slice(2)
 const RELACIONES = new URL('../datos/relaciones.json', import.meta.url)
-const EXTRACTO = new URL('../Docs and md/fuentes/onet-extracto.csv', import.meta.url)
+const EXTRACTO = new URL('../datos/fuentes/onet-extracto.csv', import.meta.url)
 
 // Rol del proyecto → ocupaciones O*NET. Si un rol no tiene una ocupación exacta, se combinan varias
 // y se promedian sus importancias.
@@ -48,7 +48,7 @@ const ELEMENTOS = {
 }
 const UMBRAL = 3.0 // O*NET considera "importante" una importancia de 3 o más
 
-// Correcciones de la revisión manual (Docs and md/validacion-roles.md, 13 dic 2026): reemplazan el peso de O*NET
+// Correcciones de la revisión manual (validacion-roles.md en la carpeta de entrega, 13 dic 2026): reemplazan el peso de O*NET
 const VALIDADOS = {
   'ing_software → arquitecto_software': 0.9,
   'redes → ingeniero_infraestructura': 0.8,
@@ -109,5 +109,5 @@ if (opcion === '--escribir') {
     'tabla,codigo,ocupacion,elemento,importancia\n' +
     filas.filter((f) => Object.values(ELEMENTOS).flat().includes(f.elemento))
       .map((f) => [f.tabla, f.codigo, `"${f.ocupacion}"`, f.elemento, f.importancia].join(',')).join('\n') + '\n')
-  console.log('\nEscritos: datos/relaciones.json y Docs and md/fuentes/onet-extracto.csv')
+  console.log('\nEscritos: datos/relaciones.json y datos/fuentes/onet-extracto.csv')
 }
