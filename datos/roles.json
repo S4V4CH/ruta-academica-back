@@ -1,0 +1,56 @@
+[
+  {
+    "id": "desarrollador_software",
+    "nombre": "Desarrollador de software",
+    "descripcion": "Programa, construye e implementa sistemas tecnológicos.",
+    "fuente": "oficial"
+  },
+  {
+    "id": "analista_datos",
+    "nombre": "Analista de datos",
+    "descripcion": "Convierte datos en información útil para resolver problemas y definir estrategias.",
+    "fuente": "oficial"
+  },
+  {
+    "id": "arquitecto_software",
+    "nombre": "Arquitecto de software",
+    "descripcion": "Define la infraestructura, el diseño, las tecnologías y las normas de los proyectos de TI.",
+    "fuente": "oficial"
+  },
+  {
+    "id": "lider_proyectos_ti",
+    "nombre": "Líder de proyectos TI",
+    "descripcion": "Gestiona y coordina proyectos para alcanzar sus objetivos.",
+    "fuente": "oficial"
+  },
+  {
+    "id": "consultor_ti",
+    "nombre": "Consultor en TI",
+    "descripcion": "Asesora proyectos y productos para generar valor con herramientas y tecnologías.",
+    "fuente": "oficial"
+  },
+  {
+    "id": "cientifico_datos",
+    "nombre": "Científico de datos",
+    "descripcion": "Construye modelos estadísticos y de aprendizaje automático para extraer conocimiento de los datos.",
+    "fuente": "propuesto"
+  },
+  {
+    "id": "administrador_bd",
+    "nombre": "Administrador de bases de datos",
+    "descripcion": "Diseña, mantiene y asegura el funcionamiento de las bases de datos de una organización.",
+    "fuente": "propuesto"
+  },
+  {
+    "id": "ingeniero_infraestructura",
+    "nombre": "Ingeniero de infraestructura y redes",
+    "descripcion": "Administra redes, servidores y plataformas que soportan los servicios de TI.",
+    "fuente": "propuesto"
+  },
+  {
+    "id": "auditor_si",
+    "nombre": "Auditor de sistemas de información",
+    "descripcion": "Evalúa controles, riesgos y cumplimiento normativo de los sistemas de información.",
+    "fuente": "propuesto"
+  }
+]

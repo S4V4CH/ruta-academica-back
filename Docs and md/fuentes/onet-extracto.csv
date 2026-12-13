@@ -1,0 +1,128 @@
+# Extracto de O*NET 31.0 (https://www.onetcenter.org/database.html), licencia CC BY 4.0. Solo las filas de importancia (IM) usadas en el proyecto.
+tabla,codigo,ocupacion,elemento,importancia
+essential_skills,15-1211.00,"Computer Systems Analysts",Mathematics,3
+essential_skills,15-1211.00,"Computer Systems Analysts",Science,2.25
+essential_skills,15-1212.00,"Information Security Analysts",Mathematics,2.25
+essential_skills,15-1212.00,"Information Security Analysts",Science,1.88
+essential_skills,15-1242.00,"Database Administrators",Mathematics,3
+essential_skills,15-1242.00,"Database Administrators",Science,2
+essential_skills,15-1244.00,"Network and Computer Systems Administrators",Mathematics,2.75
+essential_skills,15-1244.00,"Network and Computer Systems Administrators",Science,2.12
+essential_skills,15-1252.00,"Software Developers",Mathematics,2.75
+essential_skills,15-1252.00,"Software Developers",Science,2.12
+essential_skills,15-1299.08,"Computer Systems Engineers/Architects",Mathematics,3
+essential_skills,15-1299.08,"Computer Systems Engineers/Architects",Science,3
+essential_skills,15-1299.09,"Information Technology Project Managers",Mathematics,2.88
+essential_skills,15-1299.09,"Information Technology Project Managers",Science,2.12
+essential_skills,15-2051.00,"Data Scientists",Mathematics,4.38
+essential_skills,15-2051.00,"Data Scientists",Science,2.5
+essential_skills,15-2051.01,"Business Intelligence Analysts",Mathematics,3.5
+essential_skills,15-2051.01,"Business Intelligence Analysts",Science,1.62
+transferable_skills,15-1211.00,"Computer Systems Analysts",Technology Design,2.88
+transferable_skills,15-1211.00,"Computer Systems Analysts",Equipment Selection,2.25
+transferable_skills,15-1211.00,"Computer Systems Analysts",Installation,1.62
+transferable_skills,15-1211.00,"Computer Systems Analysts",Programming,3.25
+transferable_skills,15-1211.00,"Computer Systems Analysts",Troubleshooting,3.12
+transferable_skills,15-1211.00,"Computer Systems Analysts",Quality Control Analysis,3
+transferable_skills,15-1211.00,"Computer Systems Analysts",Systems Analysis,3.75
+transferable_skills,15-1211.00,"Computer Systems Analysts",Management of Personnel Resources,2.88
+transferable_skills,15-1212.00,"Information Security Analysts",Technology Design,2.12
+transferable_skills,15-1212.00,"Information Security Analysts",Equipment Selection,1.75
+transferable_skills,15-1212.00,"Information Security Analysts",Installation,1.5
+transferable_skills,15-1212.00,"Information Security Analysts",Programming,2.62
+transferable_skills,15-1212.00,"Information Security Analysts",Troubleshooting,2.12
+transferable_skills,15-1212.00,"Information Security Analysts",Quality Control Analysis,3
+transferable_skills,15-1212.00,"Information Security Analysts",Systems Analysis,3.38
+transferable_skills,15-1212.00,"Information Security Analysts",Management of Personnel Resources,2.88
+transferable_skills,15-1242.00,"Database Administrators",Technology Design,2.38
+transferable_skills,15-1242.00,"Database Administrators",Equipment Selection,1.5
+transferable_skills,15-1242.00,"Database Administrators",Installation,1.38
+transferable_skills,15-1242.00,"Database Administrators",Programming,3.38
+transferable_skills,15-1242.00,"Database Administrators",Troubleshooting,2.5
+transferable_skills,15-1242.00,"Database Administrators",Quality Control Analysis,2.5
+transferable_skills,15-1242.00,"Database Administrators",Systems Analysis,3.12
+transferable_skills,15-1242.00,"Database Administrators",Management of Personnel Resources,2.75
+transferable_skills,15-1244.00,"Network and Computer Systems Administrators",Technology Design,2.75
+transferable_skills,15-1244.00,"Network and Computer Systems Administrators",Equipment Selection,2.88
+transferable_skills,15-1244.00,"Network and Computer Systems Administrators",Installation,2.62
+transferable_skills,15-1244.00,"Network and Computer Systems Administrators",Programming,3.5
+transferable_skills,15-1244.00,"Network and Computer Systems Administrators",Troubleshooting,4
+transferable_skills,15-1244.00,"Network and Computer Systems Administrators",Quality Control Analysis,3.38
+transferable_skills,15-1244.00,"Network and Computer Systems Administrators",Systems Analysis,4
+transferable_skills,15-1244.00,"Network and Computer Systems Administrators",Management of Personnel Resources,2.88
+transferable_skills,15-1252.00,"Software Developers",Technology Design,3.38
+transferable_skills,15-1252.00,"Software Developers",Equipment Selection,2.12
+transferable_skills,15-1252.00,"Software Developers",Installation,1.88
+transferable_skills,15-1252.00,"Software Developers",Programming,4
+transferable_skills,15-1252.00,"Software Developers",Troubleshooting,2.62
+transferable_skills,15-1252.00,"Software Developers",Quality Control Analysis,2.75
+transferable_skills,15-1252.00,"Software Developers",Systems Analysis,3.5
+transferable_skills,15-1252.00,"Software Developers",Management of Personnel Resources,2.25
+transferable_skills,15-1299.08,"Computer Systems Engineers/Architects",Technology Design,2.5
+transferable_skills,15-1299.08,"Computer Systems Engineers/Architects",Equipment Selection,2.12
+transferable_skills,15-1299.08,"Computer Systems Engineers/Architects",Installation,1.62
+transferable_skills,15-1299.08,"Computer Systems Engineers/Architects",Programming,3.5
+transferable_skills,15-1299.08,"Computer Systems Engineers/Architects",Troubleshooting,2.5
+transferable_skills,15-1299.08,"Computer Systems Engineers/Architects",Quality Control Analysis,3.12
+transferable_skills,15-1299.08,"Computer Systems Engineers/Architects",Systems Analysis,3.88
+transferable_skills,15-1299.08,"Computer Systems Engineers/Architects",Management of Personnel Resources,3
+transferable_skills,15-1299.09,"Information Technology Project Managers",Technology Design,2.12
+transferable_skills,15-1299.09,"Information Technology Project Managers",Equipment Selection,1
+transferable_skills,15-1299.09,"Information Technology Project Managers",Installation,1
+transferable_skills,15-1299.09,"Information Technology Project Managers",Programming,2.25
+transferable_skills,15-1299.09,"Information Technology Project Managers",Troubleshooting,1.5
+transferable_skills,15-1299.09,"Information Technology Project Managers",Quality Control Analysis,2.5
+transferable_skills,15-1299.09,"Information Technology Project Managers",Systems Analysis,3.75
+transferable_skills,15-1299.09,"Information Technology Project Managers",Management of Personnel Resources,3.88
+transferable_skills,15-2051.00,"Data Scientists",Technology Design,1.62
+transferable_skills,15-2051.00,"Data Scientists",Equipment Selection,1.12
+transferable_skills,15-2051.00,"Data Scientists",Installation,1
+transferable_skills,15-2051.00,"Data Scientists",Programming,3.75
+transferable_skills,15-2051.00,"Data Scientists",Troubleshooting,1.12
+transferable_skills,15-2051.00,"Data Scientists",Quality Control Analysis,1.88
+transferable_skills,15-2051.00,"Data Scientists",Systems Analysis,2.75
+transferable_skills,15-2051.00,"Data Scientists",Management of Personnel Resources,2.38
+transferable_skills,15-2051.01,"Business Intelligence Analysts",Technology Design,1.62
+transferable_skills,15-2051.01,"Business Intelligence Analysts",Equipment Selection,1
+transferable_skills,15-2051.01,"Business Intelligence Analysts",Installation,1
+transferable_skills,15-2051.01,"Business Intelligence Analysts",Programming,2.5
+transferable_skills,15-2051.01,"Business Intelligence Analysts",Troubleshooting,1
+transferable_skills,15-2051.01,"Business Intelligence Analysts",Quality Control Analysis,2
+transferable_skills,15-2051.01,"Business Intelligence Analysts",Systems Analysis,3.12
+transferable_skills,15-2051.01,"Business Intelligence Analysts",Management of Personnel Resources,2.12
+knowledge,15-1211.00,"Computer Systems Analysts",Administration and Management,3.2
+knowledge,15-1211.00,"Computer Systems Analysts",Mathematics,3.25
+knowledge,15-1211.00,"Computer Systems Analysts",Physics,1.29
+knowledge,15-1211.00,"Computer Systems Analysts",Telecommunications,2.97
+knowledge,15-1212.00,"Information Security Analysts",Administration and Management,3.68
+knowledge,15-1212.00,"Information Security Analysts",Mathematics,2.87
+knowledge,15-1212.00,"Information Security Analysts",Physics,1.37
+knowledge,15-1212.00,"Information Security Analysts",Telecommunications,3.64
+knowledge,15-1242.00,"Database Administrators",Administration and Management,3.1
+knowledge,15-1242.00,"Database Administrators",Mathematics,3.55
+knowledge,15-1242.00,"Database Administrators",Physics,1.58
+knowledge,15-1242.00,"Database Administrators",Telecommunications,3.54
+knowledge,15-1244.00,"Network and Computer Systems Administrators",Administration and Management,3.17
+knowledge,15-1244.00,"Network and Computer Systems Administrators",Mathematics,2.4
+knowledge,15-1244.00,"Network and Computer Systems Administrators",Physics,1.33
+knowledge,15-1244.00,"Network and Computer Systems Administrators",Telecommunications,3.57
+knowledge,15-1252.00,"Software Developers",Administration and Management,2.25
+knowledge,15-1252.00,"Software Developers",Mathematics,3.57
+knowledge,15-1252.00,"Software Developers",Physics,1.28
+knowledge,15-1252.00,"Software Developers",Telecommunications,2.62
+knowledge,15-1299.08,"Computer Systems Engineers/Architects",Administration and Management,3.29
+knowledge,15-1299.08,"Computer Systems Engineers/Architects",Mathematics,2.91
+knowledge,15-1299.08,"Computer Systems Engineers/Architects",Physics,1.91
+knowledge,15-1299.08,"Computer Systems Engineers/Architects",Telecommunications,3.95
+knowledge,15-1299.09,"Information Technology Project Managers",Administration and Management,4
+knowledge,15-1299.09,"Information Technology Project Managers",Mathematics,3.14
+knowledge,15-1299.09,"Information Technology Project Managers",Physics,1.81
+knowledge,15-1299.09,"Information Technology Project Managers",Telecommunications,3.19
+knowledge,15-2051.00,"Data Scientists",Administration and Management,2.12
+knowledge,15-2051.00,"Data Scientists",Mathematics,4.52
+knowledge,15-2051.00,"Data Scientists",Physics,1.84
+knowledge,15-2051.00,"Data Scientists",Telecommunications,1.48
+knowledge,15-2051.01,"Business Intelligence Analysts",Administration and Management,3.14
+knowledge,15-2051.01,"Business Intelligence Analysts",Mathematics,3.82
+knowledge,15-2051.01,"Business Intelligence Analysts",Physics,1.09
+knowledge,15-2051.01,"Business Intelligence Analysts",Telecommunications,1.55

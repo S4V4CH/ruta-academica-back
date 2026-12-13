@@ -1,0 +1,72 @@
+# Ruta académica · back
+
+API, datos, scripts y documentación de Ruta académica, el prototipo para Ingeniería de Sistemas de la Universidad Católica Luis Amigó (reto técnico de la Unidad de Estrategia del Dato y Analítica). La interfaz está en el repo `ruta-academica-front`.
+
+**Sin dependencias:** usa el servidor HTTP y SQLite que trae Node (22.5 o superior). Al arrancar, Node avisa que SQLite es experimental; es esperado.
+
+## Cómo ejecutarlo
+
+```
+npm start            # http://localhost:3000
+```
+
+| Variable | Por defecto | Para qué |
+|---|---|---|
+| `PORT` | `3000` | Puerto de la API |
+| `RUTA_DB` | `ruta.db` | Archivo SQLite de eventos (`:memory:` para pruebas) |
+| `ORIGEN` | `http://localhost:5173` | Origen del front permitido por CORS |
+
+La primera vez, la base se siembra con los 480 eventos simulados. Para volver a ese estado, borra `ruta.db`.
+
+## API
+
+| Método y ruta | Devuelve |
+|---|---|
+| `GET /api/catalogo` | Datos públicos del plan: oferta, competencias, roles y relaciones |
+| `GET /api/estudiantes` | Lista para el selector: `id`, `alias` y `semestre` (sin notas) |
+| `GET /api/pasaporte/:id` | El registro de ese estudiante y, por competencia, su nivel y el promedio de su semestre (`null` si el grupo tiene menos de 5). 404 si no existe |
+| `GET /api/tablero` | Solo agregados: cifras, interés por rol, demanda frente a cobertura, ofertas con más interés, mapa de calor y hallazgos del plan |
+| `POST /api/eventos` | Registra `{ estudiante, tipo, objeto }` desde la Ruta. `tipo` es `explora_rol` o `selecciona_oferta` y `objeto` debe existir en el catálogo; si no, 400. Cuerpo de más de 1 KB: 413 |
+
+**Privacidad:** el navegador nunca recibe las notas de otros estudiantes. Los niveles y promedios de grupo se calculan aquí (`calculos.mjs`), y el tablero solo recibe totales. No hay autenticación: en producción, el id del pasaporte vendría del inicio de sesión institucional.
+
+## Datos y su origen
+
+Cada dato lleva un campo `fuente` (`oficial`, `propuesto`, `onet`, `validado`, `ejemplo` o `simulado`), y los eventos de la Ruta se guardan como `registrado`.
+
+| Archivo (`datos/`) | Contenido | Origen |
+|---|---|---|
+| `programa.json` | Programa, cupos de electivas y componentes del perfil de egreso | Oficial |
+| `oferta.json` | 47 materias, 8 electivas y 6 certificaciones, con nivel sugerido | Materias y electivas oficiales; certificaciones de ejemplo |
+| `competencias.json` | 14 competencias agrupadas por componente del perfil de egreso | Propuesto |
+| `relaciones.json` · `ofertaCompetencia` | 84 relaciones materia → competencia (peso de 0.3 a 1.0) | Propuestas a partir del nombre y nivel de cada materia, revisadas por Santiago (3 pesos `validado`, 3 relaciones quitadas) |
+| `relaciones.json` · `competenciaRol` | 48 relaciones competencia → rol | 29 de O*NET 31.0 (CC BY 4.0) con evidencia, 2 ajustadas en la revisión (`validado`) y 17 propuestas |
+| `roles.json` | 9 roles | 5 del perfil ocupacional oficial y 4 propuestos |
+| `estudiantes.json`, `eventos.json` | 50 estudiantes y 480 eventos | Simulados (Ley 1581 de 2012: no se usan datos personales) |
+
+## Herramientas reproducibles
+
+- `npm run simular`: regenera los estudiantes y eventos simulados. La semilla es fija.
+- `npm run onet -- <carpeta-onet31> [--escribir]`: recalcula los pesos competencia → rol desde la base O*NET 31.0 ([descarga](https://www.onetcenter.org/database.html)). Sin `--escribir` solo muestra el diff.
+
+## Estructura
+
+```
+servidor.mjs     API (node:http) y eventos en SQLite (node:sqlite)
+calculos.mjs     nivel del pasaporte, promedio del grupo y agregados del tablero
+datos/           JSON del catálogo y simulados
+herramientas/    scripts de O*NET y simulación
+Docs and md/     contexto, decisiones, tablas de validación, extracto de O*NET y el PDF del reto
+```
+
+## Documentación
+
+- [`Docs and md/contexto-reto-tecnico.md`](Docs%20and%20md/contexto-reto-tecnico.md): decisiones, fórmulas y límites.
+- [`Docs and md/validacion-materias.md`](Docs%20and%20md/validacion-materias.md) y [`Docs and md/validacion-roles.md`](Docs%20and%20md/validacion-roles.md): revisión manual de los pesos.
+
+## Límites conocidos
+
+- Los estudiantes y su uso son simulados: los números de interés son ilustrativos, no hallazgos.
+- Los pesos materia → competencia son heurísticos, revisados por un estudiante y no por el comité curricular.
+- No se modelan prerrequisitos (no estaban disponibles).
+- Sin autenticación. Despliegue (AWS) pendiente.
