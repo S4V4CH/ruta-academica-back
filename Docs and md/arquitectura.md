@@ -13,7 +13,7 @@ flowchart LR
   end
 
   subgraph Back["ruta-academica-back (Node 22, sin dependencias)"]
-    API["servidor.mjs · node:http<br/>GET /api/catalogo<br/>GET /api/estudiantes<br/>GET /api/pasaporte/:id<br/>GET /api/tablero<br/>POST /api/eventos"]
+    API["servidor.mjs · node:http<br/>POST /api/sesion · token en memoria<br/>GET /api/catalogo · /api/estudiantes (público)<br/>GET /api/pasaporte (estudiante)<br/>GET /api/tablero (admin)<br/>POST /api/eventos (estudiante)"]
     C["calculos.mjs<br/>nivel · pasaporte · tablero"]
     J[("datos/*.json<br/>catálogo + simulados")]
     DB[("ruta.db · node:sqlite<br/>eventos simulados + registrados")]
@@ -42,11 +42,11 @@ sequenceDiagram
   participant B as SQLite
   participant T as Tablero (front)
   E->>R: elige "Científico de datos"
-  R->>A: POST /api/eventos { tipo: explora_rol, objeto }
-  A->>A: valida tipo, objeto, id y tamaño
+  R->>A: POST /api/eventos { tipo: explora_rol, objeto } + token
+  A->>A: valida token (estudiante), tipo, objeto y tamaño
   A->>B: INSERT evento (fuente: registrado)
-  E->>T: abre el tablero
-  T->>A: GET /api/tablero
+  Note over T: el administrador abre el tablero
+  T->>A: GET /api/tablero + token de admin
   A->>B: SELECT eventos
   A-->>T: solo agregados (cifras, interés, demanda, calor)
 ```
@@ -60,6 +60,17 @@ sequenceDiagram
 | Eventos de uso | SQLite (`ruta.db`) | Solo totales a través de `/api/tablero` |
 
 Por eso `nivel()` vive en el back (`calculos.mjs`): para comparar a un estudiante con su grupo hacen falta las notas de los demás, y esas no salen del servidor.
+
+## Cuentas y permisos
+
+Inicio de sesión de demostración: se elige "estudiante" (uno de los 50 simulados) o "administrador", sin contraseña. El servidor entrega un token y **es él quien hace cumplir los permisos**; esconder pestañas en el front es solo comodidad.
+
+| Ruta | Estudiante | Administrador | Sin sesión |
+|---|---|---|---|
+| `/api/catalogo`, `/api/estudiantes` | Sí | Sí | Sí |
+| `/api/pasaporte` | Solo el suyo | 403 | 401 |
+| `/api/tablero` | 403 | Sí | 401 |
+| `POST /api/eventos` | Sí, con su id y semestre | 403 | 401 |
 
 ## Por qué así
 

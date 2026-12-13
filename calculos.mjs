@@ -71,7 +71,7 @@ export function tablero(eventos, { oferta, competencias, roles, relaciones, OFER
   })).sort((a, b) => b.eventos - a.eventos).slice(0, 10)
 
   // 4. Evolución por semestre: participación de cada rol en las exploraciones de cada semestre.
-  //    Los eventos registrados en vivo no traen semestre (sesión anónima) y no entran aquí.
+  //    Los eventos registrados en vivo traen el semestre del estudiante de la sesión, así que también cuentan.
   const semestres = [...new Set(exploraciones.map((e) => e.semestre).filter(Boolean))].sort((a, b) => a - b)
   const calor = Object.fromEntries(roles.map((r) => [r.id, Object.fromEntries(semestres.map((s) => {
     const delSemestre = exploraciones.filter((e) => e.semestre === s)

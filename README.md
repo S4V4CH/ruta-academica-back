@@ -22,13 +22,17 @@ La primera vez, la base se siembra con los 480 eventos simulados. Para volver a 
 
 | Método y ruta | Devuelve |
 |---|---|
-| `GET /api/catalogo` | Datos públicos del plan: oferta, competencias, roles y relaciones |
-| `GET /api/estudiantes` | Lista para el selector: `id`, `alias` y `semestre` (sin notas) |
-| `GET /api/pasaporte/:id` | El registro de ese estudiante y, por competencia, su nivel y el promedio de su semestre (`null` si el grupo tiene menos de 5). 404 si no existe |
-| `GET /api/tablero` | Solo agregados: cifras, interés por rol, demanda frente a cobertura, ofertas con más interés, mapa de calor y hallazgos del plan |
-| `POST /api/eventos` | Registra `{ estudiante, tipo, objeto }` desde la Ruta. `tipo` es `explora_rol` o `selecciona_oferta` y `objeto` debe existir en el catálogo; si no, 400. Cuerpo de más de 1 KB: 413 |
+| `POST /api/sesion` | Público. Cuenta de demostración `{ tipo: "estudiante", id }` o `{ tipo: "admin" }`; devuelve un token. 400 si la cuenta no existe |
+| `POST /api/salir` | Invalida el token |
+| `GET /api/catalogo` | Público. Datos del plan: oferta, competencias, roles y relaciones |
+| `GET /api/estudiantes` | Público. Lista para la pantalla de entrada: `id`, `alias` y `semestre` (sin notas) |
+| `GET /api/pasaporte` | **Estudiante.** Su propio registro (el id sale del token) y, por competencia, su nivel y el promedio de su semestre (`null` si el grupo tiene menos de 5) |
+| `GET /api/tablero` | **Administrador.** Solo agregados: cifras, interés por rol, demanda frente a cobertura, ofertas con más interés, mapa de calor y hallazgos del plan |
+| `POST /api/eventos` | **Estudiante.** Registra `{ tipo, objeto }` desde la Ruta con el id y el semestre de la sesión. `tipo` es `explora_rol` o `selecciona_oferta` y `objeto` debe existir en el catálogo; si no, 400. Cuerpo de más de 1 KB: 413 |
 
-**Privacidad:** el navegador nunca recibe las notas de otros estudiantes. Los niveles y promedios de grupo se calculan aquí (`calculos.mjs`), y el tablero solo recibe totales. No hay autenticación: en producción, el id del pasaporte vendría del inicio de sesión institucional.
+Las rutas protegidas piden `Authorization: Bearer <token>`: sin sesión responden 401 y con una cuenta de otro tipo, 403.
+
+**Privacidad:** el navegador nunca recibe las notas de otros estudiantes. Los niveles y promedios de grupo se calculan aquí (`calculos.mjs`), y el tablero solo recibe totales. **Cuentas de demostración:** no hay contraseñas y las sesiones viven en memoria (reiniciar el servidor las cierra); en producción, el inicio de sesión sería el institucional.
 
 ## Datos y su origen
 
