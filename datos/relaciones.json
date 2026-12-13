@@ -422,6 +422,41 @@
       "oferta": "elec_desarrollo_web",
       "competencia": "bases_datos",
       "peso": 0.5
+    },
+    {
+      "oferta": "curso_powerbi",
+      "competencia": "analitica_ia",
+      "peso": 0.5
+    },
+    {
+      "oferta": "curso_powerbi",
+      "competencia": "estadistica",
+      "peso": 0.3
+    },
+    {
+      "oferta": "curso_git",
+      "competencia": "ing_software",
+      "peso": 0.4
+    },
+    {
+      "oferta": "curso_git",
+      "competencia": "programacion",
+      "peso": 0.3
+    },
+    {
+      "oferta": "curso_sql",
+      "competencia": "bases_datos",
+      "peso": 0.6
+    },
+    {
+      "oferta": "curso_liderazgo",
+      "competencia": "gestion_ti",
+      "peso": 0.4
+    },
+    {
+      "oferta": "curso_liderazgo",
+      "competencia": "innovacion",
+      "peso": 0.3
     }
   ],
   "competenciaRol": [

@@ -512,5 +512,49 @@
     "detalle": {
       "entidad": "Google (Coursera)"
     }
+  },
+  {
+    "id": "curso_powerbi",
+    "nombre": "Excel avanzado y Power BI",
+    "tipo": "curso",
+    "creditos": null,
+    "semestre": null,
+    "fuente": "ejemplo",
+    "detalle": {
+      "entidad": "Educación continua (ejemplo)"
+    }
+  },
+  {
+    "id": "curso_git",
+    "nombre": "Git y GitHub para equipos",
+    "tipo": "curso",
+    "creditos": null,
+    "semestre": null,
+    "fuente": "ejemplo",
+    "detalle": {
+      "entidad": "Educación continua (ejemplo)"
+    }
+  },
+  {
+    "id": "curso_sql",
+    "nombre": "SQL práctico",
+    "tipo": "curso",
+    "creditos": null,
+    "semestre": null,
+    "fuente": "ejemplo",
+    "detalle": {
+      "entidad": "Educación continua (ejemplo)"
+    }
+  },
+  {
+    "id": "curso_liderazgo",
+    "nombre": "Liderazgo y comunicación de proyectos",
+    "tipo": "curso",
+    "creditos": null,
+    "semestre": null,
+    "fuente": "ejemplo",
+    "detalle": {
+      "entidad": "Educación continua (ejemplo)"
+    }
   }
 ]

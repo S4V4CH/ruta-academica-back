@@ -3,7 +3,7 @@
     "id": "ev001",
     "estudiante": "est10",
     "tipo": "marca_interes",
-    "objeto": "ingles_a2",
+    "objeto": "lenguajes_prog",
     "semestre": 2,
     "fecha": "2026-08-01",
     "fuente": "simulado"
@@ -30,7 +30,7 @@
     "id": "ev004",
     "estudiante": "est47",
     "tipo": "marca_interes",
-    "objeto": "inv_cuantitativa",
+    "objeto": "mat_discretas",
     "semestre": 10,
     "fecha": "2026-08-01",
     "fuente": "simulado"
@@ -66,7 +66,7 @@
     "id": "ev008",
     "estudiante": "est22",
     "tipo": "selecciona_oferta",
-    "objeto": "etica_axiologia",
+    "objeto": "vv_software",
     "semestre": 5,
     "fecha": "2026-08-03",
     "fuente": "simulado"
@@ -111,7 +111,7 @@
     "id": "ev013",
     "estudiante": "est09",
     "tipo": "marca_interes",
-    "objeto": "calc_int",
+    "objeto": "lenguajes_prog",
     "semestre": 2,
     "fecha": "2026-08-04",
     "fuente": "simulado"
@@ -120,7 +120,7 @@
     "id": "ev014",
     "estudiante": "est10",
     "tipo": "marca_interes",
-    "objeto": "ing_economica",
+    "objeto": "inv_cuantitativa",
     "semestre": 2,
     "fecha": "2026-08-04",
     "fuente": "simulado"
@@ -129,7 +129,7 @@
     "id": "ev015",
     "estudiante": "est12",
     "tipo": "selecciona_oferta",
-    "objeto": "ingles_a1",
+    "objeto": "innovacion",
     "semestre": 3,
     "fecha": "2026-08-04",
     "fuente": "simulado"
@@ -138,7 +138,7 @@
     "id": "ev016",
     "estudiante": "est13",
     "tipo": "selecciona_oferta",
-    "objeto": "cert_google_datos",
+    "objeto": "elec_big_data",
     "semestre": 3,
     "fecha": "2026-08-04",
     "fuente": "simulado"
@@ -255,7 +255,7 @@
     "id": "ev029",
     "estudiante": "est14",
     "tipo": "marca_interes",
-    "objeto": "elec_desarrollo_web",
+    "objeto": "curso_sql",
     "semestre": 3,
     "fecha": "2026-08-07",
     "fuente": "simulado"
@@ -291,7 +291,7 @@
     "id": "ev033",
     "estudiante": "est33",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_analisis_datos",
+    "objeto": "elec_machine_learning",
     "semestre": 7,
     "fecha": "2026-08-07",
     "fuente": "simulado"
@@ -309,7 +309,7 @@
     "id": "ev035",
     "estudiante": "est20",
     "tipo": "selecciona_oferta",
-    "objeto": "vv_software",
+    "objeto": "ia",
     "semestre": 4,
     "fecha": "2026-08-08",
     "fuente": "simulado"
@@ -327,7 +327,7 @@
     "id": "ev037",
     "estudiante": "est34",
     "tipo": "marca_interes",
-    "objeto": "est_descriptiva",
+    "objeto": "bd2",
     "semestre": 7,
     "fecha": "2026-08-08",
     "fuente": "simulado"
@@ -336,7 +336,7 @@
     "id": "ev038",
     "estudiante": "est45",
     "tipo": "selecciona_oferta",
-    "objeto": "cert_aws",
+    "objeto": "cert_ccna",
     "semestre": 9,
     "fecha": "2026-08-08",
     "fuente": "simulado"
@@ -345,7 +345,7 @@
     "id": "ev039",
     "estudiante": "est50",
     "tipo": "marca_interes",
-    "objeto": "elec_cloud",
+    "objeto": "elec_python",
     "semestre": 10,
     "fecha": "2026-08-08",
     "fuente": "simulado"
@@ -363,7 +363,7 @@
     "id": "ev041",
     "estudiante": "est32",
     "tipo": "marca_interes",
-    "objeto": "elec_machine_learning",
+    "objeto": "curso_liderazgo",
     "semestre": 7,
     "fecha": "2026-08-09",
     "fuente": "simulado"
@@ -372,7 +372,7 @@
     "id": "ev042",
     "estudiante": "est37",
     "tipo": "marca_interes",
-    "objeto": "contexto_amigoniano",
+    "objeto": "ingles_b1_1",
     "semestre": 8,
     "fecha": "2026-08-09",
     "fuente": "simulado"
@@ -381,7 +381,7 @@
     "id": "ev043",
     "estudiante": "est05",
     "tipo": "marca_interes",
-    "objeto": "inv_cuantitativa",
+    "objeto": "est_descriptiva",
     "semestre": 1,
     "fecha": "2026-08-10",
     "fuente": "simulado"
@@ -408,7 +408,7 @@
     "id": "ev046",
     "estudiante": "est12",
     "tipo": "selecciona_oferta",
-    "objeto": "est_descriptiva",
+    "objeto": "arq_sistemas",
     "semestre": 3,
     "fecha": "2026-08-10",
     "fuente": "simulado"
@@ -417,7 +417,7 @@
     "id": "ev047",
     "estudiante": "est18",
     "tipo": "marca_interes",
-    "objeto": "est_inferencial",
+    "objeto": "ing_software",
     "semestre": 4,
     "fecha": "2026-08-10",
     "fuente": "simulado"
@@ -462,7 +462,7 @@
     "id": "ev052",
     "estudiante": "est50",
     "tipo": "marca_interes",
-    "objeto": "vv_software",
+    "objeto": "informatica_juridica",
     "semestre": 10,
     "fecha": "2026-08-11",
     "fuente": "simulado"
@@ -480,7 +480,7 @@
     "id": "ev054",
     "estudiante": "est13",
     "tipo": "marca_interes",
-    "objeto": "analitica_datos",
+    "objeto": "cert_google_datos",
     "semestre": 3,
     "fecha": "2026-08-12",
     "fuente": "simulado"
@@ -489,7 +489,7 @@
     "id": "ev055",
     "estudiante": "est13",
     "tipo": "marca_interes",
-    "objeto": "elec_analisis_datos",
+    "objeto": "elec_machine_learning",
     "semestre": 3,
     "fecha": "2026-08-12",
     "fuente": "simulado"
@@ -507,7 +507,7 @@
     "id": "ev057",
     "estudiante": "est11",
     "tipo": "selecciona_oferta",
-    "objeto": "ingles_b1_2",
+    "objeto": "ing_economica",
     "semestre": 3,
     "fecha": "2026-08-13",
     "fuente": "simulado"
@@ -579,7 +579,7 @@
     "id": "ev065",
     "estudiante": "est47",
     "tipo": "marca_interes",
-    "objeto": "ingles_b1_2",
+    "objeto": "fis_ondas",
     "semestre": 10,
     "fecha": "2026-08-15",
     "fuente": "simulado"
@@ -615,7 +615,7 @@
     "id": "ev069",
     "estudiante": "est25",
     "tipo": "marca_interes",
-    "objeto": "cert_google_datos",
+    "objeto": "elec_analisis_datos",
     "semestre": 5,
     "fecha": "2026-08-16",
     "fuente": "simulado"
@@ -642,7 +642,7 @@
     "id": "ev072",
     "estudiante": "est08",
     "tipo": "selecciona_oferta",
-    "objeto": "ing_software",
+    "objeto": "gerencia_ti",
     "semestre": 2,
     "fecha": "2026-08-17",
     "fuente": "simulado"
@@ -651,7 +651,7 @@
     "id": "ev073",
     "estudiante": "est12",
     "tipo": "selecciona_oferta",
-    "objeto": "cert_psm",
+    "objeto": "cert_google_datos",
     "semestre": 3,
     "fecha": "2026-08-17",
     "fuente": "simulado"
@@ -660,7 +660,7 @@
     "id": "ev074",
     "estudiante": "est27",
     "tipo": "selecciona_oferta",
-    "objeto": "fis_mecanica",
+    "objeto": "calc_int",
     "semestre": 6,
     "fecha": "2026-08-17",
     "fuente": "simulado"
@@ -687,7 +687,7 @@
     "id": "ev077",
     "estudiante": "est13",
     "tipo": "marca_interes",
-    "objeto": "estructuras_datos",
+    "objeto": "ingles_b1_2",
     "semestre": 3,
     "fecha": "2026-08-18",
     "fuente": "simulado"
@@ -714,7 +714,7 @@
     "id": "ev080",
     "estudiante": "est25",
     "tipo": "marca_interes",
-    "objeto": "elec_analisis_datos",
+    "objeto": "elec_machine_learning",
     "semestre": 5,
     "fecha": "2026-08-19",
     "fuente": "simulado"
@@ -741,7 +741,7 @@
     "id": "ev083",
     "estudiante": "est10",
     "tipo": "marca_interes",
-    "objeto": "gerencia_ti",
+    "objeto": "ia",
     "semestre": 2,
     "fecha": "2026-08-20",
     "fuente": "simulado"
@@ -750,7 +750,7 @@
     "id": "ev084",
     "estudiante": "est20",
     "tipo": "selecciona_oferta",
-    "objeto": "vv_software",
+    "objeto": "ia",
     "semestre": 4,
     "fecha": "2026-08-20",
     "fuente": "simulado"
@@ -768,7 +768,7 @@
     "id": "ev086",
     "estudiante": "est34",
     "tipo": "marca_interes",
-    "objeto": "cert_google_datos",
+    "objeto": "elec_big_data",
     "semestre": 7,
     "fecha": "2026-08-20",
     "fuente": "simulado"
@@ -840,7 +840,7 @@
     "id": "ev094",
     "estudiante": "est13",
     "tipo": "marca_interes",
-    "objeto": "elec_python",
+    "objeto": "elec_desarrollo_web",
     "semestre": 3,
     "fecha": "2026-08-23",
     "fuente": "simulado"
@@ -849,7 +849,7 @@
     "id": "ev095",
     "estudiante": "est29",
     "tipo": "selecciona_oferta",
-    "objeto": "bd2",
+    "objeto": "poo",
     "semestre": 6,
     "fecha": "2026-08-23",
     "fuente": "simulado"
@@ -858,7 +858,7 @@
     "id": "ev096",
     "estudiante": "est29",
     "tipo": "selecciona_oferta",
-    "objeto": "ecuaciones_dif",
+    "objeto": "estructuras_datos",
     "semestre": 6,
     "fecha": "2026-08-23",
     "fuente": "simulado"
@@ -867,7 +867,7 @@
     "id": "ev097",
     "estudiante": "est41",
     "tipo": "selecciona_oferta",
-    "objeto": "analitica_datos",
+    "objeto": "cert_ccna",
     "semestre": 9,
     "fecha": "2026-08-23",
     "fuente": "simulado"
@@ -876,7 +876,7 @@
     "id": "ev098",
     "estudiante": "est11",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_machine_learning",
+    "objeto": "elec_videojuegos",
     "semestre": 3,
     "fecha": "2026-08-24",
     "fuente": "simulado"
@@ -885,7 +885,7 @@
     "id": "ev099",
     "estudiante": "est17",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_python",
+    "objeto": "elec_desarrollo_web",
     "semestre": 4,
     "fecha": "2026-08-24",
     "fuente": "simulado"
@@ -894,7 +894,7 @@
     "id": "ev100",
     "estudiante": "est23",
     "tipo": "marca_interes",
-    "objeto": "antropologia",
+    "objeto": "est_descriptiva",
     "semestre": 5,
     "fecha": "2026-08-24",
     "fuente": "simulado"
@@ -930,7 +930,7 @@
     "id": "ev104",
     "estudiante": "est43",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_big_data",
+    "objeto": "elec_python",
     "semestre": 9,
     "fecha": "2026-08-25",
     "fuente": "simulado"
@@ -939,7 +939,7 @@
     "id": "ev105",
     "estudiante": "est47",
     "tipo": "marca_interes",
-    "objeto": "ingles_b1_2",
+    "objeto": "fis_ondas",
     "semestre": 10,
     "fecha": "2026-08-25",
     "fuente": "simulado"
@@ -948,7 +948,7 @@
     "id": "ev106",
     "estudiante": "est15",
     "tipo": "marca_interes",
-    "objeto": "cert_google_datos",
+    "objeto": "elec_big_data",
     "semestre": 3,
     "fecha": "2026-08-26",
     "fuente": "simulado"
@@ -975,7 +975,7 @@
     "id": "ev109",
     "estudiante": "est29",
     "tipo": "marca_interes",
-    "objeto": "calc_varias",
+    "objeto": "bd1",
     "semestre": 6,
     "fecha": "2026-08-26",
     "fuente": "simulado"
@@ -984,7 +984,7 @@
     "id": "ev110",
     "estudiante": "est33",
     "tipo": "selecciona_oferta",
-    "objeto": "ing_economica",
+    "objeto": "inv_cuantitativa",
     "semestre": 7,
     "fecha": "2026-08-26",
     "fuente": "simulado"
@@ -1011,7 +1011,7 @@
     "id": "ev113",
     "estudiante": "est40",
     "tipo": "selecciona_oferta",
-    "objeto": "cert_psm",
+    "objeto": "elec_analisis_datos",
     "semestre": 8,
     "fecha": "2026-08-26",
     "fuente": "simulado"
@@ -1029,7 +1029,7 @@
     "id": "ev115",
     "estudiante": "est48",
     "tipo": "selecciona_oferta",
-    "objeto": "cert_aws",
+    "objeto": "cert_ccna",
     "semestre": 10,
     "fecha": "2026-08-26",
     "fuente": "simulado"
@@ -1047,7 +1047,7 @@
     "id": "ev117",
     "estudiante": "est27",
     "tipo": "marca_interes",
-    "objeto": "est_descriptiva",
+    "objeto": "bd2",
     "semestre": 6,
     "fecha": "2026-08-27",
     "fuente": "simulado"
@@ -1083,7 +1083,7 @@
     "id": "ev121",
     "estudiante": "est42",
     "tipo": "selecciona_oferta",
-    "objeto": "cert_capm",
+    "objeto": "cert_istqb",
     "semestre": 9,
     "fecha": "2026-08-27",
     "fuente": "simulado"
@@ -1119,7 +1119,7 @@
     "id": "ev125",
     "estudiante": "est49",
     "tipo": "selecciona_oferta",
-    "objeto": "analitica_datos",
+    "objeto": "cert_google_datos",
     "semestre": 10,
     "fecha": "2026-08-28",
     "fuente": "simulado"
@@ -1128,7 +1128,7 @@
     "id": "ev126",
     "estudiante": "est20",
     "tipo": "marca_interes",
-    "objeto": "elec_analisis_datos",
+    "objeto": "elec_cloud",
     "semestre": 4,
     "fecha": "2026-08-29",
     "fuente": "simulado"
@@ -1137,7 +1137,7 @@
     "id": "ev127",
     "estudiante": "est47",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_python",
+    "objeto": "elec_videojuegos",
     "semestre": 10,
     "fecha": "2026-08-29",
     "fuente": "simulado"
@@ -1182,7 +1182,7 @@
     "id": "ev132",
     "estudiante": "est43",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_python",
+    "objeto": "curso_powerbi",
     "semestre": 9,
     "fecha": "2026-08-30",
     "fuente": "simulado"
@@ -1191,7 +1191,7 @@
     "id": "ev133",
     "estudiante": "est38",
     "tipo": "marca_interes",
-    "objeto": "elec_cloud",
+    "objeto": "elec_fundamentos_python",
     "semestre": 8,
     "fecha": "2026-08-31",
     "fuente": "simulado"
@@ -1209,7 +1209,7 @@
     "id": "ev135",
     "estudiante": "est44",
     "tipo": "marca_interes",
-    "objeto": "elec_machine_learning",
+    "objeto": "elec_fundamentos_python",
     "semestre": 9,
     "fecha": "2026-08-31",
     "fuente": "simulado"
@@ -1245,7 +1245,7 @@
     "id": "ev139",
     "estudiante": "est50",
     "tipo": "selecciona_oferta",
-    "objeto": "intro_sistemas",
+    "objeto": "ingles_a1",
     "semestre": 10,
     "fecha": "2026-09-01",
     "fuente": "simulado"
@@ -1299,7 +1299,7 @@
     "id": "ev145",
     "estudiante": "est42",
     "tipo": "selecciona_oferta",
-    "objeto": "ingles_b1_1",
+    "objeto": "estructuras_datos",
     "semestre": 9,
     "fecha": "2026-09-03",
     "fuente": "simulado"
@@ -1326,7 +1326,7 @@
     "id": "ev148",
     "estudiante": "est44",
     "tipo": "selecciona_oferta",
-    "objeto": "bd1",
+    "objeto": "inv_cuantitativa",
     "semestre": 9,
     "fecha": "2026-09-04",
     "fuente": "simulado"
@@ -1335,7 +1335,7 @@
     "id": "ev149",
     "estudiante": "est03",
     "tipo": "selecciona_oferta",
-    "objeto": "cert_istqb",
+    "objeto": "elec_machine_learning",
     "semestre": 1,
     "fecha": "2026-09-05",
     "fuente": "simulado"
@@ -1362,7 +1362,7 @@
     "id": "ev152",
     "estudiante": "est38",
     "tipo": "selecciona_oferta",
-    "objeto": "cert_capm",
+    "objeto": "cert_google_datos",
     "semestre": 8,
     "fecha": "2026-09-05",
     "fuente": "simulado"
@@ -1398,7 +1398,7 @@
     "id": "ev156",
     "estudiante": "est26",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_fundamentos_python",
+    "objeto": "curso_powerbi",
     "semestre": 6,
     "fecha": "2026-09-06",
     "fuente": "simulado"
@@ -1452,7 +1452,7 @@
     "id": "ev162",
     "estudiante": "est20",
     "tipo": "selecciona_oferta",
-    "objeto": "poo",
+    "objeto": "vv_software",
     "semestre": 4,
     "fecha": "2026-09-07",
     "fuente": "simulado"
@@ -1461,7 +1461,7 @@
     "id": "ev163",
     "estudiante": "est24",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_fundamentos_python",
+    "objeto": "elec_desarrollo_web",
     "semestre": 5,
     "fecha": "2026-09-07",
     "fuente": "simulado"
@@ -1515,7 +1515,7 @@
     "id": "ev169",
     "estudiante": "est06",
     "tipo": "selecciona_oferta",
-    "objeto": "analitica_datos",
+    "objeto": "cert_google_datos",
     "semestre": 2,
     "fecha": "2026-09-10",
     "fuente": "simulado"
@@ -1533,7 +1533,7 @@
     "id": "ev171",
     "estudiante": "est14",
     "tipo": "marca_interes",
-    "objeto": "bd2",
+    "objeto": "est_inferencial",
     "semestre": 3,
     "fecha": "2026-09-10",
     "fuente": "simulado"
@@ -1542,7 +1542,7 @@
     "id": "ev172",
     "estudiante": "est15",
     "tipo": "selecciona_oferta",
-    "objeto": "cert_aws",
+    "objeto": "cert_google_datos",
     "semestre": 3,
     "fecha": "2026-09-10",
     "fuente": "simulado"
@@ -1605,7 +1605,7 @@
     "id": "ev179",
     "estudiante": "est45",
     "tipo": "selecciona_oferta",
-    "objeto": "desarrollo_humano",
+    "objeto": "cert_aws",
     "semestre": 9,
     "fecha": "2026-09-11",
     "fuente": "simulado"
@@ -1614,7 +1614,7 @@
     "id": "ev180",
     "estudiante": "est09",
     "tipo": "selecciona_oferta",
-    "objeto": "mat_discretas",
+    "objeto": "est_inferencial",
     "semestre": 2,
     "fecha": "2026-09-12",
     "fuente": "simulado"
@@ -1623,7 +1623,7 @@
     "id": "ev181",
     "estudiante": "est17",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_videojuegos",
+    "objeto": "curso_git",
     "semestre": 4,
     "fecha": "2026-09-12",
     "fuente": "simulado"
@@ -1650,7 +1650,7 @@
     "id": "ev184",
     "estudiante": "est06",
     "tipo": "marca_interes",
-    "objeto": "elec_fundamentos_python",
+    "objeto": "elec_desarrollo_web",
     "semestre": 2,
     "fecha": "2026-09-13",
     "fuente": "simulado"
@@ -1668,7 +1668,7 @@
     "id": "ev186",
     "estudiante": "est27",
     "tipo": "selecciona_oferta",
-    "objeto": "est_descriptiva",
+    "objeto": "mat_discretas",
     "semestre": 6,
     "fecha": "2026-09-13",
     "fuente": "simulado"
@@ -1677,7 +1677,7 @@
     "id": "ev187",
     "estudiante": "est43",
     "tipo": "marca_interes",
-    "objeto": "ingles_b1_2",
+    "objeto": "bd1",
     "semestre": 9,
     "fecha": "2026-09-13",
     "fuente": "simulado"
@@ -1695,7 +1695,7 @@
     "id": "ev189",
     "estudiante": "est11",
     "tipo": "selecciona_oferta",
-    "objeto": "lenguajes_prog",
+    "objeto": "ingles_b1_1",
     "semestre": 3,
     "fecha": "2026-09-14",
     "fuente": "simulado"
@@ -1740,7 +1740,7 @@
     "id": "ev194",
     "estudiante": "est33",
     "tipo": "marca_interes",
-    "objeto": "analitica_datos",
+    "objeto": "cert_psm",
     "semestre": 7,
     "fecha": "2026-09-15",
     "fuente": "simulado"
@@ -1749,7 +1749,7 @@
     "id": "ev195",
     "estudiante": "est48",
     "tipo": "marca_interes",
-    "objeto": "etica_axiologia",
+    "objeto": "vv_software",
     "semestre": 10,
     "fecha": "2026-09-15",
     "fuente": "simulado"
@@ -1758,7 +1758,7 @@
     "id": "ev196",
     "estudiante": "est11",
     "tipo": "marca_interes",
-    "objeto": "elec_analisis_datos",
+    "objeto": "elec_machine_learning",
     "semestre": 3,
     "fecha": "2026-09-16",
     "fuente": "simulado"
@@ -1776,7 +1776,7 @@
     "id": "ev198",
     "estudiante": "est08",
     "tipo": "selecciona_oferta",
-    "objeto": "est_inferencial",
+    "objeto": "ing_software",
     "semestre": 2,
     "fecha": "2026-09-17",
     "fuente": "simulado"
@@ -1803,7 +1803,7 @@
     "id": "ev201",
     "estudiante": "est11",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_big_data",
+    "objeto": "elec_machine_learning",
     "semestre": 3,
     "fecha": "2026-09-18",
     "fuente": "simulado"
@@ -1821,7 +1821,7 @@
     "id": "ev203",
     "estudiante": "est46",
     "tipo": "marca_interes",
-    "objeto": "poo",
+    "objeto": "ia",
     "semestre": 10,
     "fecha": "2026-09-18",
     "fuente": "simulado"
@@ -1830,7 +1830,7 @@
     "id": "ev204",
     "estudiante": "est38",
     "tipo": "marca_interes",
-    "objeto": "elec_fundamentos_python",
+    "objeto": "curso_powerbi",
     "semestre": 8,
     "fecha": "2026-09-19",
     "fuente": "simulado"
@@ -1938,7 +1938,7 @@
     "id": "ev216",
     "estudiante": "est13",
     "tipo": "marca_interes",
-    "objeto": "cert_psm",
+    "objeto": "elec_analisis_datos",
     "semestre": 3,
     "fecha": "2026-09-22",
     "fuente": "simulado"
@@ -1965,7 +1965,7 @@
     "id": "ev219",
     "estudiante": "est18",
     "tipo": "marca_interes",
-    "objeto": "antropologia",
+    "objeto": "est_descriptiva",
     "semestre": 4,
     "fecha": "2026-09-23",
     "fuente": "simulado"
@@ -1974,7 +1974,7 @@
     "id": "ev220",
     "estudiante": "est33",
     "tipo": "marca_interes",
-    "objeto": "elec_videojuegos",
+    "objeto": "curso_git",
     "semestre": 7,
     "fecha": "2026-09-23",
     "fuente": "simulado"
@@ -1992,7 +1992,7 @@
     "id": "ev222",
     "estudiante": "est47",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_big_data",
+    "objeto": "elec_python",
     "semestre": 10,
     "fecha": "2026-09-23",
     "fuente": "simulado"
@@ -2028,7 +2028,7 @@
     "id": "ev226",
     "estudiante": "est02",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_python",
+    "objeto": "curso_powerbi",
     "semestre": 1,
     "fecha": "2026-09-25",
     "fuente": "simulado"
@@ -2064,7 +2064,7 @@
     "id": "ev230",
     "estudiante": "est19",
     "tipo": "selecciona_oferta",
-    "objeto": "cert_ccna",
+    "objeto": "elec_analisis_datos",
     "semestre": 4,
     "fecha": "2026-09-25",
     "fuente": "simulado"
@@ -2136,7 +2136,7 @@
     "id": "ev238",
     "estudiante": "est26",
     "tipo": "marca_interes",
-    "objeto": "ing_software",
+    "objeto": "poo",
     "semestre": 6,
     "fecha": "2026-09-26",
     "fuente": "simulado"
@@ -2163,7 +2163,7 @@
     "id": "ev241",
     "estudiante": "est22",
     "tipo": "marca_interes",
-    "objeto": "informatica_juridica",
+    "objeto": "desarrollo_humano",
     "semestre": 5,
     "fecha": "2026-09-27",
     "fuente": "simulado"
@@ -2181,7 +2181,7 @@
     "id": "ev243",
     "estudiante": "est04",
     "tipo": "selecciona_oferta",
-    "objeto": "informatica_juridica",
+    "objeto": "desarrollo_humano",
     "semestre": 1,
     "fecha": "2026-09-28",
     "fuente": "simulado"
@@ -2271,7 +2271,7 @@
     "id": "ev253",
     "estudiante": "est02",
     "tipo": "marca_interes",
-    "objeto": "cert_google_datos",
+    "objeto": "elec_analisis_datos",
     "semestre": 1,
     "fecha": "2026-10-03",
     "fuente": "simulado"
@@ -2280,7 +2280,7 @@
     "id": "ev254",
     "estudiante": "est14",
     "tipo": "marca_interes",
-    "objeto": "est_inferencial",
+    "objeto": "ia",
     "semestre": 3,
     "fecha": "2026-10-03",
     "fuente": "simulado"
@@ -2298,7 +2298,7 @@
     "id": "ev256",
     "estudiante": "est45",
     "tipo": "selecciona_oferta",
-    "objeto": "cert_psm",
+    "objeto": "elec_analisis_datos",
     "semestre": 9,
     "fecha": "2026-10-03",
     "fuente": "simulado"
@@ -2316,7 +2316,7 @@
     "id": "ev258",
     "estudiante": "est32",
     "tipo": "marca_interes",
-    "objeto": "gerencia_ti",
+    "objeto": "etica_axiologia",
     "semestre": 7,
     "fecha": "2026-10-04",
     "fuente": "simulado"
@@ -2352,7 +2352,7 @@
     "id": "ev262",
     "estudiante": "est39",
     "tipo": "marca_interes",
-    "objeto": "elec_python",
+    "objeto": "curso_powerbi",
     "semestre": 8,
     "fecha": "2026-10-05",
     "fuente": "simulado"
@@ -2361,7 +2361,7 @@
     "id": "ev263",
     "estudiante": "est02",
     "tipo": "marca_interes",
-    "objeto": "bd2",
+    "objeto": "est_inferencial",
     "semestre": 1,
     "fecha": "2026-10-06",
     "fuente": "simulado"
@@ -2388,7 +2388,7 @@
     "id": "ev266",
     "estudiante": "est19",
     "tipo": "marca_interes",
-    "objeto": "est_descriptiva",
+    "objeto": "mat_discretas",
     "semestre": 4,
     "fecha": "2026-10-06",
     "fuente": "simulado"
@@ -2397,7 +2397,7 @@
     "id": "ev267",
     "estudiante": "est22",
     "tipo": "selecciona_oferta",
-    "objeto": "cert_ccna",
+    "objeto": "cert_capm",
     "semestre": 5,
     "fecha": "2026-10-06",
     "fuente": "simulado"
@@ -2415,7 +2415,7 @@
     "id": "ev269",
     "estudiante": "est05",
     "tipo": "selecciona_oferta",
-    "objeto": "ia",
+    "objeto": "analitica_datos",
     "semestre": 1,
     "fecha": "2026-10-08",
     "fuente": "simulado"
@@ -2424,7 +2424,7 @@
     "id": "ev270",
     "estudiante": "est14",
     "tipo": "selecciona_oferta",
-    "objeto": "analitica_datos",
+    "objeto": "elec_analisis_datos",
     "semestre": 3,
     "fecha": "2026-10-08",
     "fuente": "simulado"
@@ -2433,7 +2433,7 @@
     "id": "ev271",
     "estudiante": "est20",
     "tipo": "selecciona_oferta",
-    "objeto": "poo",
+    "objeto": "vv_software",
     "semestre": 4,
     "fecha": "2026-10-08",
     "fuente": "simulado"
@@ -2478,7 +2478,7 @@
     "id": "ev276",
     "estudiante": "est14",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_machine_learning",
+    "objeto": "elec_desarrollo_web",
     "semestre": 3,
     "fecha": "2026-10-10",
     "fuente": "simulado"
@@ -2487,7 +2487,7 @@
     "id": "ev277",
     "estudiante": "est18",
     "tipo": "marca_interes",
-    "objeto": "etica_axiologia",
+    "objeto": "desarrollo_humano",
     "semestre": 4,
     "fecha": "2026-10-10",
     "fuente": "simulado"
@@ -2523,7 +2523,7 @@
     "id": "ev281",
     "estudiante": "est31",
     "tipo": "marca_interes",
-    "objeto": "elec_big_data",
+    "objeto": "elec_machine_learning",
     "semestre": 7,
     "fecha": "2026-10-11",
     "fuente": "simulado"
@@ -2532,7 +2532,7 @@
     "id": "ev282",
     "estudiante": "est47",
     "tipo": "selecciona_oferta",
-    "objeto": "calc_dif",
+    "objeto": "ingles_a2",
     "semestre": 10,
     "fecha": "2026-10-11",
     "fuente": "simulado"
@@ -2568,7 +2568,7 @@
     "id": "ev286",
     "estudiante": "est12",
     "tipo": "selecciona_oferta",
-    "objeto": "informatica_juridica",
+    "objeto": "cert_capm",
     "semestre": 3,
     "fecha": "2026-10-13",
     "fuente": "simulado"
@@ -2604,7 +2604,7 @@
     "id": "ev290",
     "estudiante": "est40",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_big_data",
+    "objeto": "elec_python",
     "semestre": 8,
     "fecha": "2026-10-13",
     "fuente": "simulado"
@@ -2622,7 +2622,7 @@
     "id": "ev292",
     "estudiante": "est03",
     "tipo": "marca_interes",
-    "objeto": "vv_software",
+    "objeto": "ia",
     "semestre": 1,
     "fecha": "2026-10-14",
     "fuente": "simulado"
@@ -2649,7 +2649,7 @@
     "id": "ev295",
     "estudiante": "est31",
     "tipo": "marca_interes",
-    "objeto": "elec_analisis_datos",
+    "objeto": "elec_cloud",
     "semestre": 7,
     "fecha": "2026-10-14",
     "fuente": "simulado"
@@ -2694,7 +2694,7 @@
     "id": "ev300",
     "estudiante": "est46",
     "tipo": "marca_interes",
-    "objeto": "elec_fundamentos_python",
+    "objeto": "curso_powerbi",
     "semestre": 10,
     "fecha": "2026-10-17",
     "fuente": "simulado"
@@ -2703,7 +2703,7 @@
     "id": "ev301",
     "estudiante": "est26",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_cloud",
+    "objeto": "elec_fundamentos_python",
     "semestre": 6,
     "fecha": "2026-10-18",
     "fuente": "simulado"
@@ -2739,7 +2739,7 @@
     "id": "ev305",
     "estudiante": "est15",
     "tipo": "selecciona_oferta",
-    "objeto": "bd1",
+    "objeto": "inv_cuantitativa",
     "semestre": 3,
     "fecha": "2026-10-19",
     "fuente": "simulado"
@@ -2775,7 +2775,7 @@
     "id": "ev309",
     "estudiante": "est29",
     "tipo": "marca_interes",
-    "objeto": "elec_machine_learning",
+    "objeto": "elec_fundamentos_python",
     "semestre": 6,
     "fecha": "2026-10-20",
     "fuente": "simulado"
@@ -2793,7 +2793,7 @@
     "id": "ev311",
     "estudiante": "est03",
     "tipo": "selecciona_oferta",
-    "objeto": "ing_software",
+    "objeto": "poo",
     "semestre": 1,
     "fecha": "2026-10-21",
     "fuente": "simulado"
@@ -2811,7 +2811,7 @@
     "id": "ev313",
     "estudiante": "est19",
     "tipo": "marca_interes",
-    "objeto": "elec_python",
+    "objeto": "elec_desarrollo_web",
     "semestre": 4,
     "fecha": "2026-10-21",
     "fuente": "simulado"
@@ -2829,7 +2829,7 @@
     "id": "ev315",
     "estudiante": "est39",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_python",
+    "objeto": "curso_powerbi",
     "semestre": 8,
     "fecha": "2026-10-21",
     "fuente": "simulado"
@@ -2874,7 +2874,7 @@
     "id": "ev320",
     "estudiante": "est50",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_python",
+    "objeto": "elec_desarrollo_web",
     "semestre": 10,
     "fecha": "2026-10-22",
     "fuente": "simulado"
@@ -2883,7 +2883,7 @@
     "id": "ev321",
     "estudiante": "est06",
     "tipo": "marca_interes",
-    "objeto": "elec_python",
+    "objeto": "elec_videojuegos",
     "semestre": 2,
     "fecha": "2026-10-23",
     "fuente": "simulado"
@@ -2901,7 +2901,7 @@
     "id": "ev323",
     "estudiante": "est08",
     "tipo": "selecciona_oferta",
-    "objeto": "inv_cuantitativa",
+    "objeto": "antropologia",
     "semestre": 2,
     "fecha": "2026-10-24",
     "fuente": "simulado"
@@ -2955,7 +2955,7 @@
     "id": "ev329",
     "estudiante": "est42",
     "tipo": "selecciona_oferta",
-    "objeto": "ingles_a1",
+    "objeto": "innovacion",
     "semestre": 9,
     "fecha": "2026-10-25",
     "fuente": "simulado"
@@ -2973,7 +2973,7 @@
     "id": "ev331",
     "estudiante": "est39",
     "tipo": "marca_interes",
-    "objeto": "inv_cuantitativa",
+    "objeto": "est_descriptiva",
     "semestre": 8,
     "fecha": "2026-10-26",
     "fuente": "simulado"
@@ -3000,7 +3000,7 @@
     "id": "ev334",
     "estudiante": "est45",
     "tipo": "selecciona_oferta",
-    "objeto": "cert_psm",
+    "objeto": "elec_analisis_datos",
     "semestre": 9,
     "fecha": "2026-10-27",
     "fuente": "simulado"
@@ -3018,7 +3018,7 @@
     "id": "ev336",
     "estudiante": "est11",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_cloud",
+    "objeto": "elec_python",
     "semestre": 3,
     "fecha": "2026-10-28",
     "fuente": "simulado"
@@ -3072,7 +3072,7 @@
     "id": "ev342",
     "estudiante": "est44",
     "tipo": "selecciona_oferta",
-    "objeto": "calc_int",
+    "objeto": "lenguajes_prog",
     "semestre": 9,
     "fecha": "2026-10-29",
     "fuente": "simulado"
@@ -3108,7 +3108,7 @@
     "id": "ev346",
     "estudiante": "est04",
     "tipo": "marca_interes",
-    "objeto": "cert_aws",
+    "objeto": "cert_ccna",
     "semestre": 1,
     "fecha": "2026-10-31",
     "fuente": "simulado"
@@ -3117,7 +3117,7 @@
     "id": "ev347",
     "estudiante": "est28",
     "tipo": "marca_interes",
-    "objeto": "elec_desarrollo_web",
+    "objeto": "curso_liderazgo",
     "semestre": 6,
     "fecha": "2026-10-31",
     "fuente": "simulado"
@@ -3153,7 +3153,7 @@
     "id": "ev351",
     "estudiante": "est05",
     "tipo": "selecciona_oferta",
-    "objeto": "est_inferencial",
+    "objeto": "ing_software",
     "semestre": 1,
     "fecha": "2026-11-02",
     "fuente": "simulado"
@@ -3162,7 +3162,7 @@
     "id": "ev352",
     "estudiante": "est15",
     "tipo": "marca_interes",
-    "objeto": "elec_fundamentos_python",
+    "objeto": "curso_powerbi",
     "semestre": 3,
     "fecha": "2026-11-02",
     "fuente": "simulado"
@@ -3171,7 +3171,7 @@
     "id": "ev353",
     "estudiante": "est18",
     "tipo": "selecciona_oferta",
-    "objeto": "est_descriptiva",
+    "objeto": "est_inferencial",
     "semestre": 4,
     "fecha": "2026-11-02",
     "fuente": "simulado"
@@ -3180,7 +3180,7 @@
     "id": "ev354",
     "estudiante": "est20",
     "tipo": "selecciona_oferta",
-    "objeto": "ingles_b1_1",
+    "objeto": "estructuras_datos",
     "semestre": 4,
     "fecha": "2026-11-02",
     "fuente": "simulado"
@@ -3189,7 +3189,7 @@
     "id": "ev355",
     "estudiante": "est36",
     "tipo": "selecciona_oferta",
-    "objeto": "etica_axiologia",
+    "objeto": "desarrollo_humano",
     "semestre": 8,
     "fecha": "2026-11-02",
     "fuente": "simulado"
@@ -3207,7 +3207,7 @@
     "id": "ev357",
     "estudiante": "est50",
     "tipo": "marca_interes",
-    "objeto": "informatica_juridica",
+    "objeto": "analitica_datos",
     "semestre": 10,
     "fecha": "2026-11-02",
     "fuente": "simulado"
@@ -3225,7 +3225,7 @@
     "id": "ev359",
     "estudiante": "est01",
     "tipo": "marca_interes",
-    "objeto": "elec_cloud",
+    "objeto": "elec_fundamentos_python",
     "semestre": 1,
     "fecha": "2026-11-05",
     "fuente": "simulado"
@@ -3243,7 +3243,7 @@
     "id": "ev361",
     "estudiante": "est16",
     "tipo": "selecciona_oferta",
-    "objeto": "ing_economica",
+    "objeto": "antropologia",
     "semestre": 4,
     "fecha": "2026-11-05",
     "fuente": "simulado"
@@ -3270,7 +3270,7 @@
     "id": "ev364",
     "estudiante": "est42",
     "tipo": "selecciona_oferta",
-    "objeto": "cert_istqb",
+    "objeto": "elec_analisis_datos",
     "semestre": 9,
     "fecha": "2026-11-05",
     "fuente": "simulado"
@@ -3279,7 +3279,7 @@
     "id": "ev365",
     "estudiante": "est47",
     "tipo": "selecciona_oferta",
-    "objeto": "bd2",
+    "objeto": "est_inferencial",
     "semestre": 10,
     "fecha": "2026-11-05",
     "fuente": "simulado"
@@ -3306,7 +3306,7 @@
     "id": "ev368",
     "estudiante": "est16",
     "tipo": "marca_interes",
-    "objeto": "cert_aws",
+    "objeto": "cert_ccna",
     "semestre": 4,
     "fecha": "2026-11-07",
     "fuente": "simulado"
@@ -3333,7 +3333,7 @@
     "id": "ev371",
     "estudiante": "est41",
     "tipo": "selecciona_oferta",
-    "objeto": "redes_telecom",
+    "objeto": "bd1",
     "semestre": 9,
     "fecha": "2026-11-07",
     "fuente": "simulado"
@@ -3387,7 +3387,7 @@
     "id": "ev377",
     "estudiante": "est31",
     "tipo": "selecciona_oferta",
-    "objeto": "est_inferencial",
+    "objeto": "ing_software",
     "semestre": 7,
     "fecha": "2026-11-08",
     "fuente": "simulado"
@@ -3432,7 +3432,7 @@
     "id": "ev382",
     "estudiante": "est34",
     "tipo": "marca_interes",
-    "objeto": "analitica_datos",
+    "objeto": "cert_google_datos",
     "semestre": 7,
     "fecha": "2026-11-09",
     "fuente": "simulado"
@@ -3441,7 +3441,7 @@
     "id": "ev383",
     "estudiante": "est09",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_python",
+    "objeto": "elec_videojuegos",
     "semestre": 2,
     "fecha": "2026-11-10",
     "fuente": "simulado"
@@ -3477,7 +3477,7 @@
     "id": "ev387",
     "estudiante": "est44",
     "tipo": "marca_interes",
-    "objeto": "ecuaciones_dif",
+    "objeto": "estructuras_datos",
     "semestre": 9,
     "fecha": "2026-11-10",
     "fuente": "simulado"
@@ -3504,7 +3504,7 @@
     "id": "ev390",
     "estudiante": "est08",
     "tipo": "selecciona_oferta",
-    "objeto": "est_inferencial",
+    "objeto": "ing_software",
     "semestre": 2,
     "fecha": "2026-11-11",
     "fuente": "simulado"
@@ -3513,7 +3513,7 @@
     "id": "ev391",
     "estudiante": "est19",
     "tipo": "marca_interes",
-    "objeto": "mat_discretas",
+    "objeto": "bd2",
     "semestre": 4,
     "fecha": "2026-11-11",
     "fuente": "simulado"
@@ -3522,7 +3522,7 @@
     "id": "ev392",
     "estudiante": "est20",
     "tipo": "marca_interes",
-    "objeto": "informatica_juridica",
+    "objeto": "cert_capm",
     "semestre": 4,
     "fecha": "2026-11-11",
     "fuente": "simulado"
@@ -3531,7 +3531,7 @@
     "id": "ev393",
     "estudiante": "est28",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_desarrollo_web",
+    "objeto": "curso_liderazgo",
     "semestre": 6,
     "fecha": "2026-11-11",
     "fuente": "simulado"
@@ -3621,7 +3621,7 @@
     "id": "ev403",
     "estudiante": "est01",
     "tipo": "marca_interes",
-    "objeto": "arq_sistemas",
+    "objeto": "auditoria_si",
     "semestre": 1,
     "fecha": "2026-11-14",
     "fuente": "simulado"
@@ -3648,7 +3648,7 @@
     "id": "ev406",
     "estudiante": "est17",
     "tipo": "marca_interes",
-    "objeto": "elec_big_data",
+    "objeto": "elec_machine_learning",
     "semestre": 4,
     "fecha": "2026-11-14",
     "fuente": "simulado"
@@ -3675,7 +3675,7 @@
     "id": "ev409",
     "estudiante": "est20",
     "tipo": "selecciona_oferta",
-    "objeto": "ingles_a1",
+    "objeto": "innovacion",
     "semestre": 4,
     "fecha": "2026-11-15",
     "fuente": "simulado"
@@ -3693,7 +3693,7 @@
     "id": "ev411",
     "estudiante": "est32",
     "tipo": "selecciona_oferta",
-    "objeto": "cert_aws",
+    "objeto": "cert_ccna",
     "semestre": 7,
     "fecha": "2026-11-15",
     "fuente": "simulado"
@@ -3729,7 +3729,7 @@
     "id": "ev415",
     "estudiante": "est25",
     "tipo": "marca_interes",
-    "objeto": "elec_cloud",
+    "objeto": "curso_powerbi",
     "semestre": 5,
     "fecha": "2026-11-16",
     "fuente": "simulado"
@@ -3783,7 +3783,7 @@
     "id": "ev421",
     "estudiante": "est19",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_fundamentos_python",
+    "objeto": "curso_powerbi",
     "semestre": 4,
     "fecha": "2026-11-19",
     "fuente": "simulado"
@@ -3837,7 +3837,7 @@
     "id": "ev427",
     "estudiante": "est08",
     "tipo": "marca_interes",
-    "objeto": "est_inferencial",
+    "objeto": "ing_software",
     "semestre": 2,
     "fecha": "2026-11-20",
     "fuente": "simulado"
@@ -3855,7 +3855,7 @@
     "id": "ev429",
     "estudiante": "est29",
     "tipo": "selecciona_oferta",
-    "objeto": "fis_mecanica",
+    "objeto": "calc_int",
     "semestre": 6,
     "fecha": "2026-11-20",
     "fuente": "simulado"
@@ -3873,7 +3873,7 @@
     "id": "ev431",
     "estudiante": "est37",
     "tipo": "marca_interes",
-    "objeto": "etica_axiologia",
+    "objeto": "analitica_datos",
     "semestre": 8,
     "fecha": "2026-11-20",
     "fuente": "simulado"
@@ -3882,7 +3882,7 @@
     "id": "ev432",
     "estudiante": "est39",
     "tipo": "marca_interes",
-    "objeto": "est_descriptiva",
+    "objeto": "bd2",
     "semestre": 8,
     "fecha": "2026-11-20",
     "fuente": "simulado"
@@ -3891,7 +3891,7 @@
     "id": "ev433",
     "estudiante": "est16",
     "tipo": "selecciona_oferta",
-    "objeto": "contexto_amigoniano",
+    "objeto": "redes_telecom",
     "semestre": 4,
     "fecha": "2026-11-21",
     "fuente": "simulado"
@@ -3900,7 +3900,7 @@
     "id": "ev434",
     "estudiante": "est09",
     "tipo": "selecciona_oferta",
-    "objeto": "est_inferencial",
+    "objeto": "ia",
     "semestre": 2,
     "fecha": "2026-11-22",
     "fuente": "simulado"
@@ -3909,7 +3909,7 @@
     "id": "ev435",
     "estudiante": "est13",
     "tipo": "marca_interes",
-    "objeto": "est_inferencial",
+    "objeto": "ing_software",
     "semestre": 3,
     "fecha": "2026-11-22",
     "fuente": "simulado"
@@ -3918,7 +3918,7 @@
     "id": "ev436",
     "estudiante": "est31",
     "tipo": "marca_interes",
-    "objeto": "ingles_b1_2",
+    "objeto": "bd1",
     "semestre": 7,
     "fecha": "2026-11-22",
     "fuente": "simulado"
@@ -3927,7 +3927,7 @@
     "id": "ev437",
     "estudiante": "est35",
     "tipo": "selecciona_oferta",
-    "objeto": "cert_aws",
+    "objeto": "cert_ccna",
     "semestre": 7,
     "fecha": "2026-11-22",
     "fuente": "simulado"
@@ -3936,7 +3936,7 @@
     "id": "ev438",
     "estudiante": "est37",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_cloud",
+    "objeto": "curso_powerbi",
     "semestre": 8,
     "fecha": "2026-11-22",
     "fuente": "simulado"
@@ -3945,7 +3945,7 @@
     "id": "ev439",
     "estudiante": "est47",
     "tipo": "marca_interes",
-    "objeto": "elec_fundamentos_python",
+    "objeto": "elec_desarrollo_web",
     "semestre": 10,
     "fecha": "2026-11-22",
     "fuente": "simulado"
@@ -3954,7 +3954,7 @@
     "id": "ev440",
     "estudiante": "est17",
     "tipo": "selecciona_oferta",
-    "objeto": "arq_sistemas",
+    "objeto": "est_inferencial",
     "semestre": 4,
     "fecha": "2026-11-23",
     "fuente": "simulado"
@@ -3963,7 +3963,7 @@
     "id": "ev441",
     "estudiante": "est37",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_analisis_datos",
+    "objeto": "elec_machine_learning",
     "semestre": 8,
     "fecha": "2026-11-23",
     "fuente": "simulado"
@@ -3972,7 +3972,7 @@
     "id": "ev442",
     "estudiante": "est39",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_python",
+    "objeto": "curso_powerbi",
     "semestre": 8,
     "fecha": "2026-11-23",
     "fuente": "simulado"
@@ -3981,7 +3981,7 @@
     "id": "ev443",
     "estudiante": "est46",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_cloud",
+    "objeto": "elec_python",
     "semestre": 10,
     "fecha": "2026-11-23",
     "fuente": "simulado"
@@ -3990,7 +3990,7 @@
     "id": "ev444",
     "estudiante": "est50",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_cloud",
+    "objeto": "elec_fundamentos_python",
     "semestre": 10,
     "fecha": "2026-11-23",
     "fuente": "simulado"
@@ -4026,7 +4026,7 @@
     "id": "ev448",
     "estudiante": "est05",
     "tipo": "marca_interes",
-    "objeto": "bd2",
+    "objeto": "arq_sistemas",
     "semestre": 1,
     "fecha": "2026-11-25",
     "fuente": "simulado"
@@ -4044,7 +4044,7 @@
     "id": "ev450",
     "estudiante": "est10",
     "tipo": "selecciona_oferta",
-    "objeto": "vv_software",
+    "objeto": "informatica_juridica",
     "semestre": 2,
     "fecha": "2026-11-25",
     "fuente": "simulado"
@@ -4116,7 +4116,7 @@
     "id": "ev458",
     "estudiante": "est42",
     "tipo": "marca_interes",
-    "objeto": "cert_psm",
+    "objeto": "cert_google_datos",
     "semestre": 9,
     "fecha": "2026-11-26",
     "fuente": "simulado"
@@ -4134,7 +4134,7 @@
     "id": "ev460",
     "estudiante": "est05",
     "tipo": "selecciona_oferta",
-    "objeto": "inv_cuantitativa",
+    "objeto": "est_descriptiva",
     "semestre": 1,
     "fecha": "2026-11-27",
     "fuente": "simulado"
@@ -4161,7 +4161,7 @@
     "id": "ev463",
     "estudiante": "est40",
     "tipo": "marca_interes",
-    "objeto": "elec_fundamentos_python",
+    "objeto": "curso_powerbi",
     "semestre": 8,
     "fecha": "2026-11-27",
     "fuente": "simulado"
@@ -4197,7 +4197,7 @@
     "id": "ev467",
     "estudiante": "est20",
     "tipo": "selecciona_oferta",
-    "objeto": "elec_fundamentos_python",
+    "objeto": "elec_desarrollo_web",
     "semestre": 4,
     "fecha": "2026-11-28",
     "fuente": "simulado"
@@ -4305,7 +4305,7 @@
     "id": "ev479",
     "estudiante": "est48",
     "tipo": "marca_interes",
-    "objeto": "cert_aws",
+    "objeto": "cert_ccna",
     "semestre": 10,
     "fecha": "2026-11-29",
     "fuente": "simulado"
@@ -4314,7 +4314,7 @@
     "id": "ev480",
     "estudiante": "est04",
     "tipo": "selecciona_oferta",
-    "objeto": "ing_software",
+    "objeto": "gerencia_ti",
     "semestre": 1,
     "fecha": "2026-11-30",
     "fuente": "simulado"

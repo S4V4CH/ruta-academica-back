@@ -37,9 +37,9 @@ Cada dato lleva un campo `fuente` (`oficial`, `propuesto`, `onet`, `validado`, `
 | Archivo (`datos/`) | Contenido | Origen |
 |---|---|---|
 | `programa.json` | Programa, cupos de electivas y componentes del perfil de egreso | Oficial |
-| `oferta.json` | 47 materias, 8 electivas y 6 certificaciones, con nivel sugerido | Materias y electivas oficiales; certificaciones de ejemplo |
+| `oferta.json` | 47 materias, 8 electivas, 4 cursos complementarios y 6 certificaciones, con nivel sugerido | Materias y electivas oficiales; cursos y certificaciones de ejemplo |
 | `competencias.json` | 14 competencias agrupadas por componente del perfil de egreso | Propuesto |
-| `relaciones.json` · `ofertaCompetencia` | 84 relaciones materia → competencia (peso de 0.3 a 1.0) | Propuestas a partir del nombre y nivel de cada materia, revisadas por Santiago (3 pesos `validado`, 3 relaciones quitadas) |
+| `relaciones.json` · `ofertaCompetencia` | 91 relaciones materia → competencia (peso de 0.3 a 1.0) | Propuestas a partir del nombre y nivel de cada materia, revisadas por Santiago (3 pesos `validado`, 3 relaciones quitadas); las 7 de los cursos son de ejemplo |
 | `relaciones.json` · `competenciaRol` | 48 relaciones competencia → rol | 29 de O*NET 31.0 (CC BY 4.0) con evidencia, 2 ajustadas en la revisión (`validado`) y 17 propuestas |
 | `roles.json` | 9 roles | 5 del perfil ocupacional oficial y 4 propuestos |
 | `estudiantes.json`, `eventos.json` | 50 estudiantes y 480 eventos | Simulados (Ley 1581 de 2012: no se usan datos personales) |
@@ -61,12 +61,15 @@ Docs and md/     contexto, decisiones, tablas de validación, extracto de O*NET 
 
 ## Documentación
 
+- [`Docs and md/arquitectura.md`](Docs%20and%20md/arquitectura.md): diagrama, recorrido de un clic y qué es público o privado.
+- [`Docs and md/sustentacion.md`](Docs%20and%20md/sustentacion.md): decisiones, retos, límites y preguntas probables.
 - [`Docs and md/contexto-reto-tecnico.md`](Docs%20and%20md/contexto-reto-tecnico.md): decisiones, fórmulas y límites.
 - [`Docs and md/validacion-materias.md`](Docs%20and%20md/validacion-materias.md) y [`Docs and md/validacion-roles.md`](Docs%20and%20md/validacion-roles.md): revisión manual de los pesos.
 
 ## Límites conocidos
 
 - Los estudiantes y su uso son simulados: los números de interés son ilustrativos, no hallazgos.
+- Cursos complementarios y certificaciones son de ejemplo (falta el catálogo oficial).
 - Los pesos materia → competencia son heurísticos, revisados por un estudiante y no por el comité curricular.
 - No se modelan prerrequisitos (no estaban disponibles).
 - Sin autenticación. Despliegue (AWS) pendiente.
