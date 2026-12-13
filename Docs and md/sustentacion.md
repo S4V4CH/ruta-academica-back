@@ -23,6 +23,7 @@ Base para el guion: viñetas cortas para decir en voz alta. El detalle está en 
 | Cuentas de demostración con permisos en el servidor | El estudiante entra a su pasaporte; el administrador, al tablero. Sin contraseñas (es un prototipo), pero el servidor revisa el token: un estudiante no puede pedir el pasaporte de otro ni el tablero |
 | Encuesta = interés **declarado** | El rol objetivo simulado se sorteó; con la encuesta lo elige el estudiante, y el tablero recibe interés real (solo conteos) |
 | Afinidad por gustos y por desempeño, con la misma fórmula | `afinidad(rol) = Σ peso_rol(c) × valor(c) ÷ Σ peso_rol(c)`. Por desempeño, `valor` = tu nivel; por gustos, 1 si marcaste la competencia o, si no, lo que la desarrollan las materias que disfrutaste (tope 1). Una sola fórmula, fácil de explicar |
+| Ranking personalizado en la Ruta | En vez de repetir el grafo en cajas, una lista de lo que más te acerca a un rol, con la frase que explica cada camino y qué ya aprobaste o te falta. Explicable y accionable |
 | Backend sin dependencias, cálculos privados en el servidor | El navegador nunca recibe notas de otros estudiantes (Ley 1581 de 2012) |
 | Dos repos (front y back) | Se despliegan por separado; el back es dueño de los datos |
 
@@ -50,7 +51,7 @@ Base para el guion: viñetas cortas para decir en voz alta. El detalle está en 
 
 - **¿Por qué no usaste IA generativa?** Porque cada recomendación debe poder explicarse y verificarse. El resumen del perfil es una plantilla, y los pesos tienen evidencia. La IA tendría sentido en el futuro para el emparejamiento con ESCO, siempre con revisión humana.
 - **¿Por qué el rol más explorado es Consultor en TI?** Es ruido de la simulación: el rol objetivo se reparte de forma uniforme a propósito, para no fabricar hallazgos. Con datos reales sería información.
-- **¿Qué hallazgos son reales?** Los del plan, que vienen de datos oficiales: Gestión de TI, Redes e Innovación dependen de una sola materia fuerte, y la analítica e IA se sugiere hasta los niveles 8 y 9.
+- **¿Qué hallazgos son reales?** Los del plan, que vienen de datos oficiales (ya no tienen tarjeta propia en el tablero): Gestión de TI, Redes e Innovación dependen de una sola materia fuerte (se ve como "baja" en Demanda vs. cobertura, con la materia al pasar el mouse), y la analítica e IA se sugiere hasta los niveles 8 y 9.
 - **¿Cómo se conectaría con datos reales?** Se reemplaza `datos/estudiantes.json` por una consulta al sistema académico, y el id del pasaporte sale del inicio de sesión. El front no cambia.
 - **¿Qué pasa si un semestre tiene menos de 5 estudiantes?** No se muestra la comparación con el grupo, para no identificar a nadie.
 - **¿Qué pasa si lo que me gusta no coincide con mi desempeño?** Mis caminos lo dice sin juzgar: "Te gusta X; por lo que has logrado, hoy estás más cerca de Y", y un clic abre la ruta de cualquiera de los dos para ver qué cursar.

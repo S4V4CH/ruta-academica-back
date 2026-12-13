@@ -91,9 +91,11 @@ Al tocar un nodo del grafo, la ruta continúa desde ahí, así que se puede ir d
 | Entrenar modelos con trayectorias reales | Aplazado | No hay datos reales. |
 | Escala de notas | Decidido (12 de diciembre) | De 0 a 5; se aprueba con 3.0 o más. En el pasaporte solo suman las aprobadas. |
 | Diferencia entre "Electiva" y "Electiva disciplinar" | Abierto | El pensum tiene 3 ranuras de cada grupo (`programa.json`). Según Santiago, las electivas se pueden tomar en cualquier momento, así que las 8 conocidas se guardan sin grupo ni nivel. |
-| Cuentas, encuesta y Mis caminos | Decidido (13 de diciembre) | Cuentas de demostración sin contraseña con permisos en el servidor (token guardado en SQLite, tabla `sesiones`; el front lo guarda en localStorage, recuerda al último estudiante y vuelve a la entrada si el servidor responde 401): el estudiante entra a su pasaporte y tiene Mis caminos y Ruta; el administrador, Tablero y Ruta. Encuesta por estudiante en SQLite (materias que disfrutó entre sus aprobadas, 1 a 3 roles, competencias): el primer rol reemplaza al simulado como rol objetivo (`rolDeclarado`). Mis caminos compara el rol favorito, el más afín a sus gustos y el más afín a su desempeño con la misma fórmula de afinidad; un clic abre la Ruta en modo rol y cuenta como exploración. El tablero muestra encuestas respondidas y roles declarados (solo conteos). |
+| Ranking en la Ruta | Decidido (13 de diciembre) | El panel "Por qué este camino" (tres cajas que repetían el grafo) se reemplaza por "Lo que más te acerca": el mejor camino de cada oferta (modo rol) o de cada rol (modo materia), con barra de fuerza; el ítem abierto ilumina su camino y lo explica en una frase con pesos, fuente y evidencia. Para el estudiante: "✓ Ya la aprobaste" / "Por aprobar" (la cursó y no la aprobó) / "No cursada" y "Ya aprobaste N de M" (ver sección 8.1). Todas las líneas del grafo en azul con intensidad según la fuerza; el camino leído, en naranja y encima. |
+| Cuentas, encuesta y Mis caminos | Decidido (13 de diciembre) | Cuentas de demostración sin contraseña con permisos en el servidor (token guardado en SQLite, tabla `sesiones`; el front lo guarda en localStorage, recuerda al último estudiante y vuelve a la entrada si el servidor responde 401): el estudiante entra a su pasaporte y tiene Ruta (Mis caminos quedó como pestaña del pasaporte, sección 8.1); el administrador, Tablero y Ruta. Encuesta por estudiante en SQLite (materias que disfrutó entre sus aprobadas, 1 a 3 roles, competencias): el primer rol reemplaza al simulado como rol objetivo (`rolDeclarado`). Mis caminos compara el rol favorito, el más afín a sus gustos y el más afín a su desempeño con la misma fórmula de afinidad; un clic abre la Ruta en modo rol y cuenta como exploración. El tablero muestra encuestas respondidas y roles declarados (solo conteos). |
 | Cursos complementarios | Decidido (13 de diciembre) | El reto los nombra y no hay catálogo oficial: 4 cursos de ejemplo (`tipo: "curso"`, `fuente: "ejemplo"`): Excel avanzado y Power BI, Git y GitHub para equipos, SQL práctico, y Liderazgo y comunicación de proyectos, con 7 relaciones de ejemplo. No afectan los hallazgos del tablero, que solo cuentan ofertas oficiales. |
-| Backend y dos repos | Decidido (13 de diciembre) | Front (`ruta-academica-front`, React + Vite, solo interfaz) y back (`ruta-academica-back`) en repos separados; Santiago hace los commits en la rama `dev`. El back usa `node:http` y `node:sqlite` (Node 22.5+), sin dependencias. **Público:** el catálogo (`GET /api/catalogo`). **Privado:** las notas; el navegador solo recibe al estudiante consultado (`/api/pasaporte/:id`, con nivel y promedio del grupo ya calculados en `calculos.mjs`) y agregados del tablero (`/api/tablero`). Los eventos de la Ruta se guardan en SQLite con `fuente: "registrado"` y un id anónimo de sesión, y el tablero los suma en vivo; no traen semestre, así que no entran en el mapa de calor. `POST /api/eventos` valida tipo, objeto, id y tamaño. **Límites:** sin autenticación (en producción el id vendría del inicio de sesión institucional); SQLite de `node:sqlite` aún es experimental. Despliegue en AWS: pendiente. |
+| Backend y dos repos | Decidido (13 de diciembre) | Front (`ruta-academica-front`, React + Vite, solo interfaz) y back (`ruta-academica-back`) en repos separados; Santiago hace los commits en la rama `dev`. El back usa `node:http` y `node:sqlite` (Node 22.5+), sin dependencias. **Público:** el catálogo (`GET /api/catalogo`). **Privado:** las notas; el navegador solo recibe al estudiante consultado (`/api/pasaporte/:id`, con nivel y promedio del grupo ya calculados en `calculos.mjs`) y agregados del tablero (`/api/tablero`). Los eventos de la Ruta se guardan en SQLite con `fuente: "registrado"` y un id anónimo de sesión, y el tablero los suma en vivo; no traen semestre, así que no entran en el mapa de calor. `POST /api/eventos` valida tipo, objeto, id y tamaño. **Límites:** sin autenticación (en producción el id vendría del inicio de sesión institucional); SQLite de `node:sqlite` aún es experimental. Despliegue: Google Cloud, ver `despliegue.md` y la fila "Despliegue". |
+| Despliegue | Decidido (13 de diciembre) | Una VM e2-micro de Google Cloud (gratis siempre en us-central1), no un contenedor, porque SQLite necesita disco persistente. El back también entrega el front compilado (`FRONT`, por defecto `../ruta-academica-front/dist`), así que todo queda en una sola URL, sin CORS ni `VITE_API_URL`. La ruta se normaliza para no poder salir de esa carpeta (ni `ruta.db` ni `datos/`). HTTPS con Caddy y `<ip>.sslip.io`, y systemd para mantenerlo encendido. Pasos en `despliegue.md`. |
 | Orden flexible de materias | Decidido (13 de diciembre) | Santiago aclaró que, fuera de los prerrequisitos, cada estudiante elige qué ver en cada semestre (por ejemplo, Innovación en 9.º). El nivel de `oferta.json` se presenta como "nivel sugerido" en toda la interfaz, la simulación usa un desfase aleatorio respecto a ese nivel y la tabla de materias aprobadas del pasaporte muestra el periodo real en que se cursó. El hallazgo "analítica e IA llega tarde" se mantiene, porque es sobre el plan ("el plan la sugiere en el nivel 8"). |
 | Umbrales de nivel del pasaporte | Decidido (13 de diciembre) | Sin iniciar (0), Inicial, Básico desde 25 %, Intermedio desde 50 %, Competente desde 80 % y Avanzado desde 90 %. Con todas las materias cursadas el nivel es nota ÷ 5: terminar con 3.0 da Intermedio (60 %), con 4.0 Competente y con 4.5 Avanzado. Santiago descartó Avanzado desde 75 % (nota 3.75) porque terminar con 4.5 o más es raro y eso es lo que debe distinguir Avanzado; Competente cubre el tramo de 4.0 a 4.5. |
 | Electivas en el pasaporte | Propuesto (12 de diciembre) | El total posible incluye todas las materias obligatorias, pero solo las electivas que el estudiante cursó. Si contara las 8, nadie llegaría a 100 %, porque el plan solo tiene 6 cupos. |
@@ -111,14 +113,13 @@ Al tocar un nodo del grafo, la ruta continúa desde ahí, así que se puede ir d
 - Competencias, roles, oferta de ejemplo y relaciones generados (sección 7).
 - El proyecto se rearmó desde cero el 12 de diciembre, en git, con el front en `front/` (sección 8). Los datos originales están respaldados en `Docs and md/datos-v1/`.
 - Grafo en columnas, explicación en texto e interruptor de formación transversal, probados en Chrome con Playwright.
+- Back sin dependencias, cuentas de demostración, encuesta, pasaporte, Ruta con ranking y tablero simplificado e interactivo. El estado vigente de la interfaz está en la sección 8.1; donde otra sección la contradiga, manda la 8.1.
 
 **Pendiente** (ver el plan en la sección 11)
 
-- Validar el mapeo con Santiago.
-- Electivas concretas que Santiago conoce.
-- Estudiantes y eventos simulados.
-- Pasaporte, tablero y navegación entre vistas.
-- Preparar la sustentación.
+- Guion de la demo (a partir de `sustentacion.md`).
+- Despliegue en Google Cloud: el código está listo; falta crear la VM siguiendo `despliegue.md`.
+- Día de la entrega: hacer públicos los repos y borrar `ruta.db`.
 
 ---
 
@@ -248,15 +249,45 @@ Para correrlo: `cd front && npm install && npm run dev`.
 
 **`Tablero.jsx`**: cuatro indicadores agregados, sin datos individuales y sin la formación transversal de identidad, con barras y tablas en CSS (sin librería de gráficos):
 1. **Interés por rol:** exploraciones y estudiantes distintos por rol.
-2. **Brecha entre interés y oferta:** la demanda de cada competencia (participación del rol en el interés × peso competencia → rol) frente a la cobertura oficial (materias y electivas que la desarrollan con 0.6 o más, y el primer nivel en que aparece). Si hay una sola materia, se marca "cobertura baja".
+2. **Brecha entre interés y oferta:** la demanda de cada competencia (participación del rol en el interés × peso competencia → rol) frente a la cobertura oficial (materias y electivas que la desarrollan con 0.6 o más, y el primer nivel en que aparece). Si hay una sola materia, se marca "cobertura baja". El back también entrega los nombres de esas materias (`ensenan`), que el tablero muestra al pasar el mouse por la competencia.
 3. **Ofertas con más interés:** veces que se marcaron o seleccionaron, y a cuántos roles llevan.
 4. **Evolución por semestre:** un mapa de calor con la participación de cada rol en las exploraciones de cada semestre.
 
 Avisa que los eventos son simulados, que el interés declarado no es comportamiento ni aptitud, y menciona la Ley 1581.
 
-**Hallazgos reales (datos oficiales del plan, no simulados):** Redes y comunicaciones, Gestión estratégica de TI, e Innovación y emprendimiento tienen una sola materia que las desarrolla con fuerza. La analítica de datos e IA aparece tarde: Inteligencia Artificial en el nivel 8 y Analítica de Datos en el 9.
+**Hallazgos reales (datos oficiales del plan, no simulados; desde el 13 de diciembre ya no tienen tarjeta propia en el tablero, el primero se ve como "baja" en Demanda vs. cobertura):** Redes y comunicaciones, Gestión estratégica de TI, e Innovación y emprendimiento tienen una sola materia que las desarrolla con fuerza. La analítica de datos e IA aparece tarde: Inteligencia Artificial en el nivel 8 y Analítica de Datos en el 9.
 
 **Limitaciones conocidas:** Al cambiar de pestaña se pierde la selección de la ruta. En celular el grafo se desplaza horizontalmente.
+
+### 8.1 Estado de la interfaz (cierre del 13 de diciembre)
+
+Ajustes hechos con Santiago sobre capturas, en este orden de importancia. Archivos del front: `App.jsx`, `Pasaporte.jsx`, `MisCaminos.jsx`, `Ruta.jsx`, `Grafo.jsx`, `Tablero.jsx`, `styles.css`.
+
+**Navegación:** el estudiante ve Pasaporte | Ruta; el administrador, Tablero | Ruta. Mis caminos ya no es una vista aparte.
+
+**Pasaporte (`Pasaporte.jsx`):**
+- Tarjeta de perfil con un solo chip: "N.º semestre" (se quitaron cohorte y rol).
+- Tres pestañas (`.pestanas-perfil`): Competencias, Materias aprobadas y Mis caminos (el formulario de la encuesta o su resultado, `MisCaminos.jsx`).
+- **Aside derecho:** promedio acumulado y, debajo, "Tus caminos" siempre visibles: el rol que le gusta, el más afín a sus gustos y el más afín a su desempeño (`caminosDe(datos, encuesta)`, exportada desde `MisCaminos.jsx`). Cada uno es un botón que abre la Ruta en ese rol. Sin encuesta muestra "Tu rol (simulado)", la invitación a la encuesta y el más afín a su desempeño. Se quitó la tarjeta "Estadísticas".
+- **Competencias:** sin chips de electivas en "Tus fortalezas" y sin la línea naranja del promedio del grupo (el back aún calcula `grupo`, pero no se muestra). Ética va en "Otras competencias" con la etiqueta "Transversal"; su "Para fortalecerla" sugiere los cursos de identidad. La explicación del nivel está detrás de un botón ⓘ.
+- **Materias aprobadas:** filtro por semestre con un desplegable ("Semestre N", sin año) y columna "Semestre".
+
+**Ruta (`Ruta.jsx`, `Grafo.jsx`):**
+- Grafo: las líneas de las ofertas que el estudiante no ha aprobado van en gris (`.arista.pendiente`); las aprobadas tienen borde izquierdo azul (`.nodo-oferta.aprobada`). Pesos y tooltips en porcentaje.
+- Ranking "Lo que más te acerca": siempre las 5 más fuertes (`MAX_OFERTAS`). La frase explicativa va en un panel fijo **encima** de las tarjetas (no salta al elegir otra). La evidencia O*NET va plegada en `<details>` ("Fuente: O*NET 31.0 · ajustado en revisión").
+- Debajo, grupos plegables: "Otras materias del plan", "Otras electivas que puedes hacer" y "Cursos y certificaciones (ejemplo)"; un clic muestra ese camino.
+- Marcas por oferta: "✓ Ya la aprobaste", "Por aprobar" y "No cursada". "Ver en la ruta" desde una materia transversal la muestra aunque el interruptor esté apagado.
+
+**Tablero (`Tablero.jsx`), simplificado al máximo:**
+- Banda de privacidad (Ley 1581) y 3 cifras: eventos de interés (simulados + en vivo), rol más explorado y encuestas respondidas.
+- Sección "Interés de los estudiantes" (simulado): Roles más explorados, Demanda vs. cobertura, Ofertas con más interés (top 5, con su fuente si no es oficial) y el mapa de calor "Qué rol explora cada semestre" (% del semestre).
+- **Se quitaron las tarjetas "Hallazgos del plan"** y los campos `baja`, `tarde` y `pesoFuerte` del back. Los hallazgos quedan para decirlos de palabra.
+- **Demanda vs. cobertura:** barra = Σ (participación del rol en las exploraciones × peso con que el rol pide la competencia), relativa a la mayor. Número = materias obligatorias oficiales que la desarrollan con peso ≥ 0.6. "baja" = una o ninguna; no depende de la barra. Al pasar el mouse (o enfocar la fila) se ven esas materias (`ensenan`, calculado en el back).
+- **Interactividad (solo CSS más un estado `rolActivo`):** las tarjetas suben al pasar el mouse; en barras, ranking y mapa de calor se resalta lo señalado y se atenúa el resto. Señalar un rol lo resalta en las barras y en el mapa, y en Demanda vs. cobertura solo quedan nítidas las competencias que ese rol pide. Tooltips con el valor exacto. Con "reducir movimiento" se quitan las animaciones.
+
+**Presentación como desarrollo real:** la interfaz ya no dice "simulado", "ejemplo", "demostración" ni "propuesto". Solo cita O*NET y "ajustado en revisión". El campo `fuente` sigue en los datos y en el back, y el origen real de cada dato se explica en esta documentación y en la sustentación.
+
+**Pruebas:** un script de Playwright fuera del repo (63 comprobaciones) contra un back en memoria en el puerto 3001 y Vite en el 5174; se corre con el back limpio, porque una encuesta guardada cambia el pasaporte. No se detienen los servidores de Santiago (3000 y 5173).
 
 ---
 
@@ -396,3 +427,5 @@ Se revisaron resúmenes y fragmentos, no los textos completos. Conviene leerlas 
 | v10 | Backend sin dependencias (node:http y node:sqlite), eventos en vivo, pasaporte y tablero calculados en el back, y separación en dos repos (front y back). |
 | v11 | Cursos complementarios de ejemplo, `arquitectura.md` (diagramas Mermaid) y `sustentacion.md` (decisiones, retos, límites y preguntas). |
 | v12 | Cuentas de demostración con permisos, encuesta, Mis caminos (gustos frente a desempeño) y salto de un rol a la Ruta. |
+| v13 | Ranking personalizado en la Ruta en lugar del panel, y líneas del grafo en azul según su fuerza. |
+| v14 | Ajustes de interfaz del 13 de diciembre (sección 8.1): Mis caminos como pestaña y "Tus caminos" en el aside del pasaporte, ranking estable con grupos plegables y marcas "Por aprobar" / "No cursada", tablero simplificado e interactivo, materias que enseñan cada competencia y sin tarjetas de hallazgos. |

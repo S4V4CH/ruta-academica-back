@@ -9,15 +9,23 @@
 //   GET  /api/encuesta         estudiante: su encuesta o null
 //   PUT  /api/encuesta         estudiante: guarda { materias, roles, competencias }
 //
-// Variables: PORT (3000), RUTA_DB (ruta.db; ':memory:' para pruebas), ORIGEN (origen del front para CORS)
+// Fuera de /api entrega las pantallas compiladas del front (FRONT), si existen: así front y API comparten una sola URL.
+//
+// Variables: PORT (3000), RUTA_DB (ruta.db; ':memory:' para pruebas), ORIGEN (origen del front para CORS),
+//            FRONT (carpeta del front compilado; por defecto ../ruta-academica-front/dist)
 import { createServer } from 'node:http'
-import { readFileSync } from 'node:fs'
+import { readFileSync, existsSync, statSync } from 'node:fs'
+import { resolve, extname, sep } from 'node:path'
 import { randomUUID } from 'node:crypto'
 import { DatabaseSync } from 'node:sqlite'
 import { pasaporte, tablero, NOTA_MINIMA } from './calculos.mjs'
 
 const PORT = Number(process.env.PORT ?? 3000)
 const ORIGEN = process.env.ORIGEN ?? 'http://localhost:5173'
+// Pantallas del front compiladas con `npm run build`; si la carpeta no existe (desarrollo con Vite), no se usa
+const FRONT = resolve(process.env.FRONT ?? new URL('../ruta-academica-front/dist', import.meta.url).pathname)
+const TIPOS = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml',
+  '.png': 'image/png', '.ico': 'image/x-icon', '.json': 'application/json', '.woff2': 'font/woff2' }
 const leer = (f) => JSON.parse(readFileSync(new URL(`./datos/${f}`, import.meta.url), 'utf8'))
 
 // Catálogo público (se envía tal cual) y estudiantes simulados (solo los ve el servidor)
@@ -142,6 +150,12 @@ createServer(async (req, res) => {
         .run(est.id, JSON.stringify(materias), JSON.stringify(roles), JSON.stringify(competencias), new Date().toISOString().slice(0, 10))
       return responder(res, 200, { materias, roles, competencias })
     }
+    // Pantallas del front. resolve() quita los "..", y el startsWith impide salir de FRONT (ni ruta.db ni datos/)
+    if (req.method === 'GET' && !pathname.startsWith('/api') && existsSync(FRONT)) {
+      const pedido = resolve(FRONT, '.' + decodeURIComponent(pathname))
+      const archivo = pedido.startsWith(FRONT + sep) && existsSync(pedido) && statSync(pedido).isFile() ? pedido : resolve(FRONT, 'index.html')
+      return res.writeHead(200, { 'Content-Type': TIPOS[extname(archivo)] ?? 'application/octet-stream' }).end(readFileSync(archivo))
+    }
     responder(res, 404, { error: 'Ruta no encontrada' })
   } catch (codigo) {
     // leerJSON rechaza con 400 o 413; cualquier otro error es del servidor
@@ -149,4 +163,4 @@ createServer(async (req, res) => {
     console.error(codigo)
     responder(res, 500, { error: 'Error interno' })
   }
-}).listen(PORT, () => console.log(`API en http://localhost:${PORT} · base ${process.env.RUTA_DB ?? 'ruta.db'} · origen permitido ${ORIGEN}`))
+}).listen(PORT, () => console.log(`API en http://localhost:${PORT} · base ${process.env.RUTA_DB ?? 'ruta.db'} · origen permitido ${ORIGEN} · front ${existsSync(FRONT) ? FRONT : 'no compilado'}`))

@@ -59,6 +59,8 @@ export function tablero(eventos, { oferta, competencias, roles, relaciones, OFER
       demanda: relaciones.competenciaRol.filter((r) => r.competencia === c.id)
         .reduce((s, r) => s + (exploraciones.filter((e) => e.objeto === r.rol).length / (exploraciones.length || 1)) * r.peso, 0),
       materias: fuertes.filter((r) => OFERTA[r.oferta].tipo === 'materia').length,
+      // Cuáles son esas materias, de la más fuerte a la más débil (el tablero las muestra al pasar el mouse)
+      ensenan: fuertes.filter((r) => OFERTA[r.oferta].tipo === 'materia').sort((a, b) => b.peso - a.peso).map((r) => OFERTA[r.oferta].nombre),
       electivas: fuertes.filter((r) => OFERTA[r.oferta].tipo === 'electiva').length,
       primerNivel: niveles.length ? Math.min(...niveles) : null,
     }
@@ -90,11 +92,5 @@ export function tablero(eventos, { oferta, competencias, roles, relaciones, OFER
     declarados: roles.map((r) => ({ rol: r, n: encuestas.filter((e) => e.roles[0] === r.id).length }))
       .filter((d) => d.n > 0).sort((a, b) => b.n - a.n),
     interes, brecha, ofertasTop, semestres, calor,
-    pesoFuerte: PESO_FUERTE,
-    // Hallazgos del plan (datos oficiales): competencias con una sola materia fuerte, y en qué nivel
-    // sugiere el plan las materias obligatorias de analítica e IA
-    baja: brecha.filter((f) => f.materias <= 1).map((f) => f.c.nombre),
-    tarde: relaciones.ofertaCompetencia.filter((r) => r.competencia === 'analitica_ia' && r.peso >= PESO_FUERTE && OFERTA[r.oferta].tipo === 'materia')
-      .map((r) => ({ nombre: OFERTA[r.oferta].nombre, nivel: OFERTA[r.oferta].semestre })),
   }
 }
