@@ -1,0 +1,4322 @@
+[
+  {
+    "id": "ev001",
+    "estudiante": "est10",
+    "tipo": "marca_interes",
+    "objeto": "ingles_a2",
+    "semestre": 2,
+    "fecha": "2026-08-01",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev002",
+    "estudiante": "est22",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 5,
+    "fecha": "2026-08-01",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev003",
+    "estudiante": "est38",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 8,
+    "fecha": "2026-08-01",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev004",
+    "estudiante": "est47",
+    "tipo": "marca_interes",
+    "objeto": "inv_cuantitativa",
+    "semestre": 10,
+    "fecha": "2026-08-01",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev005",
+    "estudiante": "est47",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 10,
+    "fecha": "2026-08-01",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev006",
+    "estudiante": "est24",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 5,
+    "fecha": "2026-08-02",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev007",
+    "estudiante": "est17",
+    "tipo": "explora_rol",
+    "objeto": "arquitecto_software",
+    "semestre": 4,
+    "fecha": "2026-08-03",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev008",
+    "estudiante": "est22",
+    "tipo": "selecciona_oferta",
+    "objeto": "etica_axiologia",
+    "semestre": 5,
+    "fecha": "2026-08-03",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev009",
+    "estudiante": "est23",
+    "tipo": "explora_rol",
+    "objeto": "lider_proyectos_ti",
+    "semestre": 5,
+    "fecha": "2026-08-03",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev010",
+    "estudiante": "est36",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 8,
+    "fecha": "2026-08-03",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev011",
+    "estudiante": "est47",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 10,
+    "fecha": "2026-08-03",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev012",
+    "estudiante": "est06",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 2,
+    "fecha": "2026-08-04",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev013",
+    "estudiante": "est09",
+    "tipo": "marca_interes",
+    "objeto": "calc_int",
+    "semestre": 2,
+    "fecha": "2026-08-04",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev014",
+    "estudiante": "est10",
+    "tipo": "marca_interes",
+    "objeto": "ing_economica",
+    "semestre": 2,
+    "fecha": "2026-08-04",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev015",
+    "estudiante": "est12",
+    "tipo": "selecciona_oferta",
+    "objeto": "ingles_a1",
+    "semestre": 3,
+    "fecha": "2026-08-04",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev016",
+    "estudiante": "est13",
+    "tipo": "selecciona_oferta",
+    "objeto": "cert_google_datos",
+    "semestre": 3,
+    "fecha": "2026-08-04",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev017",
+    "estudiante": "est21",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 5,
+    "fecha": "2026-08-04",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev018",
+    "estudiante": "est23",
+    "tipo": "explora_rol",
+    "objeto": "arquitecto_software",
+    "semestre": 5,
+    "fecha": "2026-08-04",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev019",
+    "estudiante": "est16",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 4,
+    "fecha": "2026-08-05",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev020",
+    "estudiante": "est20",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 4,
+    "fecha": "2026-08-05",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev021",
+    "estudiante": "est28",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 6,
+    "fecha": "2026-08-05",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev022",
+    "estudiante": "est34",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 7,
+    "fecha": "2026-08-05",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev023",
+    "estudiante": "est04",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 1,
+    "fecha": "2026-08-06",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev024",
+    "estudiante": "est05",
+    "tipo": "explora_rol",
+    "objeto": "arquitecto_software",
+    "semestre": 1,
+    "fecha": "2026-08-06",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev025",
+    "estudiante": "est38",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 8,
+    "fecha": "2026-08-06",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev026",
+    "estudiante": "est45",
+    "tipo": "explora_rol",
+    "objeto": "lider_proyectos_ti",
+    "semestre": 9,
+    "fecha": "2026-08-06",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev027",
+    "estudiante": "est49",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 10,
+    "fecha": "2026-08-06",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev028",
+    "estudiante": "est07",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 2,
+    "fecha": "2026-08-07",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev029",
+    "estudiante": "est14",
+    "tipo": "marca_interes",
+    "objeto": "elec_desarrollo_web",
+    "semestre": 3,
+    "fecha": "2026-08-07",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev030",
+    "estudiante": "est16",
+    "tipo": "explora_rol",
+    "objeto": "arquitecto_software",
+    "semestre": 4,
+    "fecha": "2026-08-07",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev031",
+    "estudiante": "est29",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 6,
+    "fecha": "2026-08-07",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev032",
+    "estudiante": "est30",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 6,
+    "fecha": "2026-08-07",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev033",
+    "estudiante": "est33",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_analisis_datos",
+    "semestre": 7,
+    "fecha": "2026-08-07",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev034",
+    "estudiante": "est19",
+    "tipo": "explora_rol",
+    "objeto": "administrador_bd",
+    "semestre": 4,
+    "fecha": "2026-08-08",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev035",
+    "estudiante": "est20",
+    "tipo": "selecciona_oferta",
+    "objeto": "vv_software",
+    "semestre": 4,
+    "fecha": "2026-08-08",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev036",
+    "estudiante": "est22",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 5,
+    "fecha": "2026-08-08",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev037",
+    "estudiante": "est34",
+    "tipo": "marca_interes",
+    "objeto": "est_descriptiva",
+    "semestre": 7,
+    "fecha": "2026-08-08",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev038",
+    "estudiante": "est45",
+    "tipo": "selecciona_oferta",
+    "objeto": "cert_aws",
+    "semestre": 9,
+    "fecha": "2026-08-08",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev039",
+    "estudiante": "est50",
+    "tipo": "marca_interes",
+    "objeto": "elec_cloud",
+    "semestre": 10,
+    "fecha": "2026-08-08",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev040",
+    "estudiante": "est29",
+    "tipo": "marca_interes",
+    "objeto": "fis_mecanica",
+    "semestre": 6,
+    "fecha": "2026-08-09",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev041",
+    "estudiante": "est32",
+    "tipo": "marca_interes",
+    "objeto": "elec_machine_learning",
+    "semestre": 7,
+    "fecha": "2026-08-09",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev042",
+    "estudiante": "est37",
+    "tipo": "marca_interes",
+    "objeto": "contexto_amigoniano",
+    "semestre": 8,
+    "fecha": "2026-08-09",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev043",
+    "estudiante": "est05",
+    "tipo": "marca_interes",
+    "objeto": "inv_cuantitativa",
+    "semestre": 1,
+    "fecha": "2026-08-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev044",
+    "estudiante": "est06",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 2,
+    "fecha": "2026-08-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev045",
+    "estudiante": "est10",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 2,
+    "fecha": "2026-08-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev046",
+    "estudiante": "est12",
+    "tipo": "selecciona_oferta",
+    "objeto": "est_descriptiva",
+    "semestre": 3,
+    "fecha": "2026-08-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev047",
+    "estudiante": "est18",
+    "tipo": "marca_interes",
+    "objeto": "est_inferencial",
+    "semestre": 4,
+    "fecha": "2026-08-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev048",
+    "estudiante": "est19",
+    "tipo": "explora_rol",
+    "objeto": "administrador_bd",
+    "semestre": 4,
+    "fecha": "2026-08-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev049",
+    "estudiante": "est35",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 7,
+    "fecha": "2026-08-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev050",
+    "estudiante": "est11",
+    "tipo": "explora_rol",
+    "objeto": "arquitecto_software",
+    "semestre": 3,
+    "fecha": "2026-08-11",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev051",
+    "estudiante": "est29",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 6,
+    "fecha": "2026-08-11",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev052",
+    "estudiante": "est50",
+    "tipo": "marca_interes",
+    "objeto": "vv_software",
+    "semestre": 10,
+    "fecha": "2026-08-11",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev053",
+    "estudiante": "est07",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 2,
+    "fecha": "2026-08-12",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev054",
+    "estudiante": "est13",
+    "tipo": "marca_interes",
+    "objeto": "analitica_datos",
+    "semestre": 3,
+    "fecha": "2026-08-12",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev055",
+    "estudiante": "est13",
+    "tipo": "marca_interes",
+    "objeto": "elec_analisis_datos",
+    "semestre": 3,
+    "fecha": "2026-08-12",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev056",
+    "estudiante": "est17",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 4,
+    "fecha": "2026-08-12",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev057",
+    "estudiante": "est11",
+    "tipo": "selecciona_oferta",
+    "objeto": "ingles_b1_2",
+    "semestre": 3,
+    "fecha": "2026-08-13",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev058",
+    "estudiante": "est34",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 7,
+    "fecha": "2026-08-13",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev059",
+    "estudiante": "est46",
+    "tipo": "explora_rol",
+    "objeto": "administrador_bd",
+    "semestre": 10,
+    "fecha": "2026-08-13",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev060",
+    "estudiante": "est25",
+    "tipo": "explora_rol",
+    "objeto": "ingeniero_infraestructura",
+    "semestre": 5,
+    "fecha": "2026-08-14",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev061",
+    "estudiante": "est34",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 7,
+    "fecha": "2026-08-14",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev062",
+    "estudiante": "est42",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 9,
+    "fecha": "2026-08-14",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev063",
+    "estudiante": "est04",
+    "tipo": "marca_interes",
+    "objeto": "antropologia",
+    "semestre": 1,
+    "fecha": "2026-08-15",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev064",
+    "estudiante": "est28",
+    "tipo": "explora_rol",
+    "objeto": "lider_proyectos_ti",
+    "semestre": 6,
+    "fecha": "2026-08-15",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev065",
+    "estudiante": "est47",
+    "tipo": "marca_interes",
+    "objeto": "ingles_b1_2",
+    "semestre": 10,
+    "fecha": "2026-08-15",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev066",
+    "estudiante": "est01",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 1,
+    "fecha": "2026-08-16",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev067",
+    "estudiante": "est02",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 1,
+    "fecha": "2026-08-16",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev068",
+    "estudiante": "est12",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 3,
+    "fecha": "2026-08-16",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev069",
+    "estudiante": "est25",
+    "tipo": "marca_interes",
+    "objeto": "cert_google_datos",
+    "semestre": 5,
+    "fecha": "2026-08-16",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev070",
+    "estudiante": "est42",
+    "tipo": "marca_interes",
+    "objeto": "estructuras_datos",
+    "semestre": 9,
+    "fecha": "2026-08-16",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev071",
+    "estudiante": "est03",
+    "tipo": "explora_rol",
+    "objeto": "ingeniero_infraestructura",
+    "semestre": 1,
+    "fecha": "2026-08-17",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev072",
+    "estudiante": "est08",
+    "tipo": "selecciona_oferta",
+    "objeto": "ing_software",
+    "semestre": 2,
+    "fecha": "2026-08-17",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev073",
+    "estudiante": "est12",
+    "tipo": "selecciona_oferta",
+    "objeto": "cert_psm",
+    "semestre": 3,
+    "fecha": "2026-08-17",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev074",
+    "estudiante": "est27",
+    "tipo": "selecciona_oferta",
+    "objeto": "fis_mecanica",
+    "semestre": 6,
+    "fecha": "2026-08-17",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev075",
+    "estudiante": "est42",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 9,
+    "fecha": "2026-08-17",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev076",
+    "estudiante": "est45",
+    "tipo": "explora_rol",
+    "objeto": "arquitecto_software",
+    "semestre": 9,
+    "fecha": "2026-08-17",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev077",
+    "estudiante": "est13",
+    "tipo": "marca_interes",
+    "objeto": "estructuras_datos",
+    "semestre": 3,
+    "fecha": "2026-08-18",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev078",
+    "estudiante": "est13",
+    "tipo": "explora_rol",
+    "objeto": "arquitecto_software",
+    "semestre": 3,
+    "fecha": "2026-08-19",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev079",
+    "estudiante": "est13",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 3,
+    "fecha": "2026-08-19",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev080",
+    "estudiante": "est25",
+    "tipo": "marca_interes",
+    "objeto": "elec_analisis_datos",
+    "semestre": 5,
+    "fecha": "2026-08-19",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev081",
+    "estudiante": "est34",
+    "tipo": "selecciona_oferta",
+    "objeto": "bd1",
+    "semestre": 7,
+    "fecha": "2026-08-19",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev082",
+    "estudiante": "est39",
+    "tipo": "selecciona_oferta",
+    "objeto": "ingles_a1",
+    "semestre": 8,
+    "fecha": "2026-08-19",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev083",
+    "estudiante": "est10",
+    "tipo": "marca_interes",
+    "objeto": "gerencia_ti",
+    "semestre": 2,
+    "fecha": "2026-08-20",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev084",
+    "estudiante": "est20",
+    "tipo": "selecciona_oferta",
+    "objeto": "vv_software",
+    "semestre": 4,
+    "fecha": "2026-08-20",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev085",
+    "estudiante": "est24",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 5,
+    "fecha": "2026-08-20",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev086",
+    "estudiante": "est34",
+    "tipo": "marca_interes",
+    "objeto": "cert_google_datos",
+    "semestre": 7,
+    "fecha": "2026-08-20",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev087",
+    "estudiante": "est38",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 8,
+    "fecha": "2026-08-20",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev088",
+    "estudiante": "est18",
+    "tipo": "explora_rol",
+    "objeto": "lider_proyectos_ti",
+    "semestre": 4,
+    "fecha": "2026-08-21",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev089",
+    "estudiante": "est26",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 6,
+    "fecha": "2026-08-21",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev090",
+    "estudiante": "est32",
+    "tipo": "selecciona_oferta",
+    "objeto": "intro_sistemas",
+    "semestre": 7,
+    "fecha": "2026-08-21",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev091",
+    "estudiante": "est45",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 9,
+    "fecha": "2026-08-21",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev092",
+    "estudiante": "est15",
+    "tipo": "explora_rol",
+    "objeto": "administrador_bd",
+    "semestre": 3,
+    "fecha": "2026-08-22",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev093",
+    "estudiante": "est50",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 10,
+    "fecha": "2026-08-22",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev094",
+    "estudiante": "est13",
+    "tipo": "marca_interes",
+    "objeto": "elec_python",
+    "semestre": 3,
+    "fecha": "2026-08-23",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev095",
+    "estudiante": "est29",
+    "tipo": "selecciona_oferta",
+    "objeto": "bd2",
+    "semestre": 6,
+    "fecha": "2026-08-23",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev096",
+    "estudiante": "est29",
+    "tipo": "selecciona_oferta",
+    "objeto": "ecuaciones_dif",
+    "semestre": 6,
+    "fecha": "2026-08-23",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev097",
+    "estudiante": "est41",
+    "tipo": "selecciona_oferta",
+    "objeto": "analitica_datos",
+    "semestre": 9,
+    "fecha": "2026-08-23",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev098",
+    "estudiante": "est11",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_machine_learning",
+    "semestre": 3,
+    "fecha": "2026-08-24",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev099",
+    "estudiante": "est17",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_python",
+    "semestre": 4,
+    "fecha": "2026-08-24",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev100",
+    "estudiante": "est23",
+    "tipo": "marca_interes",
+    "objeto": "antropologia",
+    "semestre": 5,
+    "fecha": "2026-08-24",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev101",
+    "estudiante": "est42",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 9,
+    "fecha": "2026-08-24",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev102",
+    "estudiante": "est07",
+    "tipo": "selecciona_oferta",
+    "objeto": "ingles_b1_1",
+    "semestre": 2,
+    "fecha": "2026-08-25",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev103",
+    "estudiante": "est39",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 8,
+    "fecha": "2026-08-25",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev104",
+    "estudiante": "est43",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_big_data",
+    "semestre": 9,
+    "fecha": "2026-08-25",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev105",
+    "estudiante": "est47",
+    "tipo": "marca_interes",
+    "objeto": "ingles_b1_2",
+    "semestre": 10,
+    "fecha": "2026-08-25",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev106",
+    "estudiante": "est15",
+    "tipo": "marca_interes",
+    "objeto": "cert_google_datos",
+    "semestre": 3,
+    "fecha": "2026-08-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev107",
+    "estudiante": "est22",
+    "tipo": "marca_interes",
+    "objeto": "ing_software",
+    "semestre": 5,
+    "fecha": "2026-08-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev108",
+    "estudiante": "est26",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 6,
+    "fecha": "2026-08-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev109",
+    "estudiante": "est29",
+    "tipo": "marca_interes",
+    "objeto": "calc_varias",
+    "semestre": 6,
+    "fecha": "2026-08-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev110",
+    "estudiante": "est33",
+    "tipo": "selecciona_oferta",
+    "objeto": "ing_economica",
+    "semestre": 7,
+    "fecha": "2026-08-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev111",
+    "estudiante": "est35",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 7,
+    "fecha": "2026-08-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev112",
+    "estudiante": "est38",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 8,
+    "fecha": "2026-08-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev113",
+    "estudiante": "est40",
+    "tipo": "selecciona_oferta",
+    "objeto": "cert_psm",
+    "semestre": 8,
+    "fecha": "2026-08-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev114",
+    "estudiante": "est41",
+    "tipo": "explora_rol",
+    "objeto": "arquitecto_software",
+    "semestre": 9,
+    "fecha": "2026-08-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev115",
+    "estudiante": "est48",
+    "tipo": "selecciona_oferta",
+    "objeto": "cert_aws",
+    "semestre": 10,
+    "fecha": "2026-08-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev116",
+    "estudiante": "est48",
+    "tipo": "selecciona_oferta",
+    "objeto": "auditoria_si",
+    "semestre": 10,
+    "fecha": "2026-08-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev117",
+    "estudiante": "est27",
+    "tipo": "marca_interes",
+    "objeto": "est_descriptiva",
+    "semestre": 6,
+    "fecha": "2026-08-27",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev118",
+    "estudiante": "est27",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 6,
+    "fecha": "2026-08-27",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev119",
+    "estudiante": "est38",
+    "tipo": "explora_rol",
+    "objeto": "administrador_bd",
+    "semestre": 8,
+    "fecha": "2026-08-27",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev120",
+    "estudiante": "est39",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 8,
+    "fecha": "2026-08-27",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev121",
+    "estudiante": "est42",
+    "tipo": "selecciona_oferta",
+    "objeto": "cert_capm",
+    "semestre": 9,
+    "fecha": "2026-08-27",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev122",
+    "estudiante": "est11",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 3,
+    "fecha": "2026-08-28",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev123",
+    "estudiante": "est28",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 6,
+    "fecha": "2026-08-28",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev124",
+    "estudiante": "est35",
+    "tipo": "selecciona_oferta",
+    "objeto": "innovacion",
+    "semestre": 7,
+    "fecha": "2026-08-28",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev125",
+    "estudiante": "est49",
+    "tipo": "selecciona_oferta",
+    "objeto": "analitica_datos",
+    "semestre": 10,
+    "fecha": "2026-08-28",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev126",
+    "estudiante": "est20",
+    "tipo": "marca_interes",
+    "objeto": "elec_analisis_datos",
+    "semestre": 4,
+    "fecha": "2026-08-29",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev127",
+    "estudiante": "est47",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_python",
+    "semestre": 10,
+    "fecha": "2026-08-29",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev128",
+    "estudiante": "est02",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 1,
+    "fecha": "2026-08-30",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev129",
+    "estudiante": "est10",
+    "tipo": "marca_interes",
+    "objeto": "ingles_a1",
+    "semestre": 2,
+    "fecha": "2026-08-30",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev130",
+    "estudiante": "est26",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 6,
+    "fecha": "2026-08-30",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev131",
+    "estudiante": "est31",
+    "tipo": "selecciona_oferta",
+    "objeto": "bd1",
+    "semestre": 7,
+    "fecha": "2026-08-30",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev132",
+    "estudiante": "est43",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_python",
+    "semestre": 9,
+    "fecha": "2026-08-30",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev133",
+    "estudiante": "est38",
+    "tipo": "marca_interes",
+    "objeto": "elec_cloud",
+    "semestre": 8,
+    "fecha": "2026-08-31",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev134",
+    "estudiante": "est39",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 8,
+    "fecha": "2026-08-31",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev135",
+    "estudiante": "est44",
+    "tipo": "marca_interes",
+    "objeto": "elec_machine_learning",
+    "semestre": 9,
+    "fecha": "2026-08-31",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev136",
+    "estudiante": "est45",
+    "tipo": "explora_rol",
+    "objeto": "lider_proyectos_ti",
+    "semestre": 9,
+    "fecha": "2026-08-31",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev137",
+    "estudiante": "est16",
+    "tipo": "selecciona_oferta",
+    "objeto": "ing_software",
+    "semestre": 4,
+    "fecha": "2026-09-01",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev138",
+    "estudiante": "est41",
+    "tipo": "explora_rol",
+    "objeto": "arquitecto_software",
+    "semestre": 9,
+    "fecha": "2026-09-01",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev139",
+    "estudiante": "est50",
+    "tipo": "selecciona_oferta",
+    "objeto": "intro_sistemas",
+    "semestre": 10,
+    "fecha": "2026-09-01",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev140",
+    "estudiante": "est08",
+    "tipo": "explora_rol",
+    "objeto": "lider_proyectos_ti",
+    "semestre": 2,
+    "fecha": "2026-09-02",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev141",
+    "estudiante": "est18",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 4,
+    "fecha": "2026-09-02",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev142",
+    "estudiante": "est35",
+    "tipo": "selecciona_oferta",
+    "objeto": "auditoria_si",
+    "semestre": 7,
+    "fecha": "2026-09-02",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev143",
+    "estudiante": "est46",
+    "tipo": "explora_rol",
+    "objeto": "administrador_bd",
+    "semestre": 10,
+    "fecha": "2026-09-02",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev144",
+    "estudiante": "est04",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 1,
+    "fecha": "2026-09-03",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev145",
+    "estudiante": "est42",
+    "tipo": "selecciona_oferta",
+    "objeto": "ingles_b1_1",
+    "semestre": 9,
+    "fecha": "2026-09-03",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev146",
+    "estudiante": "est46",
+    "tipo": "explora_rol",
+    "objeto": "administrador_bd",
+    "semestre": 10,
+    "fecha": "2026-09-03",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev147",
+    "estudiante": "est05",
+    "tipo": "explora_rol",
+    "objeto": "arquitecto_software",
+    "semestre": 1,
+    "fecha": "2026-09-04",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev148",
+    "estudiante": "est44",
+    "tipo": "selecciona_oferta",
+    "objeto": "bd1",
+    "semestre": 9,
+    "fecha": "2026-09-04",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev149",
+    "estudiante": "est03",
+    "tipo": "selecciona_oferta",
+    "objeto": "cert_istqb",
+    "semestre": 1,
+    "fecha": "2026-09-05",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev150",
+    "estudiante": "est15",
+    "tipo": "explora_rol",
+    "objeto": "administrador_bd",
+    "semestre": 3,
+    "fecha": "2026-09-05",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev151",
+    "estudiante": "est33",
+    "tipo": "explora_rol",
+    "objeto": "ingeniero_infraestructura",
+    "semestre": 7,
+    "fecha": "2026-09-05",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev152",
+    "estudiante": "est38",
+    "tipo": "selecciona_oferta",
+    "objeto": "cert_capm",
+    "semestre": 8,
+    "fecha": "2026-09-05",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev153",
+    "estudiante": "est04",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 1,
+    "fecha": "2026-09-06",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev154",
+    "estudiante": "est11",
+    "tipo": "marca_interes",
+    "objeto": "innovacion",
+    "semestre": 3,
+    "fecha": "2026-09-06",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev155",
+    "estudiante": "est24",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 5,
+    "fecha": "2026-09-06",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev156",
+    "estudiante": "est26",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_fundamentos_python",
+    "semestre": 6,
+    "fecha": "2026-09-06",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev157",
+    "estudiante": "est28",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 6,
+    "fecha": "2026-09-06",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev158",
+    "estudiante": "est34",
+    "tipo": "explora_rol",
+    "objeto": "arquitecto_software",
+    "semestre": 7,
+    "fecha": "2026-09-06",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev159",
+    "estudiante": "est42",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 9,
+    "fecha": "2026-09-06",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev160",
+    "estudiante": "est10",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 2,
+    "fecha": "2026-09-07",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev161",
+    "estudiante": "est15",
+    "tipo": "explora_rol",
+    "objeto": "administrador_bd",
+    "semestre": 3,
+    "fecha": "2026-09-07",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev162",
+    "estudiante": "est20",
+    "tipo": "selecciona_oferta",
+    "objeto": "poo",
+    "semestre": 4,
+    "fecha": "2026-09-07",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev163",
+    "estudiante": "est24",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_fundamentos_python",
+    "semestre": 5,
+    "fecha": "2026-09-07",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev164",
+    "estudiante": "est45",
+    "tipo": "selecciona_oferta",
+    "objeto": "ingles_a2",
+    "semestre": 9,
+    "fecha": "2026-09-07",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev165",
+    "estudiante": "est03",
+    "tipo": "explora_rol",
+    "objeto": "ingeniero_infraestructura",
+    "semestre": 1,
+    "fecha": "2026-09-08",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev166",
+    "estudiante": "est43",
+    "tipo": "explora_rol",
+    "objeto": "arquitecto_software",
+    "semestre": 9,
+    "fecha": "2026-09-08",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev167",
+    "estudiante": "est22",
+    "tipo": "marca_interes",
+    "objeto": "cert_aws",
+    "semestre": 5,
+    "fecha": "2026-09-09",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev168",
+    "estudiante": "est50",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 10,
+    "fecha": "2026-09-09",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev169",
+    "estudiante": "est06",
+    "tipo": "selecciona_oferta",
+    "objeto": "analitica_datos",
+    "semestre": 2,
+    "fecha": "2026-09-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev170",
+    "estudiante": "est06",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 2,
+    "fecha": "2026-09-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev171",
+    "estudiante": "est14",
+    "tipo": "marca_interes",
+    "objeto": "bd2",
+    "semestre": 3,
+    "fecha": "2026-09-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev172",
+    "estudiante": "est15",
+    "tipo": "selecciona_oferta",
+    "objeto": "cert_aws",
+    "semestre": 3,
+    "fecha": "2026-09-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev173",
+    "estudiante": "est17",
+    "tipo": "explora_rol",
+    "objeto": "arquitecto_software",
+    "semestre": 4,
+    "fecha": "2026-09-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev174",
+    "estudiante": "est20",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 4,
+    "fecha": "2026-09-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev175",
+    "estudiante": "est26",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 6,
+    "fecha": "2026-09-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev176",
+    "estudiante": "est32",
+    "tipo": "explora_rol",
+    "objeto": "lider_proyectos_ti",
+    "semestre": 7,
+    "fecha": "2026-09-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev177",
+    "estudiante": "est39",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 8,
+    "fecha": "2026-09-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev178",
+    "estudiante": "est30",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 6,
+    "fecha": "2026-09-11",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev179",
+    "estudiante": "est45",
+    "tipo": "selecciona_oferta",
+    "objeto": "desarrollo_humano",
+    "semestre": 9,
+    "fecha": "2026-09-11",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev180",
+    "estudiante": "est09",
+    "tipo": "selecciona_oferta",
+    "objeto": "mat_discretas",
+    "semestre": 2,
+    "fecha": "2026-09-12",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev181",
+    "estudiante": "est17",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_videojuegos",
+    "semestre": 4,
+    "fecha": "2026-09-12",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev182",
+    "estudiante": "est23",
+    "tipo": "explora_rol",
+    "objeto": "lider_proyectos_ti",
+    "semestre": 5,
+    "fecha": "2026-09-12",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev183",
+    "estudiante": "est49",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 10,
+    "fecha": "2026-09-12",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev184",
+    "estudiante": "est06",
+    "tipo": "marca_interes",
+    "objeto": "elec_fundamentos_python",
+    "semestre": 2,
+    "fecha": "2026-09-13",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev185",
+    "estudiante": "est07",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 2,
+    "fecha": "2026-09-13",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev186",
+    "estudiante": "est27",
+    "tipo": "selecciona_oferta",
+    "objeto": "est_descriptiva",
+    "semestre": 6,
+    "fecha": "2026-09-13",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev187",
+    "estudiante": "est43",
+    "tipo": "marca_interes",
+    "objeto": "ingles_b1_2",
+    "semestre": 9,
+    "fecha": "2026-09-13",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev188",
+    "estudiante": "est08",
+    "tipo": "selecciona_oferta",
+    "objeto": "innovacion",
+    "semestre": 2,
+    "fecha": "2026-09-14",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev189",
+    "estudiante": "est11",
+    "tipo": "selecciona_oferta",
+    "objeto": "lenguajes_prog",
+    "semestre": 3,
+    "fecha": "2026-09-14",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev190",
+    "estudiante": "est13",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 3,
+    "fecha": "2026-09-14",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev191",
+    "estudiante": "est13",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 3,
+    "fecha": "2026-09-14",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev192",
+    "estudiante": "est09",
+    "tipo": "marca_interes",
+    "objeto": "alg_trig",
+    "semestre": 2,
+    "fecha": "2026-09-15",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev193",
+    "estudiante": "est31",
+    "tipo": "selecciona_oferta",
+    "objeto": "algoritmica",
+    "semestre": 7,
+    "fecha": "2026-09-15",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev194",
+    "estudiante": "est33",
+    "tipo": "marca_interes",
+    "objeto": "analitica_datos",
+    "semestre": 7,
+    "fecha": "2026-09-15",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev195",
+    "estudiante": "est48",
+    "tipo": "marca_interes",
+    "objeto": "etica_axiologia",
+    "semestre": 10,
+    "fecha": "2026-09-15",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev196",
+    "estudiante": "est11",
+    "tipo": "marca_interes",
+    "objeto": "elec_analisis_datos",
+    "semestre": 3,
+    "fecha": "2026-09-16",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev197",
+    "estudiante": "est15",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 3,
+    "fecha": "2026-09-16",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev198",
+    "estudiante": "est08",
+    "tipo": "selecciona_oferta",
+    "objeto": "est_inferencial",
+    "semestre": 2,
+    "fecha": "2026-09-17",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev199",
+    "estudiante": "est18",
+    "tipo": "marca_interes",
+    "objeto": "ingles_b1_1",
+    "semestre": 4,
+    "fecha": "2026-09-17",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev200",
+    "estudiante": "est10",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 2,
+    "fecha": "2026-09-18",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev201",
+    "estudiante": "est11",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_big_data",
+    "semestre": 3,
+    "fecha": "2026-09-18",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev202",
+    "estudiante": "est36",
+    "tipo": "explora_rol",
+    "objeto": "arquitecto_software",
+    "semestre": 8,
+    "fecha": "2026-09-18",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev203",
+    "estudiante": "est46",
+    "tipo": "marca_interes",
+    "objeto": "poo",
+    "semestre": 10,
+    "fecha": "2026-09-18",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev204",
+    "estudiante": "est38",
+    "tipo": "marca_interes",
+    "objeto": "elec_fundamentos_python",
+    "semestre": 8,
+    "fecha": "2026-09-19",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev205",
+    "estudiante": "est10",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 2,
+    "fecha": "2026-09-20",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev206",
+    "estudiante": "est11",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 3,
+    "fecha": "2026-09-20",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev207",
+    "estudiante": "est45",
+    "tipo": "explora_rol",
+    "objeto": "lider_proyectos_ti",
+    "semestre": 9,
+    "fecha": "2026-09-20",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev208",
+    "estudiante": "est11",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 3,
+    "fecha": "2026-09-21",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev209",
+    "estudiante": "est35",
+    "tipo": "selecciona_oferta",
+    "objeto": "etica_axiologia",
+    "semestre": 7,
+    "fecha": "2026-09-21",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev210",
+    "estudiante": "est36",
+    "tipo": "explora_rol",
+    "objeto": "lider_proyectos_ti",
+    "semestre": 8,
+    "fecha": "2026-09-21",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev211",
+    "estudiante": "est46",
+    "tipo": "explora_rol",
+    "objeto": "administrador_bd",
+    "semestre": 10,
+    "fecha": "2026-09-21",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev212",
+    "estudiante": "est47",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 10,
+    "fecha": "2026-09-21",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev213",
+    "estudiante": "est49",
+    "tipo": "marca_interes",
+    "objeto": "ingles_b1_2",
+    "semestre": 10,
+    "fecha": "2026-09-21",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev214",
+    "estudiante": "est04",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 1,
+    "fecha": "2026-09-22",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev215",
+    "estudiante": "est08",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 2,
+    "fecha": "2026-09-22",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev216",
+    "estudiante": "est13",
+    "tipo": "marca_interes",
+    "objeto": "cert_psm",
+    "semestre": 3,
+    "fecha": "2026-09-22",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev217",
+    "estudiante": "est18",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 4,
+    "fecha": "2026-09-22",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev218",
+    "estudiante": "est40",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 8,
+    "fecha": "2026-09-22",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev219",
+    "estudiante": "est18",
+    "tipo": "marca_interes",
+    "objeto": "antropologia",
+    "semestre": 4,
+    "fecha": "2026-09-23",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev220",
+    "estudiante": "est33",
+    "tipo": "marca_interes",
+    "objeto": "elec_videojuegos",
+    "semestre": 7,
+    "fecha": "2026-09-23",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev221",
+    "estudiante": "est42",
+    "tipo": "selecciona_oferta",
+    "objeto": "intro_sistemas",
+    "semestre": 9,
+    "fecha": "2026-09-23",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev222",
+    "estudiante": "est47",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_big_data",
+    "semestre": 10,
+    "fecha": "2026-09-23",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev223",
+    "estudiante": "est48",
+    "tipo": "selecciona_oferta",
+    "objeto": "etica_axiologia",
+    "semestre": 10,
+    "fecha": "2026-09-23",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev224",
+    "estudiante": "est19",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 4,
+    "fecha": "2026-09-24",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev225",
+    "estudiante": "est01",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 1,
+    "fecha": "2026-09-25",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev226",
+    "estudiante": "est02",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_python",
+    "semestre": 1,
+    "fecha": "2026-09-25",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev227",
+    "estudiante": "est17",
+    "tipo": "marca_interes",
+    "objeto": "estructuras_datos",
+    "semestre": 4,
+    "fecha": "2026-09-25",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev228",
+    "estudiante": "est17",
+    "tipo": "explora_rol",
+    "objeto": "arquitecto_software",
+    "semestre": 4,
+    "fecha": "2026-09-25",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev229",
+    "estudiante": "est17",
+    "tipo": "explora_rol",
+    "objeto": "arquitecto_software",
+    "semestre": 4,
+    "fecha": "2026-09-25",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev230",
+    "estudiante": "est19",
+    "tipo": "selecciona_oferta",
+    "objeto": "cert_ccna",
+    "semestre": 4,
+    "fecha": "2026-09-25",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev231",
+    "estudiante": "est39",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 8,
+    "fecha": "2026-09-25",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev232",
+    "estudiante": "est50",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 10,
+    "fecha": "2026-09-25",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev233",
+    "estudiante": "est01",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 1,
+    "fecha": "2026-09-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev234",
+    "estudiante": "est03",
+    "tipo": "explora_rol",
+    "objeto": "ingeniero_infraestructura",
+    "semestre": 1,
+    "fecha": "2026-09-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev235",
+    "estudiante": "est16",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 4,
+    "fecha": "2026-09-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev236",
+    "estudiante": "est20",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 4,
+    "fecha": "2026-09-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev237",
+    "estudiante": "est22",
+    "tipo": "selecciona_oferta",
+    "objeto": "desarrollo_humano",
+    "semestre": 5,
+    "fecha": "2026-09-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev238",
+    "estudiante": "est26",
+    "tipo": "marca_interes",
+    "objeto": "ing_software",
+    "semestre": 6,
+    "fecha": "2026-09-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev239",
+    "estudiante": "est28",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 6,
+    "fecha": "2026-09-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev240",
+    "estudiante": "est36",
+    "tipo": "explora_rol",
+    "objeto": "lider_proyectos_ti",
+    "semestre": 8,
+    "fecha": "2026-09-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev241",
+    "estudiante": "est22",
+    "tipo": "marca_interes",
+    "objeto": "informatica_juridica",
+    "semestre": 5,
+    "fecha": "2026-09-27",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev242",
+    "estudiante": "est32",
+    "tipo": "explora_rol",
+    "objeto": "lider_proyectos_ti",
+    "semestre": 7,
+    "fecha": "2026-09-27",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev243",
+    "estudiante": "est04",
+    "tipo": "selecciona_oferta",
+    "objeto": "informatica_juridica",
+    "semestre": 1,
+    "fecha": "2026-09-28",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev244",
+    "estudiante": "est07",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 2,
+    "fecha": "2026-09-28",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev245",
+    "estudiante": "est45",
+    "tipo": "selecciona_oferta",
+    "objeto": "ingles_a2",
+    "semestre": 9,
+    "fecha": "2026-09-28",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev246",
+    "estudiante": "est03",
+    "tipo": "explora_rol",
+    "objeto": "arquitecto_software",
+    "semestre": 1,
+    "fecha": "2026-09-29",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev247",
+    "estudiante": "est09",
+    "tipo": "marca_interes",
+    "objeto": "algoritmica",
+    "semestre": 2,
+    "fecha": "2026-09-29",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev248",
+    "estudiante": "est21",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 5,
+    "fecha": "2026-09-30",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev249",
+    "estudiante": "est04",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 1,
+    "fecha": "2026-10-01",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev250",
+    "estudiante": "est17",
+    "tipo": "explora_rol",
+    "objeto": "arquitecto_software",
+    "semestre": 4,
+    "fecha": "2026-10-02",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev251",
+    "estudiante": "est26",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 6,
+    "fecha": "2026-10-02",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev252",
+    "estudiante": "est32",
+    "tipo": "explora_rol",
+    "objeto": "lider_proyectos_ti",
+    "semestre": 7,
+    "fecha": "2026-10-02",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev253",
+    "estudiante": "est02",
+    "tipo": "marca_interes",
+    "objeto": "cert_google_datos",
+    "semestre": 1,
+    "fecha": "2026-10-03",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev254",
+    "estudiante": "est14",
+    "tipo": "marca_interes",
+    "objeto": "est_inferencial",
+    "semestre": 3,
+    "fecha": "2026-10-03",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev255",
+    "estudiante": "est42",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 9,
+    "fecha": "2026-10-03",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev256",
+    "estudiante": "est45",
+    "tipo": "selecciona_oferta",
+    "objeto": "cert_psm",
+    "semestre": 9,
+    "fecha": "2026-10-03",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev257",
+    "estudiante": "est24",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 5,
+    "fecha": "2026-10-04",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev258",
+    "estudiante": "est32",
+    "tipo": "marca_interes",
+    "objeto": "gerencia_ti",
+    "semestre": 7,
+    "fecha": "2026-10-04",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev259",
+    "estudiante": "est06",
+    "tipo": "explora_rol",
+    "objeto": "ingeniero_infraestructura",
+    "semestre": 2,
+    "fecha": "2026-10-05",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev260",
+    "estudiante": "est21",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 5,
+    "fecha": "2026-10-05",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev261",
+    "estudiante": "est25",
+    "tipo": "explora_rol",
+    "objeto": "lider_proyectos_ti",
+    "semestre": 5,
+    "fecha": "2026-10-05",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev262",
+    "estudiante": "est39",
+    "tipo": "marca_interes",
+    "objeto": "elec_python",
+    "semestre": 8,
+    "fecha": "2026-10-05",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev263",
+    "estudiante": "est02",
+    "tipo": "marca_interes",
+    "objeto": "bd2",
+    "semestre": 1,
+    "fecha": "2026-10-06",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev264",
+    "estudiante": "est08",
+    "tipo": "explora_rol",
+    "objeto": "lider_proyectos_ti",
+    "semestre": 2,
+    "fecha": "2026-10-06",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev265",
+    "estudiante": "est19",
+    "tipo": "explora_rol",
+    "objeto": "administrador_bd",
+    "semestre": 4,
+    "fecha": "2026-10-06",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev266",
+    "estudiante": "est19",
+    "tipo": "marca_interes",
+    "objeto": "est_descriptiva",
+    "semestre": 4,
+    "fecha": "2026-10-06",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev267",
+    "estudiante": "est22",
+    "tipo": "selecciona_oferta",
+    "objeto": "cert_ccna",
+    "semestre": 5,
+    "fecha": "2026-10-06",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev268",
+    "estudiante": "est04",
+    "tipo": "marca_interes",
+    "objeto": "intro_sistemas",
+    "semestre": 1,
+    "fecha": "2026-10-07",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev269",
+    "estudiante": "est05",
+    "tipo": "selecciona_oferta",
+    "objeto": "ia",
+    "semestre": 1,
+    "fecha": "2026-10-08",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev270",
+    "estudiante": "est14",
+    "tipo": "selecciona_oferta",
+    "objeto": "analitica_datos",
+    "semestre": 3,
+    "fecha": "2026-10-08",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev271",
+    "estudiante": "est20",
+    "tipo": "selecciona_oferta",
+    "objeto": "poo",
+    "semestre": 4,
+    "fecha": "2026-10-08",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev272",
+    "estudiante": "est34",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 7,
+    "fecha": "2026-10-08",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev273",
+    "estudiante": "est49",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 10,
+    "fecha": "2026-10-08",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev274",
+    "estudiante": "est23",
+    "tipo": "selecciona_oferta",
+    "objeto": "inv_cuantitativa",
+    "semestre": 5,
+    "fecha": "2026-10-09",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev275",
+    "estudiante": "est09",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 2,
+    "fecha": "2026-10-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev276",
+    "estudiante": "est14",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_machine_learning",
+    "semestre": 3,
+    "fecha": "2026-10-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev277",
+    "estudiante": "est18",
+    "tipo": "marca_interes",
+    "objeto": "etica_axiologia",
+    "semestre": 4,
+    "fecha": "2026-10-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev278",
+    "estudiante": "est20",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 4,
+    "fecha": "2026-10-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev279",
+    "estudiante": "est31",
+    "tipo": "explora_rol",
+    "objeto": "ingeniero_infraestructura",
+    "semestre": 7,
+    "fecha": "2026-10-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev280",
+    "estudiante": "est48",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 10,
+    "fecha": "2026-10-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev281",
+    "estudiante": "est31",
+    "tipo": "marca_interes",
+    "objeto": "elec_big_data",
+    "semestre": 7,
+    "fecha": "2026-10-11",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev282",
+    "estudiante": "est47",
+    "tipo": "selecciona_oferta",
+    "objeto": "calc_dif",
+    "semestre": 10,
+    "fecha": "2026-10-11",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev283",
+    "estudiante": "est22",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 5,
+    "fecha": "2026-10-12",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev284",
+    "estudiante": "est26",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 6,
+    "fecha": "2026-10-12",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev285",
+    "estudiante": "est42",
+    "tipo": "explora_rol",
+    "objeto": "arquitecto_software",
+    "semestre": 9,
+    "fecha": "2026-10-12",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev286",
+    "estudiante": "est12",
+    "tipo": "selecciona_oferta",
+    "objeto": "informatica_juridica",
+    "semestre": 3,
+    "fecha": "2026-10-13",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev287",
+    "estudiante": "est17",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 4,
+    "fecha": "2026-10-13",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev288",
+    "estudiante": "est22",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 5,
+    "fecha": "2026-10-13",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev289",
+    "estudiante": "est34",
+    "tipo": "selecciona_oferta",
+    "objeto": "ingles_b1_2",
+    "semestre": 7,
+    "fecha": "2026-10-13",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev290",
+    "estudiante": "est40",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_big_data",
+    "semestre": 8,
+    "fecha": "2026-10-13",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev291",
+    "estudiante": "est48",
+    "tipo": "selecciona_oferta",
+    "objeto": "redes_telecom",
+    "semestre": 10,
+    "fecha": "2026-10-13",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev292",
+    "estudiante": "est03",
+    "tipo": "marca_interes",
+    "objeto": "vv_software",
+    "semestre": 1,
+    "fecha": "2026-10-14",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev293",
+    "estudiante": "est13",
+    "tipo": "marca_interes",
+    "objeto": "lenguajes_prog",
+    "semestre": 3,
+    "fecha": "2026-10-14",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev294",
+    "estudiante": "est26",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 6,
+    "fecha": "2026-10-14",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev295",
+    "estudiante": "est31",
+    "tipo": "marca_interes",
+    "objeto": "elec_analisis_datos",
+    "semestre": 7,
+    "fecha": "2026-10-14",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev296",
+    "estudiante": "est46",
+    "tipo": "explora_rol",
+    "objeto": "administrador_bd",
+    "semestre": 10,
+    "fecha": "2026-10-14",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev297",
+    "estudiante": "est40",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 8,
+    "fecha": "2026-10-15",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev298",
+    "estudiante": "est21",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 5,
+    "fecha": "2026-10-17",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev299",
+    "estudiante": "est45",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 9,
+    "fecha": "2026-10-17",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev300",
+    "estudiante": "est46",
+    "tipo": "marca_interes",
+    "objeto": "elec_fundamentos_python",
+    "semestre": 10,
+    "fecha": "2026-10-17",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev301",
+    "estudiante": "est26",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_cloud",
+    "semestre": 6,
+    "fecha": "2026-10-18",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev302",
+    "estudiante": "est39",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 8,
+    "fecha": "2026-10-18",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev303",
+    "estudiante": "est44",
+    "tipo": "selecciona_oferta",
+    "objeto": "calc_dif",
+    "semestre": 9,
+    "fecha": "2026-10-18",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev304",
+    "estudiante": "est13",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 3,
+    "fecha": "2026-10-19",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev305",
+    "estudiante": "est15",
+    "tipo": "selecciona_oferta",
+    "objeto": "bd1",
+    "semestre": 3,
+    "fecha": "2026-10-19",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev306",
+    "estudiante": "est20",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 4,
+    "fecha": "2026-10-19",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev307",
+    "estudiante": "est22",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 5,
+    "fecha": "2026-10-19",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev308",
+    "estudiante": "est10",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 2,
+    "fecha": "2026-10-20",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev309",
+    "estudiante": "est29",
+    "tipo": "marca_interes",
+    "objeto": "elec_machine_learning",
+    "semestre": 6,
+    "fecha": "2026-10-20",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev310",
+    "estudiante": "est01",
+    "tipo": "selecciona_oferta",
+    "objeto": "ingles_b1_1",
+    "semestre": 1,
+    "fecha": "2026-10-21",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev311",
+    "estudiante": "est03",
+    "tipo": "selecciona_oferta",
+    "objeto": "ing_software",
+    "semestre": 1,
+    "fecha": "2026-10-21",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev312",
+    "estudiante": "est19",
+    "tipo": "selecciona_oferta",
+    "objeto": "redes_telecom",
+    "semestre": 4,
+    "fecha": "2026-10-21",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev313",
+    "estudiante": "est19",
+    "tipo": "marca_interes",
+    "objeto": "elec_python",
+    "semestre": 4,
+    "fecha": "2026-10-21",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev314",
+    "estudiante": "est34",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 7,
+    "fecha": "2026-10-21",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev315",
+    "estudiante": "est39",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_python",
+    "semestre": 8,
+    "fecha": "2026-10-21",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev316",
+    "estudiante": "est43",
+    "tipo": "selecciona_oferta",
+    "objeto": "ingles_a1",
+    "semestre": 9,
+    "fecha": "2026-10-21",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev317",
+    "estudiante": "est50",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 10,
+    "fecha": "2026-10-21",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev318",
+    "estudiante": "est26",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 6,
+    "fecha": "2026-10-22",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev319",
+    "estudiante": "est29",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 6,
+    "fecha": "2026-10-22",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev320",
+    "estudiante": "est50",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_python",
+    "semestre": 10,
+    "fecha": "2026-10-22",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev321",
+    "estudiante": "est06",
+    "tipo": "marca_interes",
+    "objeto": "elec_python",
+    "semestre": 2,
+    "fecha": "2026-10-23",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev322",
+    "estudiante": "est21",
+    "tipo": "selecciona_oferta",
+    "objeto": "alg_lineal",
+    "semestre": 5,
+    "fecha": "2026-10-23",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev323",
+    "estudiante": "est08",
+    "tipo": "selecciona_oferta",
+    "objeto": "inv_cuantitativa",
+    "semestre": 2,
+    "fecha": "2026-10-24",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev324",
+    "estudiante": "est27",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 6,
+    "fecha": "2026-10-24",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev325",
+    "estudiante": "est30",
+    "tipo": "explora_rol",
+    "objeto": "administrador_bd",
+    "semestre": 6,
+    "fecha": "2026-10-24",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev326",
+    "estudiante": "est41",
+    "tipo": "explora_rol",
+    "objeto": "arquitecto_software",
+    "semestre": 9,
+    "fecha": "2026-10-24",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev327",
+    "estudiante": "est25",
+    "tipo": "explora_rol",
+    "objeto": "lider_proyectos_ti",
+    "semestre": 5,
+    "fecha": "2026-10-25",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev328",
+    "estudiante": "est34",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 7,
+    "fecha": "2026-10-25",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev329",
+    "estudiante": "est42",
+    "tipo": "selecciona_oferta",
+    "objeto": "ingles_a1",
+    "semestre": 9,
+    "fecha": "2026-10-25",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev330",
+    "estudiante": "est16",
+    "tipo": "selecciona_oferta",
+    "objeto": "informatica_juridica",
+    "semestre": 4,
+    "fecha": "2026-10-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev331",
+    "estudiante": "est39",
+    "tipo": "marca_interes",
+    "objeto": "inv_cuantitativa",
+    "semestre": 8,
+    "fecha": "2026-10-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev332",
+    "estudiante": "est45",
+    "tipo": "explora_rol",
+    "objeto": "lider_proyectos_ti",
+    "semestre": 9,
+    "fecha": "2026-10-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev333",
+    "estudiante": "est25",
+    "tipo": "marca_interes",
+    "objeto": "redes_telecom",
+    "semestre": 5,
+    "fecha": "2026-10-27",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev334",
+    "estudiante": "est45",
+    "tipo": "selecciona_oferta",
+    "objeto": "cert_psm",
+    "semestre": 9,
+    "fecha": "2026-10-27",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev335",
+    "estudiante": "est11",
+    "tipo": "explora_rol",
+    "objeto": "ingeniero_infraestructura",
+    "semestre": 3,
+    "fecha": "2026-10-28",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev336",
+    "estudiante": "est11",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_cloud",
+    "semestre": 3,
+    "fecha": "2026-10-28",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev337",
+    "estudiante": "est13",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 3,
+    "fecha": "2026-10-28",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev338",
+    "estudiante": "est18",
+    "tipo": "explora_rol",
+    "objeto": "lider_proyectos_ti",
+    "semestre": 4,
+    "fecha": "2026-10-28",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev339",
+    "estudiante": "est28",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 6,
+    "fecha": "2026-10-28",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev340",
+    "estudiante": "est48",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 10,
+    "fecha": "2026-10-28",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev341",
+    "estudiante": "est22",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 5,
+    "fecha": "2026-10-29",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev342",
+    "estudiante": "est44",
+    "tipo": "selecciona_oferta",
+    "objeto": "calc_int",
+    "semestre": 9,
+    "fecha": "2026-10-29",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev343",
+    "estudiante": "est27",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 6,
+    "fecha": "2026-10-30",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev344",
+    "estudiante": "est42",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 9,
+    "fecha": "2026-10-30",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev345",
+    "estudiante": "est47",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 10,
+    "fecha": "2026-10-30",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev346",
+    "estudiante": "est04",
+    "tipo": "marca_interes",
+    "objeto": "cert_aws",
+    "semestre": 1,
+    "fecha": "2026-10-31",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev347",
+    "estudiante": "est28",
+    "tipo": "marca_interes",
+    "objeto": "elec_desarrollo_web",
+    "semestre": 6,
+    "fecha": "2026-10-31",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev348",
+    "estudiante": "est34",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 7,
+    "fecha": "2026-10-31",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev349",
+    "estudiante": "est03",
+    "tipo": "explora_rol",
+    "objeto": "ingeniero_infraestructura",
+    "semestre": 1,
+    "fecha": "2026-11-02",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev350",
+    "estudiante": "est05",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 1,
+    "fecha": "2026-11-02",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev351",
+    "estudiante": "est05",
+    "tipo": "selecciona_oferta",
+    "objeto": "est_inferencial",
+    "semestre": 1,
+    "fecha": "2026-11-02",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev352",
+    "estudiante": "est15",
+    "tipo": "marca_interes",
+    "objeto": "elec_fundamentos_python",
+    "semestre": 3,
+    "fecha": "2026-11-02",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev353",
+    "estudiante": "est18",
+    "tipo": "selecciona_oferta",
+    "objeto": "est_descriptiva",
+    "semestre": 4,
+    "fecha": "2026-11-02",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev354",
+    "estudiante": "est20",
+    "tipo": "selecciona_oferta",
+    "objeto": "ingles_b1_1",
+    "semestre": 4,
+    "fecha": "2026-11-02",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev355",
+    "estudiante": "est36",
+    "tipo": "selecciona_oferta",
+    "objeto": "etica_axiologia",
+    "semestre": 8,
+    "fecha": "2026-11-02",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev356",
+    "estudiante": "est38",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 8,
+    "fecha": "2026-11-02",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev357",
+    "estudiante": "est50",
+    "tipo": "marca_interes",
+    "objeto": "informatica_juridica",
+    "semestre": 10,
+    "fecha": "2026-11-02",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev358",
+    "estudiante": "est39",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 8,
+    "fecha": "2026-11-04",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev359",
+    "estudiante": "est01",
+    "tipo": "marca_interes",
+    "objeto": "elec_cloud",
+    "semestre": 1,
+    "fecha": "2026-11-05",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev360",
+    "estudiante": "est04",
+    "tipo": "marca_interes",
+    "objeto": "innovacion",
+    "semestre": 1,
+    "fecha": "2026-11-05",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev361",
+    "estudiante": "est16",
+    "tipo": "selecciona_oferta",
+    "objeto": "ing_economica",
+    "semestre": 4,
+    "fecha": "2026-11-05",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev362",
+    "estudiante": "est16",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 4,
+    "fecha": "2026-11-05",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev363",
+    "estudiante": "est39",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 8,
+    "fecha": "2026-11-05",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev364",
+    "estudiante": "est42",
+    "tipo": "selecciona_oferta",
+    "objeto": "cert_istqb",
+    "semestre": 9,
+    "fecha": "2026-11-05",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev365",
+    "estudiante": "est47",
+    "tipo": "selecciona_oferta",
+    "objeto": "bd2",
+    "semestre": 10,
+    "fecha": "2026-11-05",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev366",
+    "estudiante": "est10",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 2,
+    "fecha": "2026-11-06",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev367",
+    "estudiante": "est07",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 2,
+    "fecha": "2026-11-07",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev368",
+    "estudiante": "est16",
+    "tipo": "marca_interes",
+    "objeto": "cert_aws",
+    "semestre": 4,
+    "fecha": "2026-11-07",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev369",
+    "estudiante": "est34",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 7,
+    "fecha": "2026-11-07",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev370",
+    "estudiante": "est35",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 7,
+    "fecha": "2026-11-07",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev371",
+    "estudiante": "est41",
+    "tipo": "selecciona_oferta",
+    "objeto": "redes_telecom",
+    "semestre": 9,
+    "fecha": "2026-11-07",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev372",
+    "estudiante": "est01",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 1,
+    "fecha": "2026-11-08",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev373",
+    "estudiante": "est04",
+    "tipo": "explora_rol",
+    "objeto": "ingeniero_infraestructura",
+    "semestre": 1,
+    "fecha": "2026-11-08",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev374",
+    "estudiante": "est09",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 2,
+    "fecha": "2026-11-08",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev375",
+    "estudiante": "est11",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 3,
+    "fecha": "2026-11-08",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev376",
+    "estudiante": "est19",
+    "tipo": "explora_rol",
+    "objeto": "administrador_bd",
+    "semestre": 4,
+    "fecha": "2026-11-08",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev377",
+    "estudiante": "est31",
+    "tipo": "selecciona_oferta",
+    "objeto": "est_inferencial",
+    "semestre": 7,
+    "fecha": "2026-11-08",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev378",
+    "estudiante": "est32",
+    "tipo": "explora_rol",
+    "objeto": "lider_proyectos_ti",
+    "semestre": 7,
+    "fecha": "2026-11-08",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev379",
+    "estudiante": "est03",
+    "tipo": "explora_rol",
+    "objeto": "ingeniero_infraestructura",
+    "semestre": 1,
+    "fecha": "2026-11-09",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev380",
+    "estudiante": "est21",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 5,
+    "fecha": "2026-11-09",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev381",
+    "estudiante": "est30",
+    "tipo": "explora_rol",
+    "objeto": "lider_proyectos_ti",
+    "semestre": 6,
+    "fecha": "2026-11-09",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev382",
+    "estudiante": "est34",
+    "tipo": "marca_interes",
+    "objeto": "analitica_datos",
+    "semestre": 7,
+    "fecha": "2026-11-09",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev383",
+    "estudiante": "est09",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_python",
+    "semestre": 2,
+    "fecha": "2026-11-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev384",
+    "estudiante": "est22",
+    "tipo": "explora_rol",
+    "objeto": "ingeniero_infraestructura",
+    "semestre": 5,
+    "fecha": "2026-11-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev385",
+    "estudiante": "est30",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 6,
+    "fecha": "2026-11-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev386",
+    "estudiante": "est39",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 8,
+    "fecha": "2026-11-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev387",
+    "estudiante": "est44",
+    "tipo": "marca_interes",
+    "objeto": "ecuaciones_dif",
+    "semestre": 9,
+    "fecha": "2026-11-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev388",
+    "estudiante": "est48",
+    "tipo": "selecciona_oferta",
+    "objeto": "intro_sistemas",
+    "semestre": 10,
+    "fecha": "2026-11-10",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev389",
+    "estudiante": "est04",
+    "tipo": "explora_rol",
+    "objeto": "administrador_bd",
+    "semestre": 1,
+    "fecha": "2026-11-11",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev390",
+    "estudiante": "est08",
+    "tipo": "selecciona_oferta",
+    "objeto": "est_inferencial",
+    "semestre": 2,
+    "fecha": "2026-11-11",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev391",
+    "estudiante": "est19",
+    "tipo": "marca_interes",
+    "objeto": "mat_discretas",
+    "semestre": 4,
+    "fecha": "2026-11-11",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev392",
+    "estudiante": "est20",
+    "tipo": "marca_interes",
+    "objeto": "informatica_juridica",
+    "semestre": 4,
+    "fecha": "2026-11-11",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev393",
+    "estudiante": "est28",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_desarrollo_web",
+    "semestre": 6,
+    "fecha": "2026-11-11",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev394",
+    "estudiante": "est44",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 9,
+    "fecha": "2026-11-11",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev395",
+    "estudiante": "est01",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 1,
+    "fecha": "2026-11-12",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev396",
+    "estudiante": "est01",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 1,
+    "fecha": "2026-11-12",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev397",
+    "estudiante": "est29",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 6,
+    "fecha": "2026-11-12",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev398",
+    "estudiante": "est36",
+    "tipo": "explora_rol",
+    "objeto": "lider_proyectos_ti",
+    "semestre": 8,
+    "fecha": "2026-11-12",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev399",
+    "estudiante": "est04",
+    "tipo": "explora_rol",
+    "objeto": "ingeniero_infraestructura",
+    "semestre": 1,
+    "fecha": "2026-11-13",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev400",
+    "estudiante": "est12",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 3,
+    "fecha": "2026-11-13",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev401",
+    "estudiante": "est16",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 4,
+    "fecha": "2026-11-13",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev402",
+    "estudiante": "est22",
+    "tipo": "marca_interes",
+    "objeto": "contexto_amigoniano",
+    "semestre": 5,
+    "fecha": "2026-11-13",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev403",
+    "estudiante": "est01",
+    "tipo": "marca_interes",
+    "objeto": "arq_sistemas",
+    "semestre": 1,
+    "fecha": "2026-11-14",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev404",
+    "estudiante": "est11",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 3,
+    "fecha": "2026-11-14",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev405",
+    "estudiante": "est13",
+    "tipo": "explora_rol",
+    "objeto": "ingeniero_infraestructura",
+    "semestre": 3,
+    "fecha": "2026-11-14",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev406",
+    "estudiante": "est17",
+    "tipo": "marca_interes",
+    "objeto": "elec_big_data",
+    "semestre": 4,
+    "fecha": "2026-11-14",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev407",
+    "estudiante": "est19",
+    "tipo": "explora_rol",
+    "objeto": "administrador_bd",
+    "semestre": 4,
+    "fecha": "2026-11-14",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev408",
+    "estudiante": "est20",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 4,
+    "fecha": "2026-11-14",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev409",
+    "estudiante": "est20",
+    "tipo": "selecciona_oferta",
+    "objeto": "ingles_a1",
+    "semestre": 4,
+    "fecha": "2026-11-15",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev410",
+    "estudiante": "est26",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 6,
+    "fecha": "2026-11-15",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev411",
+    "estudiante": "est32",
+    "tipo": "selecciona_oferta",
+    "objeto": "cert_aws",
+    "semestre": 7,
+    "fecha": "2026-11-15",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev412",
+    "estudiante": "est34",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 7,
+    "fecha": "2026-11-15",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev413",
+    "estudiante": "est01",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 1,
+    "fecha": "2026-11-16",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev414",
+    "estudiante": "est11",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 3,
+    "fecha": "2026-11-16",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev415",
+    "estudiante": "est25",
+    "tipo": "marca_interes",
+    "objeto": "elec_cloud",
+    "semestre": 5,
+    "fecha": "2026-11-16",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev416",
+    "estudiante": "est24",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 5,
+    "fecha": "2026-11-17",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev417",
+    "estudiante": "est35",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 7,
+    "fecha": "2026-11-17",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev418",
+    "estudiante": "est09",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 2,
+    "fecha": "2026-11-18",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev419",
+    "estudiante": "est35",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 7,
+    "fecha": "2026-11-18",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev420",
+    "estudiante": "est45",
+    "tipo": "explora_rol",
+    "objeto": "arquitecto_software",
+    "semestre": 9,
+    "fecha": "2026-11-18",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev421",
+    "estudiante": "est19",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_fundamentos_python",
+    "semestre": 4,
+    "fecha": "2026-11-19",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev422",
+    "estudiante": "est24",
+    "tipo": "marca_interes",
+    "objeto": "ingles_b1_2",
+    "semestre": 5,
+    "fecha": "2026-11-19",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev423",
+    "estudiante": "est26",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 6,
+    "fecha": "2026-11-19",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev424",
+    "estudiante": "est26",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 6,
+    "fecha": "2026-11-19",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev425",
+    "estudiante": "est38",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 8,
+    "fecha": "2026-11-19",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev426",
+    "estudiante": "est40",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 8,
+    "fecha": "2026-11-19",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev427",
+    "estudiante": "est08",
+    "tipo": "marca_interes",
+    "objeto": "est_inferencial",
+    "semestre": 2,
+    "fecha": "2026-11-20",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev428",
+    "estudiante": "est18",
+    "tipo": "selecciona_oferta",
+    "objeto": "intro_sistemas",
+    "semestre": 4,
+    "fecha": "2026-11-20",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev429",
+    "estudiante": "est29",
+    "tipo": "selecciona_oferta",
+    "objeto": "fis_mecanica",
+    "semestre": 6,
+    "fecha": "2026-11-20",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev430",
+    "estudiante": "est29",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 6,
+    "fecha": "2026-11-20",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev431",
+    "estudiante": "est37",
+    "tipo": "marca_interes",
+    "objeto": "etica_axiologia",
+    "semestre": 8,
+    "fecha": "2026-11-20",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev432",
+    "estudiante": "est39",
+    "tipo": "marca_interes",
+    "objeto": "est_descriptiva",
+    "semestre": 8,
+    "fecha": "2026-11-20",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev433",
+    "estudiante": "est16",
+    "tipo": "selecciona_oferta",
+    "objeto": "contexto_amigoniano",
+    "semestre": 4,
+    "fecha": "2026-11-21",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev434",
+    "estudiante": "est09",
+    "tipo": "selecciona_oferta",
+    "objeto": "est_inferencial",
+    "semestre": 2,
+    "fecha": "2026-11-22",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev435",
+    "estudiante": "est13",
+    "tipo": "marca_interes",
+    "objeto": "est_inferencial",
+    "semestre": 3,
+    "fecha": "2026-11-22",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev436",
+    "estudiante": "est31",
+    "tipo": "marca_interes",
+    "objeto": "ingles_b1_2",
+    "semestre": 7,
+    "fecha": "2026-11-22",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev437",
+    "estudiante": "est35",
+    "tipo": "selecciona_oferta",
+    "objeto": "cert_aws",
+    "semestre": 7,
+    "fecha": "2026-11-22",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev438",
+    "estudiante": "est37",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_cloud",
+    "semestre": 8,
+    "fecha": "2026-11-22",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev439",
+    "estudiante": "est47",
+    "tipo": "marca_interes",
+    "objeto": "elec_fundamentos_python",
+    "semestre": 10,
+    "fecha": "2026-11-22",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev440",
+    "estudiante": "est17",
+    "tipo": "selecciona_oferta",
+    "objeto": "arq_sistemas",
+    "semestre": 4,
+    "fecha": "2026-11-23",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev441",
+    "estudiante": "est37",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_analisis_datos",
+    "semestre": 8,
+    "fecha": "2026-11-23",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev442",
+    "estudiante": "est39",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_python",
+    "semestre": 8,
+    "fecha": "2026-11-23",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev443",
+    "estudiante": "est46",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_cloud",
+    "semestre": 10,
+    "fecha": "2026-11-23",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev444",
+    "estudiante": "est50",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_cloud",
+    "semestre": 10,
+    "fecha": "2026-11-23",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev445",
+    "estudiante": "est15",
+    "tipo": "explora_rol",
+    "objeto": "arquitecto_software",
+    "semestre": 3,
+    "fecha": "2026-11-24",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev446",
+    "estudiante": "est28",
+    "tipo": "explora_rol",
+    "objeto": "ingeniero_infraestructura",
+    "semestre": 6,
+    "fecha": "2026-11-24",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev447",
+    "estudiante": "est05",
+    "tipo": "selecciona_oferta",
+    "objeto": "est_descriptiva",
+    "semestre": 1,
+    "fecha": "2026-11-25",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev448",
+    "estudiante": "est05",
+    "tipo": "marca_interes",
+    "objeto": "bd2",
+    "semestre": 1,
+    "fecha": "2026-11-25",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev449",
+    "estudiante": "est08",
+    "tipo": "explora_rol",
+    "objeto": "lider_proyectos_ti",
+    "semestre": 2,
+    "fecha": "2026-11-25",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev450",
+    "estudiante": "est10",
+    "tipo": "selecciona_oferta",
+    "objeto": "vv_software",
+    "semestre": 2,
+    "fecha": "2026-11-25",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev451",
+    "estudiante": "est33",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 7,
+    "fecha": "2026-11-25",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev452",
+    "estudiante": "est38",
+    "tipo": "selecciona_oferta",
+    "objeto": "ingles_a2",
+    "semestre": 8,
+    "fecha": "2026-11-25",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev453",
+    "estudiante": "est01",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 1,
+    "fecha": "2026-11-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev454",
+    "estudiante": "est12",
+    "tipo": "explora_rol",
+    "objeto": "analista_datos",
+    "semestre": 3,
+    "fecha": "2026-11-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev455",
+    "estudiante": "est19",
+    "tipo": "explora_rol",
+    "objeto": "administrador_bd",
+    "semestre": 4,
+    "fecha": "2026-11-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev456",
+    "estudiante": "est21",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 5,
+    "fecha": "2026-11-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev457",
+    "estudiante": "est35",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 7,
+    "fecha": "2026-11-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev458",
+    "estudiante": "est42",
+    "tipo": "marca_interes",
+    "objeto": "cert_psm",
+    "semestre": 9,
+    "fecha": "2026-11-26",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev459",
+    "estudiante": "est01",
+    "tipo": "explora_rol",
+    "objeto": "ingeniero_infraestructura",
+    "semestre": 1,
+    "fecha": "2026-11-27",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev460",
+    "estudiante": "est05",
+    "tipo": "selecciona_oferta",
+    "objeto": "inv_cuantitativa",
+    "semestre": 1,
+    "fecha": "2026-11-27",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev461",
+    "estudiante": "est16",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 4,
+    "fecha": "2026-11-27",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev462",
+    "estudiante": "est18",
+    "tipo": "explora_rol",
+    "objeto": "lider_proyectos_ti",
+    "semestre": 4,
+    "fecha": "2026-11-27",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev463",
+    "estudiante": "est40",
+    "tipo": "marca_interes",
+    "objeto": "elec_fundamentos_python",
+    "semestre": 8,
+    "fecha": "2026-11-27",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev464",
+    "estudiante": "est42",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 9,
+    "fecha": "2026-11-27",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev465",
+    "estudiante": "est09",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 2,
+    "fecha": "2026-11-28",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev466",
+    "estudiante": "est16",
+    "tipo": "explora_rol",
+    "objeto": "arquitecto_software",
+    "semestre": 4,
+    "fecha": "2026-11-28",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev467",
+    "estudiante": "est20",
+    "tipo": "selecciona_oferta",
+    "objeto": "elec_fundamentos_python",
+    "semestre": 4,
+    "fecha": "2026-11-28",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev468",
+    "estudiante": "est29",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 6,
+    "fecha": "2026-11-28",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev469",
+    "estudiante": "est04",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 1,
+    "fecha": "2026-11-29",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev470",
+    "estudiante": "est16",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 4,
+    "fecha": "2026-11-29",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev471",
+    "estudiante": "est29",
+    "tipo": "explora_rol",
+    "objeto": "ingeniero_infraestructura",
+    "semestre": 6,
+    "fecha": "2026-11-29",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev472",
+    "estudiante": "est31",
+    "tipo": "explora_rol",
+    "objeto": "desarrollador_software",
+    "semestre": 7,
+    "fecha": "2026-11-29",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev473",
+    "estudiante": "est32",
+    "tipo": "explora_rol",
+    "objeto": "lider_proyectos_ti",
+    "semestre": 7,
+    "fecha": "2026-11-29",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev474",
+    "estudiante": "est35",
+    "tipo": "explora_rol",
+    "objeto": "auditor_si",
+    "semestre": 7,
+    "fecha": "2026-11-29",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev475",
+    "estudiante": "est37",
+    "tipo": "explora_rol",
+    "objeto": "lider_proyectos_ti",
+    "semestre": 8,
+    "fecha": "2026-11-29",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev476",
+    "estudiante": "est38",
+    "tipo": "explora_rol",
+    "objeto": "consultor_ti",
+    "semestre": 8,
+    "fecha": "2026-11-29",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev477",
+    "estudiante": "est47",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 10,
+    "fecha": "2026-11-29",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev478",
+    "estudiante": "est47",
+    "tipo": "explora_rol",
+    "objeto": "cientifico_datos",
+    "semestre": 10,
+    "fecha": "2026-11-29",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev479",
+    "estudiante": "est48",
+    "tipo": "marca_interes",
+    "objeto": "cert_aws",
+    "semestre": 10,
+    "fecha": "2026-11-29",
+    "fuente": "simulado"
+  },
+  {
+    "id": "ev480",
+    "estudiante": "est04",
+    "tipo": "selecciona_oferta",
+    "objeto": "ing_software",
+    "semestre": 1,
+    "fecha": "2026-11-30",
+    "fuente": "simulado"
+  }
+]

@@ -1,0 +1,748 @@
+{
+  "ofertaCompetencia": [
+    {
+      "oferta": "alg_trig",
+      "competencia": "ciencias_basicas",
+      "peso": 0.9
+    },
+    {
+      "oferta": "algoritmica",
+      "competencia": "programacion",
+      "peso": 1.0
+    },
+    {
+      "oferta": "intro_sistemas",
+      "competencia": "gestion_ti",
+      "peso": 0.3
+    },
+    {
+      "oferta": "ingles_a1",
+      "competencia": "ingles",
+      "peso": 0.4
+    },
+    {
+      "oferta": "innovacion",
+      "competencia": "innovacion",
+      "peso": 1.0
+    },
+    {
+      "oferta": "innovacion",
+      "competencia": "gestion_ti",
+      "peso": 0.3
+    },
+    {
+      "oferta": "alg_lineal",
+      "competencia": "ciencias_basicas",
+      "peso": 0.8
+    },
+    {
+      "oferta": "calc_dif",
+      "competencia": "ciencias_basicas",
+      "peso": 0.8
+    },
+    {
+      "oferta": "inv_objetos",
+      "competencia": "investigacion",
+      "peso": 0.7
+    },
+    {
+      "oferta": "sist_operativos",
+      "competencia": "so_hardware",
+      "peso": 1.0
+    },
+    {
+      "oferta": "ingles_a2",
+      "competencia": "ingles",
+      "peso": 0.6
+    },
+    {
+      "oferta": "contexto_amigoniano",
+      "competencia": "etica",
+      "peso": 0.6
+    },
+    {
+      "oferta": "fis_mecanica",
+      "competencia": "ciencias_basicas",
+      "peso": 0.6
+    },
+    {
+      "oferta": "calc_int",
+      "competencia": "ciencias_basicas",
+      "peso": 0.8
+    },
+    {
+      "oferta": "lenguajes_prog",
+      "competencia": "programacion",
+      "peso": 1.0
+    },
+    {
+      "oferta": "electronica_digital",
+      "competencia": "so_hardware",
+      "peso": 0.7
+    },
+    {
+      "oferta": "ingles_b1_1",
+      "competencia": "ingles",
+      "peso": 0.8
+    },
+    {
+      "oferta": "fis_campos",
+      "competencia": "ciencias_basicas",
+      "peso": 0.6
+    },
+    {
+      "oferta": "ecuaciones_dif",
+      "competencia": "ciencias_basicas",
+      "peso": 0.8
+    },
+    {
+      "oferta": "estructuras_datos",
+      "competencia": "programacion",
+      "peso": 1.0
+    },
+    {
+      "oferta": "redes_telecom",
+      "competencia": "redes",
+      "peso": 1.0
+    },
+    {
+      "oferta": "ingles_b1_2",
+      "competencia": "ingles",
+      "peso": 1.0
+    },
+    {
+      "oferta": "fis_ondas",
+      "competencia": "ciencias_basicas",
+      "peso": 0.5
+    },
+    {
+      "oferta": "calc_varias",
+      "competencia": "ciencias_basicas",
+      "peso": 0.8
+    },
+    {
+      "oferta": "bd1",
+      "competencia": "bases_datos",
+      "peso": 0.9
+    },
+    {
+      "oferta": "ing_economica",
+      "competencia": "gestion_ti",
+      "peso": 0.5
+    },
+    {
+      "oferta": "inv_cuantitativa",
+      "competencia": "investigacion",
+      "peso": 0.8
+    },
+    {
+      "oferta": "inv_cuantitativa",
+      "competencia": "estadistica",
+      "peso": 0.3
+    },
+    {
+      "oferta": "antropologia",
+      "competencia": "etica",
+      "peso": 0.6
+    },
+    {
+      "oferta": "est_descriptiva",
+      "competencia": "estadistica",
+      "peso": 1.0
+    },
+    {
+      "oferta": "mat_discretas",
+      "competencia": "ciencias_basicas",
+      "peso": 0.7
+    },
+    {
+      "oferta": "mat_discretas",
+      "competencia": "programacion",
+      "peso": 0.4
+    },
+    {
+      "oferta": "bd2",
+      "competencia": "bases_datos",
+      "peso": 1.0
+    },
+    {
+      "oferta": "arq_sistemas",
+      "competencia": "ing_software",
+      "peso": 0.6
+    },
+    {
+      "oferta": "arq_sistemas",
+      "competencia": "so_hardware",
+      "peso": 0.4
+    },
+    {
+      "oferta": "auditoria_si",
+      "competencia": "calidad_auditoria",
+      "peso": 1.0
+    },
+    {
+      "oferta": "inv_cualitativa",
+      "competencia": "investigacion",
+      "peso": 0.8
+    },
+    {
+      "oferta": "est_inferencial",
+      "competencia": "estadistica",
+      "peso": 1.0
+    },
+    {
+      "oferta": "ing_software",
+      "competencia": "ing_software",
+      "peso": 1.0
+    },
+    {
+      "oferta": "ing_software",
+      "competencia": "gestion_ti",
+      "peso": 0.3
+    },
+    {
+      "oferta": "poo",
+      "competencia": "programacion",
+      "peso": 0.9
+    },
+    {
+      "oferta": "poo",
+      "competencia": "ing_software",
+      "peso": 0.4
+    },
+    {
+      "oferta": "gerencia_ti",
+      "competencia": "gestion_ti",
+      "peso": 1.0
+    },
+    {
+      "oferta": "etica_axiologia",
+      "competencia": "etica",
+      "peso": 0.8
+    },
+    {
+      "oferta": "vv_software",
+      "competencia": "calidad_auditoria",
+      "peso": 0.8
+    },
+    {
+      "oferta": "vv_software",
+      "competencia": "ing_software",
+      "peso": 0.6
+    },
+    {
+      "oferta": "ia",
+      "competencia": "analitica_ia",
+      "peso": 1.0
+    },
+    {
+      "oferta": "ia",
+      "competencia": "programacion",
+      "peso": 0.3
+    },
+    {
+      "oferta": "informatica_juridica",
+      "competencia": "calidad_auditoria",
+      "peso": 0.6
+    },
+    {
+      "oferta": "desarrollo_humano",
+      "competencia": "etica",
+      "peso": 0.6
+    },
+    {
+      "oferta": "analitica_datos",
+      "competencia": "analitica_ia",
+      "peso": 1.0
+    },
+    {
+      "oferta": "analitica_datos",
+      "competencia": "estadistica",
+      "peso": 0.6,
+      "fuente": "validado"
+    },
+    {
+      "oferta": "analitica_datos",
+      "competencia": "bases_datos",
+      "peso": 0.3
+    },
+    {
+      "oferta": "trabajo_grado_1",
+      "competencia": "investigacion",
+      "peso": 0.8
+    },
+    {
+      "oferta": "trabajo_grado_2",
+      "competencia": "investigacion",
+      "peso": 0.8
+    },
+    {
+      "oferta": "cert_aws",
+      "competencia": "so_hardware",
+      "peso": 0.5
+    },
+    {
+      "oferta": "cert_aws",
+      "competencia": "redes",
+      "peso": 0.3
+    },
+    {
+      "oferta": "cert_ccna",
+      "competencia": "redes",
+      "peso": 1.0
+    },
+    {
+      "oferta": "cert_capm",
+      "competencia": "gestion_ti",
+      "peso": 0.8
+    },
+    {
+      "oferta": "cert_psm",
+      "competencia": "gestion_ti",
+      "peso": 0.6
+    },
+    {
+      "oferta": "cert_psm",
+      "competencia": "ing_software",
+      "peso": 0.5,
+      "fuente": "validado"
+    },
+    {
+      "oferta": "cert_istqb",
+      "competencia": "calidad_auditoria",
+      "peso": 0.9
+    },
+    {
+      "oferta": "cert_google_datos",
+      "competencia": "analitica_ia",
+      "peso": 0.6
+    },
+    {
+      "oferta": "cert_google_datos",
+      "competencia": "estadistica",
+      "peso": 0.4
+    },
+    {
+      "oferta": "cert_google_datos",
+      "competencia": "bases_datos",
+      "peso": 0.4
+    },
+    {
+      "oferta": "elec_analisis_datos",
+      "competencia": "analitica_ia",
+      "peso": 0.8
+    },
+    {
+      "oferta": "elec_analisis_datos",
+      "competencia": "estadistica",
+      "peso": 0.6
+    },
+    {
+      "oferta": "elec_analisis_datos",
+      "competencia": "bases_datos",
+      "peso": 0.3
+    },
+    {
+      "oferta": "elec_big_data",
+      "competencia": "analitica_ia",
+      "peso": 0.8
+    },
+    {
+      "oferta": "elec_big_data",
+      "competencia": "bases_datos",
+      "peso": 0.8
+    },
+    {
+      "oferta": "elec_cloud",
+      "competencia": "redes",
+      "peso": 0.8,
+      "fuente": "validado"
+    },
+    {
+      "oferta": "elec_cloud",
+      "competencia": "so_hardware",
+      "peso": 0.6
+    },
+    {
+      "oferta": "elec_cloud",
+      "competencia": "ing_software",
+      "peso": 0.5
+    },
+    {
+      "oferta": "elec_machine_learning",
+      "competencia": "analitica_ia",
+      "peso": 1.0
+    },
+    {
+      "oferta": "elec_machine_learning",
+      "competencia": "estadistica",
+      "peso": 0.7
+    },
+    {
+      "oferta": "elec_machine_learning",
+      "competencia": "programacion",
+      "peso": 0.5
+    },
+    {
+      "oferta": "elec_python",
+      "competencia": "programacion",
+      "peso": 0.8
+    },
+    {
+      "oferta": "elec_python",
+      "competencia": "analitica_ia",
+      "peso": 0.4
+    },
+    {
+      "oferta": "elec_fundamentos_python",
+      "competencia": "programacion",
+      "peso": 0.6
+    },
+    {
+      "oferta": "elec_videojuegos",
+      "competencia": "programacion",
+      "peso": 0.8
+    },
+    {
+      "oferta": "elec_videojuegos",
+      "competencia": "ing_software",
+      "peso": 0.6
+    },
+    {
+      "oferta": "elec_desarrollo_web",
+      "competencia": "programacion",
+      "peso": 0.8
+    },
+    {
+      "oferta": "elec_desarrollo_web",
+      "competencia": "ing_software",
+      "peso": 0.8
+    },
+    {
+      "oferta": "elec_desarrollo_web",
+      "competencia": "bases_datos",
+      "peso": 0.5
+    }
+  ],
+  "competenciaRol": [
+    {
+      "competencia": "analitica_ia",
+      "rol": "analista_datos",
+      "peso": 0.8,
+      "fuente": "propuesto"
+    },
+    {
+      "competencia": "analitica_ia",
+      "rol": "cientifico_datos",
+      "peso": 1.0,
+      "fuente": "propuesto"
+    },
+    {
+      "competencia": "analitica_ia",
+      "rol": "consultor_ti",
+      "peso": 0.3,
+      "fuente": "propuesto"
+    },
+    {
+      "competencia": "bases_datos",
+      "rol": "administrador_bd",
+      "peso": 1.0,
+      "fuente": "propuesto"
+    },
+    {
+      "competencia": "bases_datos",
+      "rol": "analista_datos",
+      "peso": 0.8,
+      "fuente": "propuesto"
+    },
+    {
+      "competencia": "bases_datos",
+      "rol": "arquitecto_software",
+      "peso": 0.5,
+      "fuente": "propuesto"
+    },
+    {
+      "competencia": "bases_datos",
+      "rol": "cientifico_datos",
+      "peso": 0.4,
+      "fuente": "propuesto"
+    },
+    {
+      "competencia": "bases_datos",
+      "rol": "desarrollador_software",
+      "peso": 0.5,
+      "fuente": "propuesto"
+    },
+    {
+      "competencia": "calidad_auditoria",
+      "rol": "auditor_si",
+      "peso": 0.6,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-1212.00 · Quality Control Analysis 3.00"
+    },
+    {
+      "competencia": "calidad_auditoria",
+      "rol": "consultor_ti",
+      "peso": 0.6,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-1211.00 · Quality Control Analysis 3.00"
+    },
+    {
+      "competencia": "calidad_auditoria",
+      "rol": "ingeniero_infraestructura",
+      "peso": 0.7,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-1244.00 · Quality Control Analysis 3.38"
+    },
+    {
+      "competencia": "ciencias_basicas",
+      "rol": "cientifico_datos",
+      "peso": 0.7,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-2051.00 · Mathematics 4.38 · Mathematics 4.52 · Physics 1.84"
+    },
+    {
+      "competencia": "estadistica",
+      "rol": "administrador_bd",
+      "peso": 0.7,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-1242.00 · Mathematics 3.00 · Mathematics 3.55"
+    },
+    {
+      "competencia": "estadistica",
+      "rol": "analista_datos",
+      "peso": 0.7,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-2051.01 · Mathematics 3.50 · Mathematics 3.82"
+    },
+    {
+      "competencia": "estadistica",
+      "rol": "arquitecto_software",
+      "peso": 0.6,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-1299.08 · Mathematics 3.00 · Mathematics 2.91 · 15-1252.00 · Mathematics 2.75 · Mathematics 3.57"
+    },
+    {
+      "competencia": "estadistica",
+      "rol": "cientifico_datos",
+      "peso": 0.9,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-2051.00 · Mathematics 4.38 · Mathematics 4.52"
+    },
+    {
+      "competencia": "estadistica",
+      "rol": "consultor_ti",
+      "peso": 0.6,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-1211.00 · Mathematics 3.00 · Mathematics 3.25"
+    },
+    {
+      "competencia": "estadistica",
+      "rol": "desarrollador_software",
+      "peso": 0.6,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-1252.00 · Mathematics 2.75 · Mathematics 3.57"
+    },
+    {
+      "competencia": "estadistica",
+      "rol": "lider_proyectos_ti",
+      "peso": 0.6,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-1299.09 · Mathematics 2.88 · Mathematics 3.14"
+    },
+    {
+      "competencia": "etica",
+      "rol": "auditor_si",
+      "peso": 0.4,
+      "fuente": "propuesto"
+    },
+    {
+      "competencia": "etica",
+      "rol": "lider_proyectos_ti",
+      "peso": 0.3,
+      "fuente": "propuesto"
+    },
+    {
+      "competencia": "gestion_ti",
+      "rol": "auditor_si",
+      "peso": 0.7,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-1212.00 · Management of Personnel Resources 2.88 · Administration and Management 3.68"
+    },
+    {
+      "competencia": "gestion_ti",
+      "rol": "consultor_ti",
+      "peso": 0.6,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-1211.00 · Management of Personnel Resources 2.88 · Administration and Management 3.20"
+    },
+    {
+      "competencia": "gestion_ti",
+      "rol": "ingeniero_infraestructura",
+      "peso": 0.6,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-1244.00 · Management of Personnel Resources 2.88 · Administration and Management 3.17"
+    },
+    {
+      "competencia": "gestion_ti",
+      "rol": "lider_proyectos_ti",
+      "peso": 0.8,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-1299.09 · Management of Personnel Resources 3.88 · Administration and Management 4.00"
+    },
+    {
+      "competencia": "ing_software",
+      "rol": "arquitecto_software",
+      "peso": 0.9,
+      "fuente": "validado",
+      "evidencia": "O*NET 31.0 · 15-1299.08 · Technology Design 2.50 · Systems Analysis 3.88 · 15-1252.00 · Technology Design 3.38 · Systems Analysis 3.50 · ajustado en revisión (antes 0.7)"
+    },
+    {
+      "competencia": "ing_software",
+      "rol": "consultor_ti",
+      "peso": 0.7,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-1211.00 · Technology Design 2.88 · Systems Analysis 3.75"
+    },
+    {
+      "competencia": "ing_software",
+      "rol": "desarrollador_software",
+      "peso": 0.7,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-1252.00 · Technology Design 3.38 · Systems Analysis 3.50"
+    },
+    {
+      "competencia": "ing_software",
+      "rol": "ingeniero_infraestructura",
+      "peso": 0.7,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-1244.00 · Technology Design 2.75 · Systems Analysis 4.00"
+    },
+    {
+      "competencia": "ingles",
+      "rol": "analista_datos",
+      "peso": 0.3,
+      "fuente": "propuesto"
+    },
+    {
+      "competencia": "ingles",
+      "rol": "cientifico_datos",
+      "peso": 0.4,
+      "fuente": "propuesto"
+    },
+    {
+      "competencia": "ingles",
+      "rol": "consultor_ti",
+      "peso": 0.5,
+      "fuente": "propuesto"
+    },
+    {
+      "competencia": "ingles",
+      "rol": "desarrollador_software",
+      "peso": 0.4,
+      "fuente": "propuesto"
+    },
+    {
+      "competencia": "ingles",
+      "rol": "lider_proyectos_ti",
+      "peso": 0.4,
+      "fuente": "propuesto"
+    },
+    {
+      "competencia": "innovacion",
+      "rol": "consultor_ti",
+      "peso": 0.5,
+      "fuente": "propuesto"
+    },
+    {
+      "competencia": "innovacion",
+      "rol": "lider_proyectos_ti",
+      "peso": 0.5,
+      "fuente": "propuesto"
+    },
+    {
+      "competencia": "programacion",
+      "rol": "administrador_bd",
+      "peso": 0.7,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-1242.00 · Programming 3.38"
+    },
+    {
+      "competencia": "programacion",
+      "rol": "arquitecto_software",
+      "peso": 0.8,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-1299.08 · Programming 3.50 · 15-1252.00 · Programming 4.00"
+    },
+    {
+      "competencia": "programacion",
+      "rol": "cientifico_datos",
+      "peso": 0.8,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-2051.00 · Programming 3.75"
+    },
+    {
+      "competencia": "programacion",
+      "rol": "consultor_ti",
+      "peso": 0.7,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-1211.00 · Programming 3.25"
+    },
+    {
+      "competencia": "programacion",
+      "rol": "desarrollador_software",
+      "peso": 0.8,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-1252.00 · Programming 4.00"
+    },
+    {
+      "competencia": "programacion",
+      "rol": "ingeniero_infraestructura",
+      "peso": 0.7,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-1244.00 · Programming 3.50"
+    },
+    {
+      "competencia": "redes",
+      "rol": "administrador_bd",
+      "peso": 0.7,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-1242.00 · Telecommunications 3.54"
+    },
+    {
+      "competencia": "redes",
+      "rol": "arquitecto_software",
+      "peso": 0.7,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-1299.08 · Telecommunications 3.95 · 15-1252.00 · Telecommunications 2.62"
+    },
+    {
+      "competencia": "redes",
+      "rol": "auditor_si",
+      "peso": 0.7,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-1212.00 · Telecommunications 3.64"
+    },
+    {
+      "competencia": "redes",
+      "rol": "ingeniero_infraestructura",
+      "peso": 0.8,
+      "fuente": "validado",
+      "evidencia": "O*NET 31.0 · 15-1244.00 · Telecommunications 3.57 · ajustado en revisión (antes 0.7)"
+    },
+    {
+      "competencia": "redes",
+      "rol": "lider_proyectos_ti",
+      "peso": 0.6,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-1299.09 · Telecommunications 3.19"
+    },
+    {
+      "competencia": "so_hardware",
+      "rol": "ingeniero_infraestructura",
+      "peso": 0.6,
+      "fuente": "onet",
+      "evidencia": "O*NET 31.0 · 15-1244.00 · Equipment Selection 2.88 · Installation 2.62 · Troubleshooting 4.00"
+    }
+  ]
+}

@@ -1,0 +1,5927 @@
+[
+  {
+    "id": "est01",
+    "alias": "Estudiante 01",
+    "semestre": 1,
+    "cohorte": "2026-2",
+    "rolObjetivo": "consultor_ti",
+    "cursadas": [],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est02",
+    "alias": "Estudiante 02",
+    "semestre": 1,
+    "cohorte": "2026-2",
+    "rolObjetivo": "analista_datos",
+    "cursadas": [],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est03",
+    "alias": "Estudiante 03",
+    "semestre": 1,
+    "cohorte": "2026-2",
+    "rolObjetivo": "ingeniero_infraestructura",
+    "cursadas": [],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est04",
+    "alias": "Estudiante 04",
+    "semestre": 1,
+    "cohorte": "2026-2",
+    "rolObjetivo": "auditor_si",
+    "cursadas": [],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est05",
+    "alias": "Estudiante 05",
+    "semestre": 1,
+    "cohorte": "2026-2",
+    "rolObjetivo": "arquitecto_software",
+    "cursadas": [],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est06",
+    "alias": "Estudiante 06",
+    "semestre": 2,
+    "cohorte": "2026-1",
+    "rolObjetivo": "desarrollador_software",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 2.6,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 4.1,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3.3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 3.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 2.6,
+        "periodo": "2026-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est07",
+    "alias": "Estudiante 07",
+    "semestre": 2,
+    "cohorte": "2026-1",
+    "rolObjetivo": "analista_datos",
+    "cursadas": [
+      {
+        "oferta": "algoritmica",
+        "nota": 3.3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3.3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 3.9,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 3.1,
+        "periodo": "2026-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est08",
+    "alias": "Estudiante 08",
+    "semestre": 2,
+    "cohorte": "2026-1",
+    "rolObjetivo": "lider_proyectos_ti",
+    "cursadas": [
+      {
+        "oferta": "algoritmica",
+        "nota": 4.2,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 3.2,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 4,
+        "periodo": "2026-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est09",
+    "alias": "Estudiante 09",
+    "semestre": 2,
+    "cohorte": "2026-1",
+    "rolObjetivo": "cientifico_datos",
+    "cursadas": [
+      {
+        "oferta": "ingles_a1",
+        "nota": 5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 4.5,
+        "periodo": "2026-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est10",
+    "alias": "Estudiante 10",
+    "semestre": 2,
+    "cohorte": "2026-1",
+    "rolObjetivo": "consultor_ti",
+    "cursadas": [
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3.2,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 4.1,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 4.2,
+        "periodo": "2026-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est11",
+    "alias": "Estudiante 11",
+    "semestre": 3,
+    "cohorte": "2025-2",
+    "rolObjetivo": "consultor_ti",
+    "cursadas": [
+      {
+        "oferta": "intro_sistemas",
+        "nota": 5,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 5,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 3.4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 3.4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 4.6,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 3.8,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 4.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_python",
+        "nota": 4.6,
+        "periodo": "2025-2"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est12",
+    "alias": "Estudiante 12",
+    "semestre": 3,
+    "cohorte": "2025-2",
+    "rolObjetivo": "consultor_ti",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 4.2,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 3.6,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 4.4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 4.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 3.8,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 4.2,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 2.8,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 3.5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 4.4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 2.8,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 3.8,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_videojuegos",
+        "nota": 3.7,
+        "periodo": "2026-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est13",
+    "alias": "Estudiante 13",
+    "semestre": 3,
+    "cohorte": "2025-2",
+    "rolObjetivo": "desarrollador_software",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 2.7,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 3.2,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 2.5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 2.7,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 2.6,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 2.7,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 2.6,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_cloud",
+        "nota": 3.1,
+        "periodo": "2026-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est14",
+    "alias": "Estudiante 14",
+    "semestre": 3,
+    "cohorte": "2025-2",
+    "rolObjetivo": "analista_datos",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 3.2,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 4.5,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 3.9,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 3.7,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 4.5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 4.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_cloud",
+        "nota": 3.5,
+        "periodo": "2025-2"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est15",
+    "alias": "Estudiante 15",
+    "semestre": 3,
+    "cohorte": "2025-2",
+    "rolObjetivo": "administrador_bd",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 3.2,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 3.4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3.3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 3.2,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 3.4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 4.5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 3.7,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_desarrollo_web",
+        "nota": 3.7,
+        "periodo": "2026-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est16",
+    "alias": "Estudiante 16",
+    "semestre": 4,
+    "cohorte": "2025-1",
+    "rolObjetivo": "auditor_si",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 3.9,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 3.7,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 4.6,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 4.2,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 4.2,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 3.8,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 4.8,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 3.7,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 4.5,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 3.7,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 4.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 4.5,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "elec_machine_learning",
+        "nota": 4.5,
+        "periodo": "2026-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est17",
+    "alias": "Estudiante 17",
+    "semestre": 4,
+    "cohorte": "2025-1",
+    "rolObjetivo": "arquitecto_software",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 3.1,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 4.5,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3.4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 3.4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 3.9,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 3.6,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 3.6,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 3.5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_python",
+        "nota": 4.6,
+        "periodo": "2025-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est18",
+    "alias": "Estudiante 18",
+    "semestre": 4,
+    "cohorte": "2025-1",
+    "rolObjetivo": "lider_proyectos_ti",
+    "cursadas": [
+      {
+        "oferta": "algoritmica",
+        "nota": 3.6,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3.7,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 3.5,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 3.8,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 4.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 3.7,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 3.9,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 3.8,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 3.6,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 3.7,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ecuaciones_dif",
+        "nota": 3.9,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_desarrollo_web",
+        "nota": 4.5,
+        "periodo": "2026-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est19",
+    "alias": "Estudiante 19",
+    "semestre": 4,
+    "cohorte": "2025-1",
+    "rolObjetivo": "administrador_bd",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 3.7,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3.4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 3.3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 4.1,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 2.7,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 4.3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 3.6,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 3.8,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 4.3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "elec_desarrollo_web",
+        "nota": 3.6,
+        "periodo": "2025-2"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est20",
+    "alias": "Estudiante 20",
+    "semestre": 4,
+    "cohorte": "2025-1",
+    "rolObjetivo": "consultor_ti",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 3.3,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 3,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 3.7,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 2.7,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 3.4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 3.3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 3.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 2.9,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 4.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_python",
+        "nota": 3.9,
+        "periodo": "2026-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est21",
+    "alias": "Estudiante 21",
+    "semestre": 5,
+    "cohorte": "2024-2",
+    "rolObjetivo": "cientifico_datos",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 4.7,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 3.7,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3.6,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 4.1,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 3.5,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 4.2,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 4.2,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 4.2,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 3.6,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 3.3,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 4.5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 3.5,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 4.8,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "fis_campos",
+        "nota": 3.7,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 3.8,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_desarrollo_web",
+        "nota": 4.5,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "elec_big_data",
+        "nota": 3.7,
+        "periodo": "2026-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est22",
+    "alias": "Estudiante 22",
+    "semestre": 5,
+    "cohorte": "2024-2",
+    "rolObjetivo": "auditor_si",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 3.2,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 4.1,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 3.5,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 3.9,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 3.3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 4.3,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 4.5,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 3.9,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 3.7,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 3.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 4.2,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "estructuras_datos",
+        "nota": 2.9,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ing_economica",
+        "nota": 3.5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_big_data",
+        "nota": 4.3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_desarrollo_web",
+        "nota": 3.1,
+        "periodo": "2025-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est23",
+    "alias": "Estudiante 23",
+    "semestre": 5,
+    "cohorte": "2024-2",
+    "rolObjetivo": "lider_proyectos_ti",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 3.3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3.9,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 3.8,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 3.7,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 3.7,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 3.3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 3.9,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 3.1,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 3.6,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 3.4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 2.5,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 3,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "fis_campos",
+        "nota": 3.1,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ecuaciones_dif",
+        "nota": 3.2,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "estructuras_datos",
+        "nota": 3.6,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 3.2,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ingles_b1_2",
+        "nota": 2.9,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_cloud",
+        "nota": 3.6,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "elec_analisis_datos",
+        "nota": 4.1,
+        "periodo": "2025-2"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est24",
+    "alias": "Estudiante 24",
+    "semestre": 5,
+    "cohorte": "2024-2",
+    "rolObjetivo": "desarrollador_software",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 2.9,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3.2,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 4.5,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 3.2,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 4.4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 3.9,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 4,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 3.1,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 4.3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 3.6,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 4.3,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 2.9,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "fis_campos",
+        "nota": 4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "bd1",
+        "nota": 4.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_analisis_datos",
+        "nota": 3.8,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_videojuegos",
+        "nota": 4.1,
+        "periodo": "2026-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est25",
+    "alias": "Estudiante 25",
+    "semestre": 5,
+    "cohorte": "2024-2",
+    "rolObjetivo": "lider_proyectos_ti",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 2.8,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 2.4,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3.8,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 3.7,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 2.5,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 3.5,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 3.4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 3.6,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 3.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 3.7,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 2.9,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 2.5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 3.2,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "fis_campos",
+        "nota": 3.3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_cloud",
+        "nota": 3.9,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "elec_machine_learning",
+        "nota": 4,
+        "periodo": "2026-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est26",
+    "alias": "Estudiante 26",
+    "semestre": 6,
+    "cohorte": "2024-1",
+    "rolObjetivo": "desarrollador_software",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 2.6,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 3.1,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 3.1,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 3.5,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 2.8,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 2.4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 3.3,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 3.3,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 2.7,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 2.8,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 2.6,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 3.6,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 3.9,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 3.7,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "fis_campos",
+        "nota": 3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ecuaciones_dif",
+        "nota": 3.9,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "estructuras_datos",
+        "nota": 2.9,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 2.5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "fis_ondas",
+        "nota": 3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "inv_cuantitativa",
+        "nota": 4.3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "antropologia",
+        "nota": 2.5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_big_data",
+        "nota": 2.9,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "elec_desarrollo_web",
+        "nota": 3.1,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_python",
+        "nota": 3.2,
+        "periodo": "2025-2"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est27",
+    "alias": "Estudiante 27",
+    "semestre": 6,
+    "cohorte": "2024-1",
+    "rolObjetivo": "cientifico_datos",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 3,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 2.6,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 2.8,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 3.6,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 3.8,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 3.6,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 2.3,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 2.4,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 3.9,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 2.5,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 3.8,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 3.9,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 3.4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 3.9,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ingles_b1_2",
+        "nota": 2.7,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ing_economica",
+        "nota": 3.1,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "inv_cuantitativa",
+        "nota": 2.9,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_videojuegos",
+        "nota": 3.5,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "elec_big_data",
+        "nota": 2.9,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_desarrollo_web",
+        "nota": 3.2,
+        "periodo": "2025-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est28",
+    "alias": "Estudiante 28",
+    "semestre": 6,
+    "cohorte": "2024-1",
+    "rolObjetivo": "consultor_ti",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 3.6,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 3.8,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 4.2,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 4.8,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 4.1,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 4.7,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 4.3,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 3.8,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 3.7,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 3.9,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "estructuras_datos",
+        "nota": 4.4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 3.3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "calc_varias",
+        "nota": 3.8,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "bd1",
+        "nota": 4.2,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ing_economica",
+        "nota": 5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "bd2",
+        "nota": 3.3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "inv_cualitativa",
+        "nota": 4.5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_big_data",
+        "nota": 4.9,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_videojuegos",
+        "nota": 4,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "elec_analisis_datos",
+        "nota": 4.3,
+        "periodo": "2025-2"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est29",
+    "alias": "Estudiante 29",
+    "semestre": 6,
+    "cohorte": "2024-1",
+    "rolObjetivo": "cientifico_datos",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 3.2,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 3.2,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 4,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 4.1,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 3.3,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 3.2,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 3.8,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 3,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 3.2,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 3.7,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 4.1,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 4.1,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 3.1,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 3.5,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "fis_campos",
+        "nota": 3.9,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ecuaciones_dif",
+        "nota": 4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "estructuras_datos",
+        "nota": 3.9,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 2.9,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "fis_ondas",
+        "nota": 3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "bd1",
+        "nota": 3.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ing_economica",
+        "nota": 4.1,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "inv_cuantitativa",
+        "nota": 3.1,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "arq_sistemas",
+        "nota": 2.9,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_fundamentos_python",
+        "nota": 3.3,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "elec_machine_learning",
+        "nota": 4.3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "elec_analisis_datos",
+        "nota": 3.9,
+        "periodo": "2024-2"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est30",
+    "alias": "Estudiante 30",
+    "semestre": 6,
+    "cohorte": "2024-1",
+    "rolObjetivo": "consultor_ti",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 3.5,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 4.4,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 4.2,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 3.8,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 4.5,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 4.5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 3.7,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 4.6,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 3.7,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 4.2,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 4.3,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 4.2,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 4.6,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 4.3,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 3.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "fis_campos",
+        "nota": 3.7,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ecuaciones_dif",
+        "nota": 3.9,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "estructuras_datos",
+        "nota": 4.7,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ingles_b1_2",
+        "nota": 4.2,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "calc_varias",
+        "nota": 4.2,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "bd1",
+        "nota": 4.6,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ing_economica",
+        "nota": 4.2,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "elec_cloud",
+        "nota": 3.9,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "elec_fundamentos_python",
+        "nota": 4.4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "elec_videojuegos",
+        "nota": 3.8,
+        "periodo": "2026-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est31",
+    "alias": "Estudiante 31",
+    "semestre": 7,
+    "cohorte": "2023-2",
+    "rolObjetivo": "desarrollador_software",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 2.9,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 4.1,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3.6,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 4.1,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 3,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 3.4,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 3.4,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 3.4,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 3.2,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 3.4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 2.8,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 2.7,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 3.1,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 2.8,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 3.4,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ecuaciones_dif",
+        "nota": 3.7,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 3.3,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ingles_b1_2",
+        "nota": 4.2,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "fis_ondas",
+        "nota": 3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "calc_varias",
+        "nota": 3.8,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "bd1",
+        "nota": 3.7,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "antropologia",
+        "nota": 4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "est_descriptiva",
+        "nota": 4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "bd2",
+        "nota": 3.4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "inv_cualitativa",
+        "nota": 3.4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "gerencia_ti",
+        "nota": 3.1,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_fundamentos_python",
+        "nota": 3.2,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "elec_desarrollo_web",
+        "nota": 4.1,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "elec_cloud",
+        "nota": 3.4,
+        "periodo": "2026-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est32",
+    "alias": "Estudiante 32",
+    "semestre": 7,
+    "cohorte": "2023-2",
+    "rolObjetivo": "lider_proyectos_ti",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 4.4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 3.2,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3.9,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 4.7,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 4.4,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 3.8,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 3.3,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 4.2,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 3.5,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 3.2,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 3.5,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 3,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 3.7,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 3.7,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 3.4,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ecuaciones_dif",
+        "nota": 4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 4.5,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ingles_b1_2",
+        "nota": 3.3,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "calc_varias",
+        "nota": 4.5,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "bd1",
+        "nota": 3.1,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "antropologia",
+        "nota": 3.5,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "bd2",
+        "nota": 3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "arq_sistemas",
+        "nota": 3.9,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "inv_cualitativa",
+        "nota": 3.7,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ing_software",
+        "nota": 4.2,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "etica_axiologia",
+        "nota": 3.3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_big_data",
+        "nota": 2.9,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "elec_videojuegos",
+        "nota": 4,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "elec_python",
+        "nota": 4.4,
+        "periodo": "2023-2"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est33",
+    "alias": "Estudiante 33",
+    "semestre": 7,
+    "cohorte": "2023-2",
+    "rolObjetivo": "consultor_ti",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 3.3,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 3.6,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 4.5,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 4.2,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 4,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 2.7,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 2.7,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 3.3,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 4.2,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 4.4,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 3.5,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 3.1,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 2.7,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 3.4,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "estructuras_datos",
+        "nota": 4.4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 3.3,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ingles_b1_2",
+        "nota": 3.5,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "fis_ondas",
+        "nota": 3.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "calc_varias",
+        "nota": 2.8,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "bd1",
+        "nota": 2.9,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ing_economica",
+        "nota": 4.4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "inv_cuantitativa",
+        "nota": 3.6,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "mat_discretas",
+        "nota": 4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "bd2",
+        "nota": 3.2,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "arq_sistemas",
+        "nota": 4.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "auditoria_si",
+        "nota": 4.3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_big_data",
+        "nota": 3.7,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "elec_videojuegos",
+        "nota": 3.4,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "elec_analisis_datos",
+        "nota": 4.4,
+        "periodo": "2025-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est34",
+    "alias": "Estudiante 34",
+    "semestre": 7,
+    "cohorte": "2023-2",
+    "rolObjetivo": "analista_datos",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 3.3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 2.9,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 2.9,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 3.2,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 3,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 2.5,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 2.5,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 3.8,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 2.7,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 2.9,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 3,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 2.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 2.4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 3.3,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 3.6,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 3.1,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "fis_campos",
+        "nota": 3,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ecuaciones_dif",
+        "nota": 3.3,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "estructuras_datos",
+        "nota": 2.5,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 3,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ingles_b1_2",
+        "nota": 3.5,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "inv_cuantitativa",
+        "nota": 3.1,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "mat_discretas",
+        "nota": 3.3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "auditoria_si",
+        "nota": 2.6,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "elec_analisis_datos",
+        "nota": 2.6,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "elec_machine_learning",
+        "nota": 4.1,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "elec_big_data",
+        "nota": 3.3,
+        "periodo": "2026-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est35",
+    "alias": "Estudiante 35",
+    "semestre": 7,
+    "cohorte": "2023-2",
+    "rolObjetivo": "auditor_si",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 4.9,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 5,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 4.3,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 5,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 4.5,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 4.4,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 4.5,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 4.9,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 4.5,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 5,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 4.3,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 4.7,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 4.5,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 4.8,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 4.8,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 5,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "fis_campos",
+        "nota": 3.9,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ecuaciones_dif",
+        "nota": 4.9,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 4.4,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ingles_b1_2",
+        "nota": 4.1,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "calc_varias",
+        "nota": 4.9,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ing_economica",
+        "nota": 4.8,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "inv_cuantitativa",
+        "nota": 5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "antropologia",
+        "nota": 5,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "est_descriptiva",
+        "nota": 5,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "mat_discretas",
+        "nota": 5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "inv_cualitativa",
+        "nota": 5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "est_inferencial",
+        "nota": 3.9,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_analisis_datos",
+        "nota": 3.9,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_python",
+        "nota": 5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_machine_learning",
+        "nota": 4.5,
+        "periodo": "2026-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est36",
+    "alias": "Estudiante 36",
+    "semestre": 8,
+    "cohorte": "2023-1",
+    "rolObjetivo": "lider_proyectos_ti",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 2.9,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 3.5,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3.5,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 3.2,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 3.2,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 3.1,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 2.6,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 3.2,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 2.5,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 3.2,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 3,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 2.2,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 2.9,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 3.5,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 2.6,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "fis_campos",
+        "nota": 3.4,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ecuaciones_dif",
+        "nota": 2.5,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "estructuras_datos",
+        "nota": 2.5,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 3,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ingles_b1_2",
+        "nota": 3.6,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "fis_ondas",
+        "nota": 3.2,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "calc_varias",
+        "nota": 2.2,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "bd1",
+        "nota": 2.5,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "inv_cuantitativa",
+        "nota": 3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "mat_discretas",
+        "nota": 3.2,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "arq_sistemas",
+        "nota": 3.3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "auditoria_si",
+        "nota": 3.2,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "inv_cualitativa",
+        "nota": 3.5,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "est_inferencial",
+        "nota": 3.8,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_cloud",
+        "nota": 2.6,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_python",
+        "nota": 2.5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_analisis_datos",
+        "nota": 3.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_videojuegos",
+        "nota": 2.5,
+        "periodo": "2024-2"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est37",
+    "alias": "Estudiante 37",
+    "semestre": 8,
+    "cohorte": "2023-1",
+    "rolObjetivo": "lider_proyectos_ti",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 3.8,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 3.5,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3.7,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 4.5,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 3.9,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 3.5,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 3.2,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 4.1,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 3.6,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 4.3,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 3.5,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 3.5,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 4.1,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 3.4,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 3.8,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "fis_campos",
+        "nota": 3.6,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ecuaciones_dif",
+        "nota": 3.8,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "estructuras_datos",
+        "nota": 3.2,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 3.2,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ingles_b1_2",
+        "nota": 3.4,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "fis_ondas",
+        "nota": 2.7,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "calc_varias",
+        "nota": 3.8,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "bd1",
+        "nota": 3.8,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "inv_cuantitativa",
+        "nota": 2.9,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "antropologia",
+        "nota": 2.9,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "bd2",
+        "nota": 3.8,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "arq_sistemas",
+        "nota": 3.2,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "inv_cualitativa",
+        "nota": 2.9,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "est_inferencial",
+        "nota": 2.9,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ing_software",
+        "nota": 4.3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "gerencia_ti",
+        "nota": 3.7,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "etica_axiologia",
+        "nota": 3.2,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_fundamentos_python",
+        "nota": 3.5,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "elec_python",
+        "nota": 2.7,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "elec_big_data",
+        "nota": 3.5,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "elec_desarrollo_web",
+        "nota": 3.8,
+        "periodo": "2025-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est38",
+    "alias": "Estudiante 38",
+    "semestre": 8,
+    "cohorte": "2023-1",
+    "rolObjetivo": "consultor_ti",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 2.9,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 3.6,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3.6,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 3.3,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 4.1,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 3.2,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 3.2,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 3,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 3.7,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 3.6,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 3.3,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 3.6,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 3.4,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 4,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 3.5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 3.6,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "fis_campos",
+        "nota": 3.6,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ecuaciones_dif",
+        "nota": 3.7,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 4.2,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ingles_b1_2",
+        "nota": 4.1,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "calc_varias",
+        "nota": 3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "bd1",
+        "nota": 3.3,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "inv_cuantitativa",
+        "nota": 4.2,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "antropologia",
+        "nota": 3.1,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "mat_discretas",
+        "nota": 4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "arq_sistemas",
+        "nota": 3.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "auditoria_si",
+        "nota": 4.3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "inv_cualitativa",
+        "nota": 4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "gerencia_ti",
+        "nota": 3.8,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_python",
+        "nota": 3.5,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "elec_big_data",
+        "nota": 3.3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "elec_machine_learning",
+        "nota": 3.2,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "elec_videojuegos",
+        "nota": 3.5,
+        "periodo": "2023-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est39",
+    "alias": "Estudiante 39",
+    "semestre": 8,
+    "cohorte": "2023-1",
+    "rolObjetivo": "analista_datos",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 2.8,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 2.2,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3.8,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 3.4,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 3.5,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 2.9,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 3.5,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 3.5,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 2.7,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 2.6,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 2.6,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 3.6,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 3.8,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 3.1,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 3.5,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 3.5,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "fis_campos",
+        "nota": 2.8,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ecuaciones_dif",
+        "nota": 3.3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "estructuras_datos",
+        "nota": 2.3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 3.5,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ingles_b1_2",
+        "nota": 3.7,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "fis_ondas",
+        "nota": 3.4,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "bd1",
+        "nota": 3.4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "antropologia",
+        "nota": 3,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "est_descriptiva",
+        "nota": 3.3,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "mat_discretas",
+        "nota": 3.3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "bd2",
+        "nota": 3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "arq_sistemas",
+        "nota": 3.1,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "auditoria_si",
+        "nota": 2.5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "inv_cualitativa",
+        "nota": 3.1,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "est_inferencial",
+        "nota": 2.9,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ing_software",
+        "nota": 3.5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "poo",
+        "nota": 3.6,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "etica_axiologia",
+        "nota": 2.8,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "elec_machine_learning",
+        "nota": 3.3,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "elec_cloud",
+        "nota": 2.4,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "elec_big_data",
+        "nota": 3.3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "elec_desarrollo_web",
+        "nota": 2.6,
+        "periodo": "2023-2"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est40",
+    "alias": "Estudiante 40",
+    "semestre": 8,
+    "cohorte": "2023-1",
+    "rolObjetivo": "desarrollador_software",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 4.4,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 3.6,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3.9,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 3.5,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 3.3,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 4.3,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 4.3,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 4,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 3.3,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 4.5,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 3.6,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 4,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 3.8,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 3.7,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 3,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 3.3,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "estructuras_datos",
+        "nota": 3.2,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 3.5,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ingles_b1_2",
+        "nota": 4.3,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "fis_ondas",
+        "nota": 4.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "calc_varias",
+        "nota": 3.7,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "bd1",
+        "nota": 4.2,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "inv_cuantitativa",
+        "nota": 4.4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "antropologia",
+        "nota": 4.1,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "est_descriptiva",
+        "nota": 4.3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "mat_discretas",
+        "nota": 3.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "arq_sistemas",
+        "nota": 4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "auditoria_si",
+        "nota": 4.4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "est_inferencial",
+        "nota": 4.3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ing_software",
+        "nota": 3.8,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "gerencia_ti",
+        "nota": 2.9,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_machine_learning",
+        "nota": 4.7,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "elec_big_data",
+        "nota": 4.1,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "elec_fundamentos_python",
+        "nota": 3.3,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "elec_python",
+        "nota": 4.1,
+        "periodo": "2025-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est41",
+    "alias": "Estudiante 41",
+    "semestre": 9,
+    "cohorte": "2022-2",
+    "rolObjetivo": "arquitecto_software",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 3.4,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 3.5,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3.5,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 2.7,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 3.9,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 3.6,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 2.7,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 4.1,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 3.5,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 3.4,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 2.8,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 3.5,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 4.5,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 3.1,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 3.9,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "fis_campos",
+        "nota": 2.7,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ecuaciones_dif",
+        "nota": 2.8,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "estructuras_datos",
+        "nota": 3.8,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 4.1,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ingles_b1_2",
+        "nota": 2.9,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "fis_ondas",
+        "nota": 3.3,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "calc_varias",
+        "nota": 3.5,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "bd1",
+        "nota": 3,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "inv_cuantitativa",
+        "nota": 4.1,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "antropologia",
+        "nota": 3.6,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "est_descriptiva",
+        "nota": 4.5,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "mat_discretas",
+        "nota": 3.2,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "bd2",
+        "nota": 4.3,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "arq_sistemas",
+        "nota": 3.6,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "auditoria_si",
+        "nota": 3.4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "inv_cualitativa",
+        "nota": 3.8,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "est_inferencial",
+        "nota": 3.6,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "poo",
+        "nota": 3.5,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "gerencia_ti",
+        "nota": 4.2,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "vv_software",
+        "nota": 3.5,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ia",
+        "nota": 4.2,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "desarrollo_humano",
+        "nota": 2.8,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "trabajo_grado_1",
+        "nota": 3.1,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_analisis_datos",
+        "nota": 4.5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_fundamentos_python",
+        "nota": 4.2,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "elec_python",
+        "nota": 4.5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_cloud",
+        "nota": 4.1,
+        "periodo": "2025-2"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est42",
+    "alias": "Estudiante 42",
+    "semestre": 9,
+    "cohorte": "2022-2",
+    "rolObjetivo": "consultor_ti",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 3.3,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 3.3,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3.6,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 3.6,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 4.1,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 3,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 3.4,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 3.5,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 2.8,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 3,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 3.5,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 3.9,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 3,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 3.3,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 2.8,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 3,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "fis_campos",
+        "nota": 2.8,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ecuaciones_dif",
+        "nota": 3.7,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "estructuras_datos",
+        "nota": 3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 3,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "ingles_b1_2",
+        "nota": 4.2,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "fis_ondas",
+        "nota": 3.1,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "calc_varias",
+        "nota": 4.2,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "bd1",
+        "nota": 3.1,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ing_economica",
+        "nota": 3.7,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "inv_cuantitativa",
+        "nota": 4,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "antropologia",
+        "nota": 3.3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "est_descriptiva",
+        "nota": 4.4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "mat_discretas",
+        "nota": 3.9,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "bd2",
+        "nota": 3.2,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "arq_sistemas",
+        "nota": 4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "auditoria_si",
+        "nota": 3.3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "inv_cualitativa",
+        "nota": 4.1,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "est_inferencial",
+        "nota": 3.3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ing_software",
+        "nota": 4.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "poo",
+        "nota": 4.4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "gerencia_ti",
+        "nota": 4.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "etica_axiologia",
+        "nota": 3.1,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "vv_software",
+        "nota": 4.1,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "desarrollo_humano",
+        "nota": 2.9,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_cloud",
+        "nota": 3.6,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_python",
+        "nota": 3.7,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "elec_fundamentos_python",
+        "nota": 4.3,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "elec_machine_learning",
+        "nota": 4.2,
+        "periodo": "2025-2"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est43",
+    "alias": "Estudiante 43",
+    "semestre": 9,
+    "cohorte": "2022-2",
+    "rolObjetivo": "analista_datos",
+    "cursadas": [
+      {
+        "oferta": "algoritmica",
+        "nota": 3.6,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 4.2,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 5,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 3.9,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 4.1,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 3.6,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 3.9,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 3.8,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 4.1,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 4,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 4.6,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 3.6,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 3.9,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 3.7,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "fis_campos",
+        "nota": 3.9,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ecuaciones_dif",
+        "nota": 3.4,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "estructuras_datos",
+        "nota": 3.9,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 4.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ingles_b1_2",
+        "nota": 4.5,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "fis_ondas",
+        "nota": 4.8,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "calc_varias",
+        "nota": 3.8,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "bd1",
+        "nota": 4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ing_economica",
+        "nota": 3.6,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "inv_cuantitativa",
+        "nota": 3.9,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "antropologia",
+        "nota": 3.4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "bd2",
+        "nota": 4.9,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "arq_sistemas",
+        "nota": 4.6,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "auditoria_si",
+        "nota": 4.8,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "inv_cualitativa",
+        "nota": 3.7,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "est_inferencial",
+        "nota": 4.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "poo",
+        "nota": 4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "gerencia_ti",
+        "nota": 4.7,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "etica_axiologia",
+        "nota": 4.4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "elec_python",
+        "nota": 5,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "elec_videojuegos",
+        "nota": 4.6,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "elec_cloud",
+        "nota": 4,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "elec_analisis_datos",
+        "nota": 4.6,
+        "periodo": "2023-2"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est44",
+    "alias": "Estudiante 44",
+    "semestre": 9,
+    "cohorte": "2022-2",
+    "rolObjetivo": "cientifico_datos",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 2.9,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3.8,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 4,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 3.3,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 3.2,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 3.4,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 3.7,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 3.3,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 3.5,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 3.3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 3,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 4.2,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 4,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 3.4,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "fis_campos",
+        "nota": 3.7,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ecuaciones_dif",
+        "nota": 3.5,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 3,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ingles_b1_2",
+        "nota": 3.7,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "fis_ondas",
+        "nota": 3.6,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "calc_varias",
+        "nota": 2.9,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "bd1",
+        "nota": 2.9,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ing_economica",
+        "nota": 3.6,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "inv_cuantitativa",
+        "nota": 4.1,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "antropologia",
+        "nota": 4,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "mat_discretas",
+        "nota": 3.4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "auditoria_si",
+        "nota": 3.6,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "inv_cualitativa",
+        "nota": 3.4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "est_inferencial",
+        "nota": 3.4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ing_software",
+        "nota": 2.6,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "poo",
+        "nota": 3.8,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "etica_axiologia",
+        "nota": 3.2,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "vv_software",
+        "nota": 3.9,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ia",
+        "nota": 2.9,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "informatica_juridica",
+        "nota": 3.2,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "desarrollo_humano",
+        "nota": 3.7,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "practica_1",
+        "nota": 2.7,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_cloud",
+        "nota": 3.4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "elec_videojuegos",
+        "nota": 3,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "elec_desarrollo_web",
+        "nota": 3.8,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "elec_analisis_datos",
+        "nota": 3.4,
+        "periodo": "2023-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est45",
+    "alias": "Estudiante 45",
+    "semestre": 9,
+    "cohorte": "2022-2",
+    "rolObjetivo": "lider_proyectos_ti",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 4.8,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 3.8,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3.7,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 5,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 4.1,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 4.1,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 4.1,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 3.9,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 4.3,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 4.1,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 3.3,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 4.5,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 3.9,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 4.2,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 4.4,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "fis_campos",
+        "nota": 4.4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ecuaciones_dif",
+        "nota": 3.3,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "estructuras_datos",
+        "nota": 4.5,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 4.7,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ingles_b1_2",
+        "nota": 3.6,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "calc_varias",
+        "nota": 4.1,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "bd1",
+        "nota": 4.2,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ing_economica",
+        "nota": 4.1,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "inv_cuantitativa",
+        "nota": 4.1,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "est_descriptiva",
+        "nota": 4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "mat_discretas",
+        "nota": 4.7,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "bd2",
+        "nota": 3.3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "arq_sistemas",
+        "nota": 3.8,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "inv_cualitativa",
+        "nota": 3.4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "est_inferencial",
+        "nota": 4.3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "poo",
+        "nota": 4.7,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "etica_axiologia",
+        "nota": 5,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ia",
+        "nota": 4.5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "informatica_juridica",
+        "nota": 4.5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "trabajo_grado_1",
+        "nota": 3.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_cloud",
+        "nota": 3.9,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "elec_machine_learning",
+        "nota": 3.7,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_videojuegos",
+        "nota": 4,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "elec_analisis_datos",
+        "nota": 4.9,
+        "periodo": "2025-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est46",
+    "alias": "Estudiante 46",
+    "semestre": 10,
+    "cohorte": "2022-1",
+    "rolObjetivo": "administrador_bd",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 4.7,
+        "periodo": "2022-1"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 3.9,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3.4,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 3.8,
+        "periodo": "2022-1"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 4.2,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 3.6,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 3.5,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 3.7,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 4.6,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 4.3,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 3.5,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 4.7,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 4.6,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 3.8,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 3.6,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 4.5,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "ecuaciones_dif",
+        "nota": 4.1,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "estructuras_datos",
+        "nota": 4.9,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 4.2,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ingles_b1_2",
+        "nota": 3.5,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "fis_ondas",
+        "nota": 4.8,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "calc_varias",
+        "nota": 4.5,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "bd1",
+        "nota": 3.7,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "ing_economica",
+        "nota": 4.5,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "inv_cuantitativa",
+        "nota": 4.5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "antropologia",
+        "nota": 3.5,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "est_descriptiva",
+        "nota": 4.5,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "mat_discretas",
+        "nota": 5,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "bd2",
+        "nota": 4.2,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "arq_sistemas",
+        "nota": 4.7,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "auditoria_si",
+        "nota": 4.8,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "inv_cualitativa",
+        "nota": 3.2,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "est_inferencial",
+        "nota": 3.7,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ing_software",
+        "nota": 4.3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "poo",
+        "nota": 3.6,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "etica_axiologia",
+        "nota": 3.9,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "vv_software",
+        "nota": 4.6,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ia",
+        "nota": 4.2,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "desarrollo_humano",
+        "nota": 4.2,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "analitica_datos",
+        "nota": 4.6,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "trabajo_grado_1",
+        "nota": 3.6,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_machine_learning",
+        "nota": 4.3,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "elec_videojuegos",
+        "nota": 3.5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_cloud",
+        "nota": 5,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "elec_python",
+        "nota": 3.9,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "elec_big_data",
+        "nota": 4.3,
+        "periodo": "2025-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est47",
+    "alias": "Estudiante 47",
+    "semestre": 10,
+    "cohorte": "2022-1",
+    "rolObjetivo": "cientifico_datos",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 5,
+        "periodo": "2022-1"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 5,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 4.8,
+        "periodo": "2022-1"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 4.5,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 5,
+        "periodo": "2022-1"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 4.1,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 5,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 3.9,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 3.8,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 4.3,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 4.4,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 5,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 4.6,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 4,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 3.7,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 4,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "fis_campos",
+        "nota": 4,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "ecuaciones_dif",
+        "nota": 5,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "estructuras_datos",
+        "nota": 4.9,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 3.8,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ingles_b1_2",
+        "nota": 4.9,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "fis_ondas",
+        "nota": 5,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "calc_varias",
+        "nota": 5,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "bd1",
+        "nota": 5,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ing_economica",
+        "nota": 3.8,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "inv_cuantitativa",
+        "nota": 4.8,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "antropologia",
+        "nota": 4.4,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "est_descriptiva",
+        "nota": 4.7,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "mat_discretas",
+        "nota": 5,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "bd2",
+        "nota": 4.6,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "arq_sistemas",
+        "nota": 4.9,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "auditoria_si",
+        "nota": 4.9,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "inv_cualitativa",
+        "nota": 4,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "est_inferencial",
+        "nota": 4.1,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "gerencia_ti",
+        "nota": 3.7,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "etica_axiologia",
+        "nota": 4.2,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "vv_software",
+        "nota": 3.9,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "ia",
+        "nota": 4.3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "informatica_juridica",
+        "nota": 4.4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "desarrollo_humano",
+        "nota": 4.7,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "trabajo_grado_1",
+        "nota": 5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "practica_1",
+        "nota": 4.5,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "practica_2",
+        "nota": 3.7,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_videojuegos",
+        "nota": 4.5,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "elec_big_data",
+        "nota": 3.9,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "elec_fundamentos_python",
+        "nota": 4.5,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "elec_python",
+        "nota": 4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_analisis_datos",
+        "nota": 4.5,
+        "periodo": "2024-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est48",
+    "alias": "Estudiante 48",
+    "semestre": 10,
+    "cohorte": "2022-1",
+    "rolObjetivo": "auditor_si",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 3.3,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 4.2,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3.6,
+        "periodo": "2022-1"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 3.9,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 4.7,
+        "periodo": "2022-1"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 3,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 3.6,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 3.1,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 3.4,
+        "periodo": "2022-1"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 3.3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 3.6,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 3,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 3.6,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 4.1,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 4,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "fis_campos",
+        "nota": 3.4,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "ecuaciones_dif",
+        "nota": 3.7,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "estructuras_datos",
+        "nota": 4.2,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 4.6,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ingles_b1_2",
+        "nota": 3.5,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "fis_ondas",
+        "nota": 3.7,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "calc_varias",
+        "nota": 3.1,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "bd1",
+        "nota": 3.5,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ing_economica",
+        "nota": 4.4,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "inv_cuantitativa",
+        "nota": 3.3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "est_descriptiva",
+        "nota": 3.8,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "bd2",
+        "nota": 3.7,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "arq_sistemas",
+        "nota": 3.6,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "inv_cualitativa",
+        "nota": 3.6,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "est_inferencial",
+        "nota": 2.9,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ing_software",
+        "nota": 4,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "poo",
+        "nota": 3.6,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "gerencia_ti",
+        "nota": 3.6,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "etica_axiologia",
+        "nota": 3.2,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "vv_software",
+        "nota": 3.7,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ia",
+        "nota": 3.4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "desarrollo_humano",
+        "nota": 3.5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "analitica_datos",
+        "nota": 4.2,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "practica_1",
+        "nota": 3.6,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_machine_learning",
+        "nota": 4.2,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "elec_python",
+        "nota": 4.4,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "elec_big_data",
+        "nota": 3.4,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "elec_cloud",
+        "nota": 3.8,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_videojuegos",
+        "nota": 4,
+        "periodo": "2024-1"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est49",
+    "alias": "Estudiante 49",
+    "semestre": 10,
+    "cohorte": "2022-1",
+    "rolObjetivo": "analista_datos",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 3.3,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 4.2,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 3.3,
+        "periodo": "2022-1"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 4.6,
+        "periodo": "2022-1"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 3.5,
+        "periodo": "2022-1"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 3,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 4.1,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 4.2,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 3.4,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 4.1,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 3.4,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 2.7,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 2.7,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 3.1,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 3.5,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "fis_campos",
+        "nota": 4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ecuaciones_dif",
+        "nota": 3.9,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "estructuras_datos",
+        "nota": 4.2,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 3.3,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ingles_b1_2",
+        "nota": 3.8,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "fis_ondas",
+        "nota": 3.4,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "calc_varias",
+        "nota": 3.2,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "bd1",
+        "nota": 4.4,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "ing_economica",
+        "nota": 4,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "inv_cuantitativa",
+        "nota": 4.5,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "antropologia",
+        "nota": 2.7,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "mat_discretas",
+        "nota": 3.5,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "bd2",
+        "nota": 3.3,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "arq_sistemas",
+        "nota": 3.4,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "auditoria_si",
+        "nota": 3.5,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "inv_cualitativa",
+        "nota": 2.9,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ing_software",
+        "nota": 3.2,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "poo",
+        "nota": 2.7,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "gerencia_ti",
+        "nota": 4.3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "etica_axiologia",
+        "nota": 3.5,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "vv_software",
+        "nota": 3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "ia",
+        "nota": 3.1,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "informatica_juridica",
+        "nota": 2.7,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "desarrollo_humano",
+        "nota": 3.6,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "analitica_datos",
+        "nota": 3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "trabajo_grado_1",
+        "nota": 4.1,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "practica_2",
+        "nota": 3.4,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_big_data",
+        "nota": 4.4,
+        "periodo": "2022-1"
+      },
+      {
+        "oferta": "elec_python",
+        "nota": 4.2,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "elec_desarrollo_web",
+        "nota": 3.2,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "elec_machine_learning",
+        "nota": 4.4,
+        "periodo": "2022-1"
+      },
+      {
+        "oferta": "elec_fundamentos_python",
+        "nota": 2.9,
+        "periodo": "2022-2"
+      }
+    ],
+    "fuente": "simulado"
+  },
+  {
+    "id": "est50",
+    "alias": "Estudiante 50",
+    "semestre": 10,
+    "cohorte": "2022-1",
+    "rolObjetivo": "consultor_ti",
+    "cursadas": [
+      {
+        "oferta": "alg_trig",
+        "nota": 4.4,
+        "periodo": "2022-1"
+      },
+      {
+        "oferta": "algoritmica",
+        "nota": 3.8,
+        "periodo": "2022-1"
+      },
+      {
+        "oferta": "intro_sistemas",
+        "nota": 4.5,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "ingles_a1",
+        "nota": 3.6,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "innovacion",
+        "nota": 3.9,
+        "periodo": "2022-1"
+      },
+      {
+        "oferta": "alg_lineal",
+        "nota": 3,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "calc_dif",
+        "nota": 4.2,
+        "periodo": "2022-1"
+      },
+      {
+        "oferta": "inv_objetos",
+        "nota": 4.3,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "sist_operativos",
+        "nota": 3.1,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "ingles_a2",
+        "nota": 4.4,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "contexto_amigoniano",
+        "nota": 4.3,
+        "periodo": "2022-2"
+      },
+      {
+        "oferta": "fis_mecanica",
+        "nota": 4.3,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "calc_int",
+        "nota": 4.1,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "lenguajes_prog",
+        "nota": 4.1,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "electronica_digital",
+        "nota": 3.2,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "ingles_b1_1",
+        "nota": 4.1,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "fis_campos",
+        "nota": 3.2,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "ecuaciones_dif",
+        "nota": 3.1,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "estructuras_datos",
+        "nota": 4.1,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "redes_telecom",
+        "nota": 3.2,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "ingles_b1_2",
+        "nota": 4.5,
+        "periodo": "2023-2"
+      },
+      {
+        "oferta": "fis_ondas",
+        "nota": 4.5,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "calc_varias",
+        "nota": 4.4,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "bd1",
+        "nota": 3.7,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "ing_economica",
+        "nota": 3.8,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "antropologia",
+        "nota": 3.2,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "est_descriptiva",
+        "nota": 4.8,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "mat_discretas",
+        "nota": 4.8,
+        "periodo": "2024-2"
+      },
+      {
+        "oferta": "bd2",
+        "nota": 3.1,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "arq_sistemas",
+        "nota": 3.4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "auditoria_si",
+        "nota": 4.5,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "inv_cualitativa",
+        "nota": 4.5,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "ing_software",
+        "nota": 3.4,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "poo",
+        "nota": 4.3,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "gerencia_ti",
+        "nota": 3.6,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "etica_axiologia",
+        "nota": 3.4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "vv_software",
+        "nota": 3.3,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "desarrollo_humano",
+        "nota": 3.4,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "trabajo_grado_1",
+        "nota": 4.1,
+        "periodo": "2025-2"
+      },
+      {
+        "oferta": "practica_1",
+        "nota": 4.3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_analisis_datos",
+        "nota": 3.6,
+        "periodo": "2024-1"
+      },
+      {
+        "oferta": "elec_machine_learning",
+        "nota": 4.8,
+        "periodo": "2025-1"
+      },
+      {
+        "oferta": "elec_python",
+        "nota": 4.3,
+        "periodo": "2023-1"
+      },
+      {
+        "oferta": "elec_desarrollo_web",
+        "nota": 4.3,
+        "periodo": "2026-1"
+      },
+      {
+        "oferta": "elec_cloud",
+        "nota": 3.6,
+        "periodo": "2023-2"
+      }
+    ],
+    "fuente": "simulado"
+  }
+]

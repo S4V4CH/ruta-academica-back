@@ -1,0 +1,12 @@
+{
+  "name": "ruta-academica-back",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node servidor.mjs",
+    "simular": "node herramientas/simular.mjs",
+    "onet": "node herramientas/onet.mjs"
+  }
+}

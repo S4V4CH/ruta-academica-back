@@ -1,0 +1,100 @@
+{
+  "programa": {
+    "nombre": "Ingeniería de Sistemas",
+    "modalidad": "Presencial",
+    "sede": "Medellín",
+    "snies": "11846",
+    "semestres": 10,
+    "creditos": 150,
+    "acreditacion": "Alta calidad",
+    "fuente": "Plegable de pregrado, información actualizada a enero de 2025"
+  },
+  "ranuras_electivas": [
+    {
+      "id": "electiva_1",
+      "nombre": "Electiva I",
+      "grupo": "electiva",
+      "semestre": 5,
+      "creditos": 2
+    },
+    {
+      "id": "electiva_2",
+      "nombre": "Electiva II",
+      "grupo": "electiva",
+      "semestre": 6,
+      "creditos": 2
+    },
+    {
+      "id": "electiva_3",
+      "nombre": "Electiva III",
+      "grupo": "electiva",
+      "semestre": 7,
+      "creditos": 2
+    },
+    {
+      "id": "electiva_disc_1",
+      "nombre": "Electiva disciplinar I",
+      "grupo": "electiva_disciplinar",
+      "semestre": 8,
+      "creditos": 2
+    },
+    {
+      "id": "electiva_disc_2",
+      "nombre": "Electiva disciplinar II",
+      "grupo": "electiva_disciplinar",
+      "semestre": 9,
+      "creditos": 2
+    },
+    {
+      "id": "electiva_disc_3",
+      "nombre": "Electiva disciplinar III",
+      "grupo": "electiva_disciplinar",
+      "semestre": 10,
+      "creditos": 2
+    }
+  ],
+  "roles_perfil_ocupacional": [
+    {
+      "id": "desarrollador_software",
+      "nombre": "Desarrollador de software",
+      "descripcion": "Programa, construye e implementa sistemas tecnológicos.",
+      "fuente": "oficial"
+    },
+    {
+      "id": "analista_datos",
+      "nombre": "Analista de datos",
+      "descripcion": "Convierte datos en información útil para resolver problemas y definir estrategias.",
+      "fuente": "oficial"
+    },
+    {
+      "id": "arquitecto_software",
+      "nombre": "Arquitecto de software",
+      "descripcion": "Define la infraestructura, el diseño, las tecnologías y las normas de los proyectos de TI.",
+      "fuente": "oficial"
+    },
+    {
+      "id": "lider_proyectos_ti",
+      "nombre": "Líder de proyectos TI",
+      "descripcion": "Gestiona y coordina proyectos para alcanzar sus objetivos.",
+      "fuente": "oficial"
+    },
+    {
+      "id": "consultor_ti",
+      "nombre": "Consultor en TI",
+      "descripcion": "Asesora proyectos y productos para generar valor con herramientas y tecnologías.",
+      "fuente": "oficial"
+    }
+  ],
+  "componentes_perfil_egreso": [
+    "Ingeniería",
+    "Ciencias Básicas",
+    "Investigación",
+    "Analítica de Datos",
+    "Desarrollo de Software",
+    "Infraestructura Tecnológica",
+    "Gestión Estratégica de Tecnología",
+    "Transformación Tecnológica",
+    "Formación Integral",
+    "Identidad Amigoniana"
+  ]
+}
