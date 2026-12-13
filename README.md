@@ -29,10 +29,12 @@ La primera vez, la base se siembra con los 480 eventos simulados. Para volver a 
 | `GET /api/pasaporte` | **Estudiante.** Su propio registro (el id sale del token) y, por competencia, su nivel y el promedio de su semestre (`null` si el grupo tiene menos de 5) |
 | `GET /api/tablero` | **Administrador.** Solo agregados: cifras, interés por rol, demanda frente a cobertura, ofertas con más interés, mapa de calor y hallazgos del plan |
 | `POST /api/eventos` | **Estudiante.** Registra `{ tipo, objeto }` desde la Ruta con el id y el semestre de la sesión. `tipo` es `explora_rol` o `selecciona_oferta` y `objeto` debe existir en el catálogo; si no, 400. Cuerpo de más de 1 KB: 413 |
+| `GET /api/encuesta` | **Estudiante.** Su encuesta `{ materias, roles, competencias }` o `null` |
+| `PUT /api/encuesta` | **Estudiante.** Guarda o reemplaza su encuesta. Valida: materias solo de **sus** aprobadas, de 1 a 3 roles del catálogo (el primero es el favorito), competencias del catálogo, sin repetidos; si no, 400. El favorito pasa a ser su rol objetivo en el pasaporte, y el tablero cuenta cuántos eligieron cada rol |
 
 Las rutas protegidas piden `Authorization: Bearer <token>`: sin sesión responden 401 y con una cuenta de otro tipo, 403.
 
-**Privacidad:** el navegador nunca recibe las notas de otros estudiantes. Los niveles y promedios de grupo se calculan aquí (`calculos.mjs`), y el tablero solo recibe totales. **Cuentas de demostración:** no hay contraseñas y las sesiones viven en memoria (reiniciar el servidor las cierra); en producción, el inicio de sesión sería el institucional.
+**Privacidad:** el navegador nunca recibe las notas de otros estudiantes. Los niveles y promedios de grupo se calculan aquí (`calculos.mjs`), y el tablero solo recibe totales. **Cuentas de demostración:** no hay contraseñas; las sesiones se guardan en `ruta.db` (sobreviven a reiniciar el servidor; borrar `ruta.db` las cierra todas, junto con encuestas y eventos registrados); en producción, el inicio de sesión sería el institucional.
 
 ## Datos y su origen
 

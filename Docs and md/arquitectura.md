@@ -13,10 +13,10 @@ flowchart LR
   end
 
   subgraph Back["ruta-academica-back (Node 22, sin dependencias)"]
-    API["servidor.mjs · node:http<br/>POST /api/sesion · token en memoria<br/>GET /api/catalogo · /api/estudiantes (público)<br/>GET /api/pasaporte (estudiante)<br/>GET /api/tablero (admin)<br/>POST /api/eventos (estudiante)"]
+    API["servidor.mjs · node:http<br/>POST /api/sesion · token en SQLite<br/>GET /api/catalogo · /api/estudiantes (público)<br/>GET /api/pasaporte (estudiante)<br/>GET /api/tablero (admin)<br/>POST /api/eventos (estudiante)"]
     C["calculos.mjs<br/>nivel · pasaporte · tablero"]
     J[("datos/*.json<br/>catálogo + simulados")]
-    DB[("ruta.db · node:sqlite<br/>eventos simulados + registrados")]
+    DB[("ruta.db · node:sqlite<br/>eventos simulados + registrados<br/>encuestas · sesiones")]
     API --> C
     C --> J
     API <--> DB
@@ -57,7 +57,8 @@ sequenceDiagram
 |---|---|---|
 | Catálogo: oferta, competencias, roles y relaciones | `datos/*.json` | Todo (es información pública del plan) |
 | Estudiantes y sus notas (simulados) | `datos/estudiantes.json`, solo en el back | La lista sin notas y el registro del estudiante consultado. El promedio de su semestre llega ya calculado, y solo si el grupo tiene 5 o más estudiantes |
-| Eventos de uso | SQLite (`ruta.db`) | Solo totales a través de `/api/tablero` |
+| Eventos de uso | SQLite (`ruta.db`, tabla `eventos`) | Solo totales a través de `/api/tablero` |
+| Encuestas (materias que disfrutó, roles y competencias) | SQLite (`ruta.db`, tabla `encuestas`, una por estudiante) | El estudiante, la suya; el tablero, solo cuántos eligieron cada rol como favorito |
 
 Por eso `nivel()` vive en el back (`calculos.mjs`): para comparar a un estudiante con su grupo hacen falta las notas de los demás, y esas no salen del servidor.
 
@@ -71,6 +72,7 @@ Inicio de sesión de demostración: se elige "estudiante" (uno de los 50 simulad
 | `/api/pasaporte` | Solo el suyo | 403 | 401 |
 | `/api/tablero` | 403 | Sí | 401 |
 | `POST /api/eventos` | Sí, con su id y semestre | 403 | 401 |
+| `/api/encuesta` (`GET` y `PUT`) | Solo la suya | 403 | 401 |
 
 ## Por qué así
 

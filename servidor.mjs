@@ -6,13 +6,15 @@
 //   GET  /api/pasaporte        estudiante: SU registro y sus niveles calculados aquí
 //   GET  /api/tablero          administrador: solo agregados
 //   POST /api/eventos          estudiante: registra un evento de la Ruta { tipo, objeto }
+//   GET  /api/encuesta         estudiante: su encuesta o null
+//   PUT  /api/encuesta         estudiante: guarda { materias, roles, competencias }
 //
 // Variables: PORT (3000), RUTA_DB (ruta.db; ':memory:' para pruebas), ORIGEN (origen del front para CORS)
 import { createServer } from 'node:http'
 import { readFileSync } from 'node:fs'
 import { randomUUID } from 'node:crypto'
 import { DatabaseSync } from 'node:sqlite'
-import { pasaporte, tablero } from './calculos.mjs'
+import { pasaporte, tablero, NOTA_MINIMA } from './calculos.mjs'
 
 const PORT = Number(process.env.PORT ?? 3000)
 const ORIGEN = process.env.ORIGEN ?? 'http://localhost:5173'
@@ -33,12 +35,23 @@ db.exec(`CREATE TABLE IF NOT EXISTS eventos (
   objeto TEXT NOT NULL, semestre INTEGER, fecha TEXT NOT NULL, fuente TEXT NOT NULL)`)
 const insertar = db.prepare('INSERT INTO eventos (estudiante, tipo, objeto, semestre, fecha, fuente) VALUES (?, ?, ?, ?, ?, ?)')
 if (db.prepare('SELECT COUNT(*) AS n FROM eventos').get().n === 0) {
+  // En una sola transacción: 480 inserciones con una escritura a disco en lugar de 480
+  db.exec('BEGIN')
   for (const e of leer('eventos.json')) insertar.run(e.estudiante, e.tipo, e.objeto, e.semestre, e.fecha, e.fuente)
+  db.exec('COMMIT')
 }
 
-// Sesiones de demostración: token → { tipo, id }. Viven en memoria: reiniciar el servidor cierra todas.
-// ponytail: sin contraseñas (cuentas de demostración); en producción, inicio de sesión institucional
-const sesiones = new Map()
+// Encuestas: una por estudiante (la nueva reemplaza a la anterior). Las listas van como JSON en texto.
+db.exec(`CREATE TABLE IF NOT EXISTS encuestas (
+  estudiante TEXT PRIMARY KEY, materias TEXT NOT NULL, roles TEXT NOT NULL, competencias TEXT NOT NULL, fecha TEXT NOT NULL)`)
+const leerEncuesta = (fila) => fila && { materias: JSON.parse(fila.materias), roles: JSON.parse(fila.roles), competencias: JSON.parse(fila.competencias) }
+const encuestaDe = (id) => leerEncuesta(db.prepare('SELECT * FROM encuestas WHERE estudiante = ?').get(id)) ?? null
+
+// Sesiones de demostración en SQLite: sobreviven a reiniciar el servidor (borrar ruta.db las cierra todas).
+// ponytail: sin contraseñas ni vencimiento (cuentas de demostración); en producción, inicio de sesión institucional
+db.exec(`CREATE TABLE IF NOT EXISTS sesiones (
+  token TEXT PRIMARY KEY, tipo TEXT NOT NULL, estudiante TEXT, fecha TEXT NOT NULL)`)
+const buscarSesion = db.prepare('SELECT tipo, estudiante AS id FROM sesiones WHERE token = ?')
 
 // Qué objeto es válido para cada tipo de evento que puede enviar la Ruta
 const VALIDOS = {
@@ -72,7 +85,7 @@ createServer(async (req, res) => {
   const ruta = `${req.method} ${pathname}`
   // Quién hace la petición, según el token de "Authorization: Bearer <token>"
   const token = req.headers.authorization?.replace(/^Bearer /, '')
-  const quien = sesiones.get(token)
+  const quien = token ? buscarSesion.get(token) : undefined
   const est = quien?.tipo === 'estudiante' ? estudiantes.find((e) => e.id === quien.id) : null
   // Permisos: 401 si no hay sesión, 403 si la cuenta no es del tipo que pide la ruta
   const exigir = (tipo) => {
@@ -91,18 +104,18 @@ createServer(async (req, res) => {
       const valida = tipo === 'admin' || (tipo === 'estudiante' && estudiantes.some((e) => e.id === id))
       if (!valida) return responder(res, 400, { error: 'Cuenta inválida' })
       const nuevo = randomUUID()
-      sesiones.set(nuevo, tipo === 'admin' ? { tipo } : { tipo, id })
+      db.prepare('INSERT INTO sesiones VALUES (?, ?, ?, ?)').run(nuevo, tipo, tipo === 'admin' ? null : id, new Date().toISOString())
       return responder(res, 201, { token: nuevo, tipo, id: tipo === 'admin' ? null : id })
     }
-    if (ruta === 'POST /api/salir') { sesiones.delete(token); return responder(res, 200, { ok: true }) }
+    if (ruta === 'POST /api/salir') { db.prepare('DELETE FROM sesiones WHERE token = ?').run(token ?? ''); return responder(res, 200, { ok: true }) }
 
     if (ruta === 'GET /api/pasaporte') {
       if (!exigir('estudiante')) return
-      return responder(res, 200, pasaporte(est, estudiantes, cat))
+      return responder(res, 200, pasaporte(est, estudiantes, cat, encuestaDe(est.id)))
     }
     if (ruta === 'GET /api/tablero') {
       if (!exigir('admin')) return
-      return responder(res, 200, tablero(db.prepare('SELECT * FROM eventos').all(), cat))
+      return responder(res, 200, tablero(db.prepare('SELECT * FROM eventos').all(), cat, db.prepare('SELECT * FROM encuestas').all().map(leerEncuesta)))
     }
     if (ruta === 'POST /api/eventos') {
       if (!exigir('estudiante')) return
@@ -111,6 +124,23 @@ createServer(async (req, res) => {
       if (!VALIDOS[ev?.tipo]?.has(ev.objeto)) return responder(res, 400, { error: 'Evento inválido' })
       insertar.run(est.id, ev.tipo, ev.objeto, est.semestre, new Date().toISOString().slice(0, 10), 'registrado')
       return responder(res, 201, { ok: true })
+    }
+    if (ruta === 'GET /api/encuesta') {
+      if (!exigir('estudiante')) return
+      return responder(res, 200, encuestaDe(est.id))
+    }
+    if (ruta === 'PUT /api/encuesta') {
+      if (!exigir('estudiante')) return
+      // Límite de confianza: listas de ids sin repetir; materias solo de SUS aprobadas; de 1 a 3 roles
+      const { materias, roles, competencias } = (await leerJSON(req, 2048)) ?? {}
+      const lista = (x, validos) => Array.isArray(x) && new Set(x).size === x.length && x.every((id) => validos.has(id))
+      const aprobadas = new Set(est.cursadas.filter((c) => c.nota >= NOTA_MINIMA).map((c) => c.oferta))
+      const valida = lista(materias, aprobadas) && lista(roles, VALIDOS.explora_rol) && roles.length >= 1 && roles.length <= 3 &&
+        lista(competencias, new Set(catalogo.competencias.map((c) => c.id)))
+      if (!valida) return responder(res, 400, { error: 'Encuesta inválida' })
+      db.prepare('INSERT OR REPLACE INTO encuestas VALUES (?, ?, ?, ?, ?)')
+        .run(est.id, JSON.stringify(materias), JSON.stringify(roles), JSON.stringify(competencias), new Date().toISOString().slice(0, 10))
+      return responder(res, 200, { materias, roles, competencias })
     }
     responder(res, 404, { error: 'Ruta no encontrada' })
   } catch (codigo) {

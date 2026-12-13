@@ -20,6 +20,9 @@ Base para el guion: viñetas cortas para decir en voz alta. El detalle está en 
 | Umbrales 25 / 50 / 80 / 90 % | Con todo cursado, nivel = nota ÷ 5: aprobar con 3.0 da Intermedio, con 4.0 Competente y con 4.5 Avanzado |
 | Nivel = lo logrado ÷ lo que el plan ofrece | Mide avance y desempeño a la vez: tener una sola materia con 5.0 no da "Avanzado" |
 | Orden flexible: "nivel sugerido" | Fuera de los prerrequisitos, cada estudiante arma su semestre |
+| Cuentas de demostración con permisos en el servidor | El estudiante entra a su pasaporte; el administrador, al tablero. Sin contraseñas (es un prototipo), pero el servidor revisa el token: un estudiante no puede pedir el pasaporte de otro ni el tablero |
+| Encuesta = interés **declarado** | El rol objetivo simulado se sorteó; con la encuesta lo elige el estudiante, y el tablero recibe interés real (solo conteos) |
+| Afinidad por gustos y por desempeño, con la misma fórmula | `afinidad(rol) = Σ peso_rol(c) × valor(c) ÷ Σ peso_rol(c)`. Por desempeño, `valor` = tu nivel; por gustos, 1 si marcaste la competencia o, si no, lo que la desarrollan las materias que disfrutaste (tope 1). Una sola fórmula, fácil de explicar |
 | Backend sin dependencias, cálculos privados en el servidor | El navegador nunca recibe notas de otros estudiantes (Ley 1581 de 2012) |
 | Dos repos (front y back) | Se despliegan por separado; el back es dueño de los datos |
 
@@ -50,6 +53,8 @@ Base para el guion: viñetas cortas para decir en voz alta. El detalle está en 
 - **¿Qué hallazgos son reales?** Los del plan, que vienen de datos oficiales: Gestión de TI, Redes e Innovación dependen de una sola materia fuerte, y la analítica e IA se sugiere hasta los niveles 8 y 9.
 - **¿Cómo se conectaría con datos reales?** Se reemplaza `datos/estudiantes.json` por una consulta al sistema académico, y el id del pasaporte sale del inicio de sesión. El front no cambia.
 - **¿Qué pasa si un semestre tiene menos de 5 estudiantes?** No se muestra la comparación con el grupo, para no identificar a nadie.
+- **¿Qué pasa si lo que me gusta no coincide con mi desempeño?** Mis caminos lo dice sin juzgar: "Te gusta X; por lo que has logrado, hoy estás más cerca de Y", y un clic abre la ruta de cualquiera de los dos para ver qué cursar.
+- **¿Las cuentas son seguras?** Son de demostración: sin contraseña, pero los permisos sí se aplican en el servidor (401 sin sesión, 403 con la cuenta equivocada). En producción se usaría el inicio de sesión institucional.
 - **¿Cómo se calcula la afinidad con el rol?** Es el promedio de tus niveles en las competencias que pide el rol, ponderado por el peso de cada una para ese rol.
 
 ## 6. Antes de entregar
@@ -61,4 +66,4 @@ gh repo edit S4V4CH/ruta-academica-back --visibility public --accept-visibility-
 gh repo edit S4V4CH/ruta-academica-front --visibility public --accept-visibility-change-consequences
 ```
 
-Para la demostración, volver a los datos simulados: detener el back, borrar `ruta.db` y correr `npm start`.
+Para la demostración, volver a los datos simulados: detener el back, borrar `ruta.db` y correr `npm start`. Esto también borra sesiones y encuestas: el navegador mostrará "Tu sesión terminó" y basta con entrar de nuevo.

@@ -21,11 +21,12 @@ export function nivel(est, competencia, { relaciones, OFERTA }) {
   return total ? logrado / total : 0
 }
 
-// Pasaporte de un estudiante: su registro y, por competencia, su nivel y el promedio de su semestre
-export function pasaporte(est, estudiantes, cat) {
+// Pasaporte de un estudiante: su registro y, por competencia, su nivel y el promedio de su semestre.
+// Si respondió la encuesta, su rol objetivo es el primero que declaró (si no, el simulado).
+export function pasaporte(est, estudiantes, cat, encuesta = null) {
   const grupo = estudiantes.filter((e) => e.semestre === est.semestre)
   return {
-    estudiante: est,
+    estudiante: encuesta ? { ...est, rolObjetivo: encuesta.roles[0], rolDeclarado: true } : est,
     tamanoGrupo: grupo.length,
     niveles: Object.fromEntries(cat.competencias.map((c) => [c.id, {
       propio: nivel(est, c.id, cat),
@@ -35,7 +36,7 @@ export function pasaporte(est, estudiantes, cat) {
 }
 
 // Tablero institucional: solo agregados. La formación transversal de identidad queda fuera.
-export function tablero(eventos, { oferta, competencias, roles, relaciones, OFERTA }) {
+export function tablero(eventos, { oferta, competencias, roles, relaciones, OFERTA }, encuestas = []) {
   const ofertaUtil = oferta.filter((o) => o.transversal !== 'identidad')
   const compsUtiles = competencias.filter((c) => relaciones.ofertaCompetencia.some((r) => r.competencia === c.id && OFERTA[r.oferta].transversal !== 'identidad'))
   const exploraciones = eventos.filter((e) => e.tipo === 'explora_rol')
@@ -83,7 +84,11 @@ export function tablero(eventos, { oferta, competencias, roles, relaciones, OFER
       estudiantes: new Set(eventos.map((e) => e.estudiante)).size,
       simulados: eventos.filter((e) => e.fuente === 'simulado').length,
       registrados: eventos.filter((e) => e.fuente === 'registrado').length,
+      encuestas: encuestas.length,
     },
+    // Interés declarado (real, no simulado): cuántas encuestas eligieron cada rol como favorito
+    declarados: roles.map((r) => ({ rol: r, n: encuestas.filter((e) => e.roles[0] === r.id).length }))
+      .filter((d) => d.n > 0).sort((a, b) => b.n - a.n),
     interes, brecha, ofertasTop, semestres, calor,
     pesoFuerte: PESO_FUERTE,
     // Hallazgos del plan (datos oficiales): competencias con una sola materia fuerte, y en qué nivel
