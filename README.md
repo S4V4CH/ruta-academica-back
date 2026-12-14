@@ -66,9 +66,9 @@ herramientas/    scripts de O*NET y simulación
 
 ## Documentación
 
-La documentación completa está en la carpeta de entrega (Google Drive): el reto, el contexto y las decisiones, la arquitectura, el despliegue, las tablas de validación, los diagramas y la sustentación.
+La documentación completa está en la carpeta de entrega (Google Drive): el reto, el contexto y las decisiones, la arquitectura, el despliegue, la validación de los pesos, los diagramas y la trazabilidad.
 
-- **Carpeta de entrega (Drive):** _enlace pendiente_
+- **Carpeta de entrega (Drive):** https://drive.google.com/drive/folders/1iFhbCyJ8p5k4qNJvTgORcG_g1VKueLxI?usp=sharing
 - **Aplicación publicada:** https://35-222-148-12.sslip.io
 - **Tablero Kanban (Trello):** https://trello.com/b/tYWI9bCv
 - **Interfaz:** https://github.com/S4V4CH/ruta-academica-front
